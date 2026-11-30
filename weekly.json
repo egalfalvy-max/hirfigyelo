@@ -1,108 +1,108 @@
 {
-  "generated_at": "2026-11-23T15:39:18.902927+00:00",
-  "from": "2026-11-16T15:39:18.902927+00:00",
-  "to": "2026-11-23T15:39:18.902927+00:00",
+  "generated_at": "2026-11-30T16:32:01.352251+00:00",
+  "from": "2026-11-23T16:32:01.352251+00:00",
+  "to": "2026-11-30T16:32:01.352251+00:00",
   "topics": {
     "ai": [
       {
-        "id": "2205bac41e",
-        "title": "How to turn off AI features in Canva in 4 simple steps",
-        "source": "zdnet",
-        "published": "2026-11-19T18:01:05+00:00",
-        "link": "https://www.zdnet.com/innovation/turn-off-ai-in-canva/",
-        "label": "Modellek & motion",
-        "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2155600582.jpg",
-        "score": 18.2
+        "id": "b7688b233a",
+        "title": "Creative jobs are changing faster than students can train for them, says D&AD",
+        "source": "Creative Boom",
+        "published": "2026-11-30T13:00:00+00:00",
+        "link": "https://www.creativeboom.com/news/creative-jobs-are-changing-faster-than-students-can-train-for-them-says-dad/",
+        "label": "Reklám & film",
+        "image": "https://media.creativeboom.com/aa4e7bec-ed8b-46b2-9713-ce4b2c6b8395/conversions/6f7e0f59ee3063e6ee29249aa74d99e8da8ee256-medium.webp",
+        "score": 20.85
       },
       {
-        "id": "b5ae164156",
-        "title": "Google Deepmind's Project Genie update brings Genie 4, chainable worlds, and a community gallery for remixing",
+        "id": "7386512707",
+        "title": "Booms & Shakes: who’s moved where in November, from Neville Brody to Uber’s creative leader",
+        "source": "Creative Boom",
+        "published": "2026-11-24T07:00:00+00:00",
+        "link": "https://www.creativeboom.com/news/booms-shakes-novembers-biggest-creative-industry-moves-from-neville-brody-to-apples-agency/",
+        "label": "AI artistok",
+        "image": "https://media.creativeboom.com/d9c721bf-2f26-4752-83b1-442830d647a7/conversions/b086feef9f5989bfeaedda920dcae05cf585d31a-medium.webp",
+        "score": 16.1
+      },
+      {
+        "id": "4c309fc416",
+        "title": "Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation",
         "source": "The Decoder",
-        "published": "2026-11-18T19:26:25+00:00",
-        "link": "https://the-decoder.com/google-deepminds-project-genie-update-brings-genie-4-chainable-worlds-and-a-community-gallery-for-remixing/",
-        "label": "Modellek & motion",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/10/Genie-4-Google-title.png",
-        "score": 17.2
+        "published": "2026-11-30T14:55:18+00:00",
+        "link": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/",
+        "label": "AI artistok",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/11/anthropic_claude_logo.png",
+        "score": 15.7
       },
       {
-        "id": "d2e1290dfd",
-        "title": "How to Edit a Video With AI in 2026 Using Adobe Premiere",
-        "source": "PC MAG",
-        "published": "2026-11-20T13:44:33+00:00",
-        "link": "https://www.pcmag.com/articles/how-to-edit-a-video-with-ai-in-2026-using-adobe-premiere",
-        "label": "Modellek & motion",
-        "image": null,
-        "score": 15.0
+        "id": "bce8acca81",
+        "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+        "source": "The Verge",
+        "published": "2026-11-30T15:10:04+00:00",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+        "label": "AI artistok",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STK202_DARIO_AMODEI_CVIRGINIA_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "score": 14.5
       },
       {
-        "id": "bfcd8b19b2",
-        "title": "You Can Finally Use Google Gemini To Control Your MacBook",
-        "source": "Mashable",
-        "published": "2026-11-19T23:07:46+00:00",
-        "link": "https://in.mashable.com/tech/116374/you-can-finally-use-google-gemini-to-control-your-macbook",
+        "id": "1abbeffa2a",
+        "title": "OpenAI wants companies to trust it with sensitive work by promising not to look at their data",
+        "source": "The Decoder",
+        "published": "2026-11-25T18:22:02+00:00",
+        "link": "https://the-decoder.com/openai-wants-companies-to-trust-it-with-sensitive-work-by-promising-not-to-look-at-their-data/",
         "label": "Modellek & motion",
-        "image": "https://sm.mashable.com/mashable_in/article/y/you-can-fi/you-can-finally-use-google-gemini-to-control-your-macbook_g8dj.jpg",
-        "score": 14.6
+        "image": "https://the-decoder.com/wp-content/uploads/2026/10/openai_logo-1.png",
+        "score": 14.2
       },
       {
-        "id": "a25f7a1426",
-        "title": "Autodesk releases Maya 2027.3 with new agentic AI features",
+        "id": "2c3fa11ed2",
+        "title": "Discover BOT VFX’s hybrid AI VFX pipeline for Young Washington",
         "source": "CG Channel",
-        "published": "2026-11-19T09:48:34+00:00",
-        "link": "https://www.cgchannel.com/2026/11/autodesk-releases-maya-2027-3-with-new-agentic-ai-features/",
-        "label": "Modellek & motion",
-        "image": null,
-        "score": 14.6
-      },
-      {
-        "id": "0ca09a4178",
-        "title": "Bloomberg analysis of 10 million job postings shows AI-exposed roles in China fell 10 percentage points faster than others",
-        "source": "The Decoder",
-        "published": "2026-11-20T15:56:03+00:00",
-        "link": "https://the-decoder.com/bloomberg-analysis-of-10-million-job-postings-shows-ai-exposed-roles-in-china-fell-10-percentage-points-faster-than-others/",
-        "label": "Modellek & motion",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/08/china_flag_visual-1.png",
-        "score": 13.2
-      },
-      {
-        "id": "2089858483",
-        "title": "Google AI Ultra Now Includes a YouTube Benefit It Should Have Always Had",
-        "source": "PC MAG",
-        "published": "2026-11-19T12:50:37+00:00",
-        "link": "https://www.pcmag.com/news/google-ai-ultra-now-includes-a-youtube-benefit-it-should-have-always-had",
+        "published": "2026-11-24T15:45:42+00:00",
+        "link": "https://www.cgchannel.com/2026/11/discover-bot-vfxs-hybrid-ai-vfx-pipeline-for-young-washington/",
         "label": "Reklám & film",
         "image": null,
-        "score": 12.25
+        "score": 12.85
       },
       {
-        "id": "d536e38a7a",
-        "title": "OpenAI shares new prompting tips for GPT-6.2 Astra and Sol to fix brief answers and unnecessary questions",
+        "id": "82110fbe1c",
+        "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+        "source": "The Verge",
+        "published": "2026-11-30T15:15:41+00:00",
+        "link": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+        "label": "Reklám & film",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/siri-ai.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "score": 11.25
+      },
+      {
+        "id": "9136aa5e82",
+        "title": "Anthropic CEO Dario Amodei says letting AI govern society would be \"a bad idea\"",
         "source": "The Decoder",
-        "published": "2026-11-21T13:32:35+00:00",
-        "link": "https://the-decoder.com/openai-shares-new-prompting-tips-for-gpt-6-2-astra-and-sol-to-fix-brief-answers-and-unnecessary-questions/",
+        "published": "2026-11-25T20:15:50+00:00",
+        "link": "https://the-decoder.com/anthropic-ceo-dario-amodei-says-letting-ai-govern-society-would-be-a-bad-idea/",
         "label": "AI artistok",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/06/openai_logo_chatgpt-2.png",
-        "score": 11.7
+        "image": "https://the-decoder.com/wp-content/uploads/2026/09/anthropic_amodei.png",
+        "score": 10.7
       },
       {
-        "id": "6630c5d9a2",
-        "title": "Microsoft says its new AI coding model rivals Claude Opus 5.5 at 5% of the cost",
-        "source": "zdnet",
-        "published": "2026-11-17T22:42:44+00:00",
-        "link": "https://www.zdnet.com/innovation/microsoft-ai-coding-model-rivals-claude-opus-5-5-ignite/",
-        "label": "AI artistok",
-        "image": "https://www.zdnet.com/wp-content/uploads/sites/3/ignite.jpg",
-        "score": 11.7
+        "id": "0a95f1b09b",
+        "title": "Now Google’s Familiar Faces AI feature works on Walmart’s $35 smart home camera too",
+        "source": "The Verge",
+        "published": "2026-11-26T00:04:34+00:00",
+        "link": "https://www.theverge.com/tech/1042938/google-home-familiar-faces-onn-cameras",
+        "label": "Modellek & motion",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23451196/acastro_220510_STK123_0002.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "score": 10.0
       },
       {
-        "id": "9c9fe7afd0",
-        "title": "Alibaba's Qwen4-Max takes on Opus 5.5, GPT-6, and Kimi K3.1 Pro at much lower prices",
-        "source": "The Decoder",
-        "published": "2026-11-16T16:56:04+00:00",
-        "link": "https://the-decoder.com/alibabas-qwen4-max-takes-on-opus-5-5-gpt-6-and-kimi-k3-1-pro-at-much-lower-prices/",
-        "label": "AI artistok",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/07/qwen_logo-1.png",
-        "score": 11.7
+        "id": "8726b4bf08",
+        "title": "What’s the answer to a sea of lookalike AI brands? A fossilised typewriter, a flight delay and hand-drawn cave art",
+        "source": "Creative Boom",
+        "published": "2026-11-24T06:15:00+00:00",
+        "link": "https://www.creativeboom.com/news/whats-the-answer-to-a-sea-of-lookalike-ai-brands-a-fossilised-typewriter-a-flight-delay-and-some-hand-drawn-cave-art-of-course/",
+        "label": "Reklám & film",
+        "image": "https://media.creativeboom.com/d355dcde-7dfa-4311-b282-7c9a257729ff/conversions/42bf54b935d184a393ec90d6c1322d5baf371b97-medium.webp",
+        "score": 9.85
       }
     ]
   }
