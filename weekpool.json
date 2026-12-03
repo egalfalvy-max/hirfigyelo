@@ -1,6 +1,83 @@
 {
   "items": [
     {
+      "id": "72689dc73b",
+      "title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
+      "source": "The Decoder",
+      "published": "2026-12-02T19:43:05+00:00",
+      "link": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
+      "label": "AI artistok",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/09/gemini_voice_audio.png",
+      "score": 3.7,
+      "topic": "ai"
+    },
+    {
+      "id": "1386aadd75",
+      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "source": "The Verge",
+      "published": "2026-12-02T19:01:43+00:00",
+      "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "label": "AI artistok",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK255_Google_Gemini_B.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "score": 12.5,
+      "topic": "ai"
+    },
+    {
+      "id": "7a3c69bfe2",
+      "title": "OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers",
+      "source": "The Decoder",
+      "published": "2026-12-02T14:43:22+00:00",
+      "link": "https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/",
+      "label": "Modellek & motion",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/Dots-landscape-scaled.png",
+      "score": 6.2,
+      "topic": "ai"
+    },
+    {
+      "id": "2b610145c9",
+      "title": "Google Deepmind's new AI maps active human genes to predict how drugs and immune signals alter cell behavior",
+      "source": "The Decoder",
+      "published": "2026-12-02T12:59:04+00:00",
+      "link": "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/",
+      "label": "AI artistok",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/deepmind_cellgemma.png",
+      "score": 6.7,
+      "topic": "ai"
+    },
+    {
+      "id": "fb7fda1213",
+      "title": "Amazon is building its own faster AI chips while still planning to add two million Nvidia processors by late 2028",
+      "source": "The Decoder",
+      "published": "2026-12-02T12:41:00+00:00",
+      "link": "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/",
+      "label": "AI artistok",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/trainium-hero-amazon-news.jpeg",
+      "score": 6.7,
+      "topic": "ai"
+    },
+    {
+      "id": "07f64db2a1",
+      "title": "How Art&Graft made clinical AI feel human",
+      "source": "Creative Boom",
+      "published": "2026-12-02T07:15:00+00:00",
+      "link": "https://www.creativeboom.com/news/how-artgraft-made-clinical-ai-feel-human/",
+      "label": "Reklám & film",
+      "image": "https://media.creativeboom.com/e52eaceb-ef19-4e0e-8db3-b36e801e30d4/conversions/e64ddd04c11b4d6e66dceabd4dc81dd620b0d82c-medium.webp",
+      "score": 15.85,
+      "topic": "ai"
+    },
+    {
+      "id": "2b52d45d37",
+      "title": "Man Allegedly Uses Claude AI to Plan Wife’s Murder, Chatbot’s Safety System Alerts Police",
+      "source": "Mashable",
+      "published": "2026-12-02T06:41:30+00:00",
+      "link": "https://in.mashable.com/tech/116801/man-allegedly-uses-claude-ai-to-plan-wifes-murder-chatbots-safety-system-alerts-police",
+      "label": "Reklám & film",
+      "image": "https://sm.mashable.com/mashable_in/photo/default/claude-mashable_nn9n.jpg",
+      "score": 7.85,
+      "topic": "ai"
+    },
+    {
       "id": "15fccb5b15",
       "title": "Congress passed a giant infrastructure bill",
       "source": "The Verge",
@@ -56,6 +133,17 @@
       "topic": "ai"
     },
     {
+      "id": "06b9327b46",
+      "title": "Google is finally showing website owners how much traffic AI-powered search actually sends them",
+      "source": "The Decoder",
+      "published": "2026-12-01T20:36:00+00:00",
+      "link": "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/",
+      "label": "AI artistok",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/10/google_synthid.png",
+      "score": 3.7,
+      "topic": "ai"
+    },
+    {
       "id": "20495446b8",
       "title": "Amazon pitches open-weight model Ergo against China's top AI, but restricts resellers above $20 million",
       "source": "The Decoder",
@@ -75,6 +163,17 @@
       "label": "AI artistok",
       "image": "https://the-decoder.com/wp-content/uploads/2026/12/uk_flag_wireframe.png",
       "score": 6.7,
+      "topic": "ai"
+    },
+    {
+      "id": "181ebe261a",
+      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+      "source": "Ars Technica",
+      "published": "2026-12-01T19:17:08+00:00",
+      "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+      "label": "AI artistok",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/quantum-cryptography-1152x648.jpg",
+      "score": 4.4,
       "topic": "ai"
     },
     {
@@ -416,105 +515,6 @@
       "label": "AI artistok",
       "image": "https://the-decoder.com/wp-content/uploads/2026/11/mit_climate.png",
       "score": 3.7,
-      "topic": "ai"
-    },
-    {
-      "id": "30d256445c",
-      "title": "What's going on with the Riemann hypothesis?",
-      "source": "Ars Technica",
-      "published": "2026-11-24T20:34:53+00:00",
-      "link": "https://arstechnica.com/ai/2026/11/whats-going-on-with-the-riemann-hypothesis/",
-      "label": "AI artistok",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-220180413-1152x648.jpeg",
-      "score": 4.4,
-      "topic": "ai"
-    },
-    {
-      "id": "73b013ffb4",
-      "title": "Anthropic tops 700 million monthly MCP SDK downloads and expands the protocol for more autonomous AI agents",
-      "source": "The Decoder",
-      "published": "2026-11-24T19:23:41+00:00",
-      "link": "https://the-decoder.com/anthropic-tops-700-million-monthly-mcp-sdk-downloads-and-expands-the-protocol-for-more-autonomous-ai-agents/",
-      "label": "AI artistok",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/11/anthropic_claude_logo.png",
-      "score": 3.7,
-      "topic": "ai"
-    },
-    {
-      "id": "51fa5f1590",
-      "title": "Tidal to Ban Fully AI-Generated Music, Remove Millions of Existing Tracks",
-      "source": "PC MAG",
-      "published": "2026-11-24T18:33:37+00:00",
-      "link": "https://www.pcmag.com/news/tidal-to-ban-fully-ai-generated-music-remove-millions-of-existing-tracks",
-      "label": "AI artistok",
-      "image": null,
-      "score": 8.5,
-      "topic": "ai"
-    },
-    {
-      "id": "07d721ca5d",
-      "title": "OpenAI o1 co-creator Noam Brown urges promising students to drop out as AI enters a \"very steep rate of progress\"",
-      "source": "The Decoder",
-      "published": "2026-11-24T17:58:44+00:00",
-      "link": "https://the-decoder.com/openai-o1-co-creator-noam-brown-urges-promising-students-to-drop-out-as-ai-enters-a-very-steep-rate-of-progress/",
-      "label": "Modellek & motion",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/11/openai_driscoll.png",
-      "score": 6.2,
-      "topic": "ai"
-    },
-    {
-      "id": "34b5362849",
-      "title": "Tidal announces ban on AI-generated music; 27 million tracks will be deleted",
-      "source": "Ars Technica",
-      "published": "2026-11-24T17:34:34+00:00",
-      "link": "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/",
-      "label": "AI artistok",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-1083228790-1152x648.jpg",
-      "score": 6.4,
-      "topic": "ai"
-    },
-    {
-      "id": "2c3fa11ed2",
-      "title": "Discover BOT VFX’s hybrid AI VFX pipeline for Young Washington",
-      "source": "CG Channel",
-      "published": "2026-11-24T15:45:42+00:00",
-      "link": "https://www.cgchannel.com/2026/11/discover-bot-vfxs-hybrid-ai-vfx-pipeline-for-young-washington/",
-      "label": "Reklám & film",
-      "image": null,
-      "score": 12.85,
-      "topic": "ai"
-    },
-    {
-      "id": "d70dafe27b",
-      "title": "Nothing's Next Earbuds Feature an AI-Powered Recording Case",
-      "source": "PC MAG",
-      "published": "2026-11-24T13:09:24+00:00",
-      "link": "https://www.pcmag.com/news/nothings-next-earbuds-feature-an-ai-powered-recording-case",
-      "label": "Modellek & motion",
-      "image": null,
-      "score": 6.0,
-      "topic": "ai"
-    },
-    {
-      "id": "7386512707",
-      "title": "Booms & Shakes: who’s moved where in November, from Neville Brody to Uber’s creative leader",
-      "source": "Creative Boom",
-      "published": "2026-11-24T07:00:00+00:00",
-      "link": "https://www.creativeboom.com/news/booms-shakes-novembers-biggest-creative-industry-moves-from-neville-brody-to-apples-agency/",
-      "label": "AI artistok",
-      "image": "https://media.creativeboom.com/d9c721bf-2f26-4752-83b1-442830d647a7/conversions/b086feef9f5989bfeaedda920dcae05cf585d31a-medium.webp",
-      "score": 16.1,
-      "topic": "ai"
-    },
-    {
-      "id": "8726b4bf08",
-      "title": "What’s the answer to a sea of lookalike AI brands? A fossilised typewriter, a flight delay and hand-drawn cave art",
-      "source": "Creative Boom",
-      "published": "2026-11-24T06:15:00+00:00",
-      "link": "https://www.creativeboom.com/news/whats-the-answer-to-a-sea-of-lookalike-ai-brands-a-fossilised-typewriter-a-flight-delay-and-some-hand-drawn-cave-art-of-course/",
-      "label": "Reklám & film",
-      "image": "https://media.creativeboom.com/d355dcde-7dfa-4311-b282-7c9a257729ff/conversions/42bf54b935d184a393ec90d6c1322d5baf371b97-medium.webp",
-      "score": 9.85,
       "topic": "ai"
     }
   ]
