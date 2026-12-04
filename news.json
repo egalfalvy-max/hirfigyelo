@@ -1,116 +1,116 @@
 {
-  "generated_at": "2026-12-03T04:33:45.404598+00:00",
+  "generated_at": "2026-12-04T05:43:06.186472+00:00",
   "window_hours": 36,
   "scoring": "kulcsszavas",
   "topics": {
     "ai": [
       {
-        "id": "07f64db2a1",
-        "title": "How Art&Graft made clinical AI feel human",
-        "source": "Creative Boom",
-        "published": "2026-12-02T07:15:00+00:00",
-        "link": "https://www.creativeboom.com/news/how-artgraft-made-clinical-ai-feel-human/",
-        "label": "Reklám & film",
-        "image": "https://media.creativeboom.com/e52eaceb-ef19-4e0e-8db3-b36e801e30d4/conversions/e64ddd04c11b4d6e66dceabd4dc81dd620b0d82c-medium.webp",
-        "score": 15.85
-      },
-      {
-        "id": "1386aadd75",
-        "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-        "source": "The Verge",
-        "published": "2026-12-02T19:01:43+00:00",
-        "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-        "label": "AI artistok",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK255_Google_Gemini_B.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "score": 12.5
-      },
-      {
-        "id": "2b52d45d37",
-        "title": "Man Allegedly Uses Claude AI to Plan Wife’s Murder, Chatbot’s Safety System Alerts Police",
+        "id": "2fbb944293",
+        "title": "Taylor Swift Raises Alarm Over AI, Says Artists Need ‘Guardrails And Gatekeeping’",
         "source": "Mashable",
-        "published": "2026-12-02T06:41:30+00:00",
-        "link": "https://in.mashable.com/tech/116801/man-allegedly-uses-claude-ai-to-plan-wifes-murder-chatbots-safety-system-alerts-police",
+        "published": "2026-12-03T06:10:04+00:00",
+        "link": "https://in.mashable.com/tech/116842/taylor-swift-raises-alarm-over-ai-says-artists-need-guardrails-and-gatekeeping",
+        "label": "AI artistok",
+        "image": "https://sm.mashable.com/mashable_in/photo/default/z3wq-2026-12-03t113339106_b8fv.jpg",
+        "score": 16.1
+      },
+      {
+        "id": "dd65416516",
+        "title": "Rumors of the encryption AI apocalypse keep coming",
+        "source": "The Verge",
+        "published": "2026-12-03T22:59:14+00:00",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
         "label": "Reklám & film",
-        "image": "https://sm.mashable.com/mashable_in/photo/default/claude-mashable_nn9n.jpg",
-        "score": 7.85
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK453_Privacy_D_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "score": 9.25
       },
       {
-        "id": "2b610145c9",
-        "title": "Google Deepmind's new AI maps active human genes to predict how drugs and immune signals alter cell behavior",
+        "id": "82e96dbef6",
+        "title": "OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators",
         "source": "The Decoder",
-        "published": "2026-12-02T12:59:04+00:00",
-        "link": "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/",
-        "label": "AI artistok",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/deepmind_cellgemma.png",
-        "score": 6.7
-      },
-      {
-        "id": "fb7fda1213",
-        "title": "Amazon is building its own faster AI chips while still planning to add two million Nvidia processors by late 2028",
-        "source": "The Decoder",
-        "published": "2026-12-02T12:41:00+00:00",
-        "link": "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/",
-        "label": "AI artistok",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/trainium-hero-amazon-news.jpeg",
-        "score": 6.7
-      },
-      {
-        "id": "747ab31a61",
-        "title": "Mistral releases its first open multimodal embedding model and it rivals systems six times its size",
-        "source": "The Decoder",
-        "published": "2026-12-01T21:12:55+00:00",
-        "link": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
-        "label": "AI artistok",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/06/mistral-logo-wall-nano-banana-pro-scaled.jpg",
-        "score": 6.7
-      },
-      {
-        "id": "7a3c69bfe2",
-        "title": "OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers",
-        "source": "The Decoder",
-        "published": "2026-12-02T14:43:22+00:00",
-        "link": "https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/",
+        "published": "2026-12-03T19:53:21+00:00",
+        "link": "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/",
         "label": "Modellek & motion",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/Dots-landscape-scaled.png",
-        "score": 6.2
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_lightcone.png",
+        "score": 9.2
       },
       {
-        "id": "181ebe261a",
-        "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
-        "source": "Ars Technica",
-        "published": "2026-12-01T19:17:08+00:00",
-        "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
-        "label": "AI artistok",
-        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/quantum-cryptography-1152x648.jpg",
-        "score": 4.4
-      },
-      {
-        "id": "72689dc73b",
-        "title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
+        "id": "6d9a506381",
+        "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
         "source": "The Decoder",
-        "published": "2026-12-02T19:43:05+00:00",
-        "link": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
-        "label": "AI artistok",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/09/gemini_voice_audio.png",
-        "score": 3.7
+        "published": "2026-12-03T19:21:05+00:00",
+        "link": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
+        "label": "Modellek & motion",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/google-xray_logo.png",
+        "score": 9.2
       },
       {
-        "id": "06b9327b46",
-        "title": "Google is finally showing website owners how much traffic AI-powered search actually sends them",
+        "id": "cd51895401",
+        "title": "Cloudflare accelerates its quantum-safe rollout to 2027 as Germany's cyber agency joins a transatlantic AI warning",
         "source": "The Decoder",
-        "published": "2026-12-01T20:36:00+00:00",
-        "link": "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/",
+        "published": "2026-12-03T14:21:39+00:00",
+        "link": "https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/",
+        "label": "Reklám & film",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/Kryptographie-NSA-BSI-Anthropic.png",
+        "score": 8.45
+      },
+      {
+        "id": "dac6b65b9c",
+        "title": "Facebook And Instagram Will Penalize Accounts That Don't Label Realistic AI Imagery",
+        "source": "Mashable",
+        "published": "2026-12-02T19:50:32+00:00",
+        "link": "https://in.mashable.com/tech/116824/facebook-and-instagram-will-penalize-accounts-that-dont-label-realistic-ai-imagery",
         "label": "AI artistok",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/10/google_synthid.png",
-        "score": 3.7
+        "image": "https://sm.mashable.com/mashable_in/article/f/facebook-a/facebook-and-instagram-will-penalize-accounts-that-dont-labe_783u.jpg",
+        "score": 7.1
+      },
+      {
+        "id": "e6c793b38b",
+        "title": "Mistral AI applies language model architecture to vehicle crash physics",
+        "source": "The Decoder",
+        "published": "2026-12-03T14:00:08+00:00",
+        "link": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
+        "label": "AI artistok",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/07/mistral_ai-3.png",
+        "score": 6.7
+      },
+      {
+        "id": "1658020004",
+        "title": "Amazon Removes AI Toys After Latest Child Safety Campaign",
+        "source": "PC MAG",
+        "published": "2026-12-03T10:53:12+00:00",
+        "link": "https://www.pcmag.com/news/amazon-removes-ai-toys-after-latest-child-safety-campaign",
+        "label": "Reklám & film",
+        "image": null,
+        "score": 5.25
+      },
+      {
+        "id": "57945d7bb3",
+        "title": "9 big moments from Jensen Huang’s hearing",
+        "source": "The Verge",
+        "published": "2026-12-03T21:47:18+00:00",
+        "link": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
+        "label": "AI artistok",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "score": 4.5
+      },
+      {
+        "id": "868471174b",
+        "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+        "source": "The Verge",
+        "published": "2026-12-03T20:22:46+00:00",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+        "label": "AI artistok",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK155_OPEN_AI_CVirginia__A.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "score": 4.5
       }
     ]
   },
   "errors": [
     {
-      "source": "CG Channel",
-      "message": "3 futás óta nem érhető el. HTTPSConnectionPool(host='www.cgchannel.com', port=443): Read timed out. (read timeout=25)",
-      "streak": 3
+      "source": "Telex",
+      "message": "403 Client Error: Forbidden for url: https://telex.hu/rss",
+      "streak": 1
     }
   ],
   "sources": [
@@ -119,43 +119,43 @@
       "topic": "ai",
       "ok": true,
       "fetched": 10,
-      "kept": 1
+      "kept": 3
     },
     {
       "name": "CG Channel",
       "topic": "ai",
-      "ok": false,
-      "fetched": 0,
-      "kept": 0,
-      "fail_streak": 3
+      "ok": true,
+      "fetched": 10,
+      "kept": 0
     },
     {
       "name": "Ars Technica",
       "topic": "ai",
       "ok": true,
       "fetched": 20,
-      "kept": 1
+      "kept": 0
     },
     {
       "name": "The Decoder",
       "topic": "ai",
       "ok": true,
       "fetched": 10,
-      "kept": 6
+      "kept": 4
     },
     {
       "name": "Mashable",
       "topic": "ai",
       "ok": true,
       "fetched": 40,
-      "kept": 1
+      "kept": 2
     },
     {
       "name": "Telex",
       "topic": "ai",
-      "ok": true,
-      "fetched": 50,
-      "kept": 0
+      "ok": false,
+      "fetched": 0,
+      "kept": 0,
+      "fail_streak": 1
     },
     {
       "name": "zdnet",
@@ -169,7 +169,7 @@
       "topic": "ai",
       "ok": true,
       "fetched": 100,
-      "kept": 0
+      "kept": 1
     },
     {
       "name": "It's nice that",
@@ -183,7 +183,7 @@
       "topic": "ai",
       "ok": true,
       "fetched": 20,
-      "kept": 1
+      "kept": 0
     },
     {
       "name": "Design Boom",
