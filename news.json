@@ -1,125 +1,109 @@
 {
-  "generated_at": "2026-12-04T05:43:06.186472+00:00",
+  "generated_at": "2026-12-05T13:58:36.441984+00:00",
   "window_hours": 36,
   "scoring": "kulcsszavas",
   "topics": {
     "ai": [
       {
-        "id": "2fbb944293",
-        "title": "Taylor Swift Raises Alarm Over AI, Says Artists Need ‘Guardrails And Gatekeeping’",
-        "source": "Mashable",
-        "published": "2026-12-03T06:10:04+00:00",
-        "link": "https://in.mashable.com/tech/116842/taylor-swift-raises-alarm-over-ai-says-artists-need-guardrails-and-gatekeeping",
-        "label": "AI artistok",
-        "image": "https://sm.mashable.com/mashable_in/photo/default/z3wq-2026-12-03t113339106_b8fv.jpg",
-        "score": 16.1
-      },
-      {
-        "id": "dd65416516",
-        "title": "Rumors of the encryption AI apocalypse keep coming",
-        "source": "The Verge",
-        "published": "2026-12-03T22:59:14+00:00",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-        "label": "Reklám & film",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK453_Privacy_D_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "score": 9.25
-      },
-      {
-        "id": "82e96dbef6",
-        "title": "OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators",
-        "source": "The Decoder",
-        "published": "2026-12-03T19:53:21+00:00",
-        "link": "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/",
+        "id": "bc43c86f30",
+        "title": "Ars Live: How to make sure AI benefits society",
+        "source": "Ars Technica",
+        "published": "2026-12-04T19:48:39+00:00",
+        "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
         "label": "Modellek & motion",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_lightcone.png",
-        "score": 9.2
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
+        "score": 6.9
       },
       {
-        "id": "6d9a506381",
-        "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
+        "id": "5df24de283",
+        "title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
         "source": "The Decoder",
-        "published": "2026-12-03T19:21:05+00:00",
-        "link": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
-        "label": "Modellek & motion",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/google-xray_logo.png",
-        "score": 9.2
-      },
-      {
-        "id": "cd51895401",
-        "title": "Cloudflare accelerates its quantum-safe rollout to 2027 as Germany's cyber agency joins a transatlantic AI warning",
-        "source": "The Decoder",
-        "published": "2026-12-03T14:21:39+00:00",
-        "link": "https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/",
-        "label": "Reklám & film",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/Kryptographie-NSA-BSI-Anthropic.png",
-        "score": 8.45
-      },
-      {
-        "id": "dac6b65b9c",
-        "title": "Facebook And Instagram Will Penalize Accounts That Don't Label Realistic AI Imagery",
-        "source": "Mashable",
-        "published": "2026-12-02T19:50:32+00:00",
-        "link": "https://in.mashable.com/tech/116824/facebook-and-instagram-will-penalize-accounts-that-dont-label-realistic-ai-imagery",
+        "published": "2026-12-05T13:10:04+00:00",
+        "link": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/",
         "label": "AI artistok",
-        "image": "https://sm.mashable.com/mashable_in/article/f/facebook-a/facebook-and-instagram-will-penalize-accounts-that-dont-labe_783u.jpg",
-        "score": 7.1
-      },
-      {
-        "id": "e6c793b38b",
-        "title": "Mistral AI applies language model architecture to vehicle crash physics",
-        "source": "The Decoder",
-        "published": "2026-12-03T14:00:08+00:00",
-        "link": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
-        "label": "AI artistok",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/07/mistral_ai-3.png",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/minimax_m4.png",
         "score": 6.7
       },
       {
-        "id": "1658020004",
-        "title": "Amazon Removes AI Toys After Latest Child Safety Campaign",
+        "id": "483f2eb3de",
+        "title": "Meta Muse Success May Mean More AI Hardware, Return of 'Facebook Phone'?",
         "source": "PC MAG",
-        "published": "2026-12-03T10:53:12+00:00",
-        "link": "https://www.pcmag.com/news/amazon-removes-ai-toys-after-latest-child-safety-campaign",
-        "label": "Reklám & film",
+        "published": "2026-12-04T12:39:29+00:00",
+        "link": "https://www.pcmag.com/news/meta-muse-success-may-mean-more-ai-hardware-considers-phone-like-device",
+        "label": "AI artistok",
         "image": null,
-        "score": 5.25
+        "score": 6.5
       },
       {
-        "id": "57945d7bb3",
-        "title": "9 big moments from Jensen Huang’s hearing",
+        "id": "175b0aa52e",
+        "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
         "source": "The Verge",
-        "published": "2026-12-03T21:47:18+00:00",
-        "link": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
-        "label": "AI artistok",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "score": 4.5
+        "published": "2026-12-04T23:32:35+00:00",
+        "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+        "label": "Reklám & film",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "score": 6.25
       },
       {
-        "id": "868471174b",
-        "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-        "source": "The Verge",
-        "published": "2026-12-03T20:22:46+00:00",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+        "id": "b16d7c2880",
+        "title": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast",
+        "source": "The Decoder",
+        "published": "2026-12-05T13:32:45+00:00",
+        "link": "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/",
         "label": "AI artistok",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK155_OPEN_AI_CVirginia__A.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "score": 4.5
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_openai-2.png",
+        "score": 3.7
+      },
+      {
+        "id": "c03a5e00a5",
+        "title": "Anthropic refuses to give the UK Parliament an unredacted METR safety report",
+        "source": "The Decoder",
+        "published": "2026-12-05T10:12:38+00:00",
+        "link": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
+        "label": "AI artistok",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/07/anthropic_logoreihe.png",
+        "score": 3.7
+      },
+      {
+        "id": "ab5e814076",
+        "title": "83% of businesses delete data to cut costs – and most regret it, study shows",
+        "source": "zdnet",
+        "published": "2026-12-04T19:41:01+00:00",
+        "link": "https://www.zdnet.com/tech/seagate-state-of-date-value-report-storage-study/",
+        "label": "AI artistok",
+        "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-1365763923.jpg",
+        "score": 3.7
+      },
+      {
+        "id": "5383725d35",
+        "title": "Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them",
+        "source": "The Decoder",
+        "published": "2026-12-04T15:18:53+00:00",
+        "link": "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/",
+        "label": "AI artistok",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/bill_gates_synthwave.png",
+        "score": 3.7
+      },
+      {
+        "id": "3b3c904074",
+        "title": "YouTube Cuts Subscription Royalties for AI Music, Rolls Out Detector for Audio Deepfakes",
+        "source": "PC MAG",
+        "published": "2026-12-05T13:21:37+00:00",
+        "link": "https://www.pcmag.com/news/youtube-cuts-subscription-royalties-for-ai-music-rolls-out-detector-for",
+        "label": "AI artistok",
+        "image": null,
+        "score": 3.5
       }
     ]
   },
-  "errors": [
-    {
-      "source": "Telex",
-      "message": "403 Client Error: Forbidden for url: https://telex.hu/rss",
-      "streak": 1
-    }
-  ],
+  "errors": [],
   "sources": [
     {
       "name": "The Verge",
       "topic": "ai",
       "ok": true,
       "fetched": 10,
-      "kept": 3
+      "kept": 1
     },
     {
       "name": "CG Channel",
@@ -133,7 +117,7 @@
       "topic": "ai",
       "ok": true,
       "fetched": 20,
-      "kept": 0
+      "kept": 1
     },
     {
       "name": "The Decoder",
@@ -147,29 +131,28 @@
       "topic": "ai",
       "ok": true,
       "fetched": 40,
-      "kept": 2
+      "kept": 0
     },
     {
       "name": "Telex",
       "topic": "ai",
-      "ok": false,
-      "fetched": 0,
-      "kept": 0,
-      "fail_streak": 1
+      "ok": true,
+      "fetched": 50,
+      "kept": 0
     },
     {
       "name": "zdnet",
       "topic": "ai",
       "ok": true,
       "fetched": 25,
-      "kept": 0
+      "kept": 1
     },
     {
       "name": "PC MAG",
       "topic": "ai",
       "ok": true,
       "fetched": 100,
-      "kept": 1
+      "kept": 2
     },
     {
       "name": "It's nice that",
