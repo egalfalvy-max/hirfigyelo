@@ -1,6 +1,116 @@
 {
   "items": [
     {
+      "id": "f8907594b1",
+      "title": "Pangram's own CEO says people trust the AI detector more than they should",
+      "source": "The Decoder",
+      "published": "2026-12-06T11:44:43+00:00",
+      "link": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/",
+      "label": "AI artistok",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/07/pangram_logo.png",
+      "score": 3.7,
+      "topic": "ai"
+    },
+    {
+      "id": "1a3c072d28",
+      "title": "AI models may be building Plato's vision of one shared factual world",
+      "source": "The Decoder",
+      "published": "2026-12-06T11:10:17+00:00",
+      "link": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/",
+      "label": "AI artistok",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/platos_key.png",
+      "score": 3.7,
+      "topic": "ai"
+    },
+    {
+      "id": "b530791d75",
+      "title": "AI Could Wipe Out Humanity In A Few Years, Anthropic Investor Warns",
+      "source": "Mashable",
+      "published": "2026-12-06T11:09:51+00:00",
+      "link": "https://in.mashable.com/tech/116946/ai-could-wipe-out-humanity-in-a-few-years-anthropic-investor-warns",
+      "label": "AI artistok",
+      "image": "https://sm.mashable.com/mashable_in/photo/default/artificail-intellgence_w9v5.jpg",
+      "score": 4.1,
+      "topic": "ai"
+    },
+    {
+      "id": "3952a7933b",
+      "title": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
+      "source": "The Decoder",
+      "published": "2026-12-06T09:57:43+00:00",
+      "link": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+      "label": "AI artistok",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/poincare_proof.png",
+      "score": 3.7,
+      "topic": "ai"
+    },
+    {
+      "id": "747173fb54",
+      "title": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web",
+      "source": "The Decoder",
+      "published": "2026-12-06T09:47:05+00:00",
+      "link": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
+      "label": "Reklám & film",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/Ai2-Logo-Wall-GPT-Image-2.jpg",
+      "score": 8.45,
+      "topic": "ai"
+    },
+    {
+      "id": "62a3b752f6",
+      "title": "Az OpenAI és az Anthropic is talált sebezhetőségeket az internetes titkosítási rendszerekben",
+      "source": "Telex",
+      "published": "2026-12-06T09:30:06+00:00",
+      "link": "https://telex.hu/techtud/2026/12/06/openai-anthropic-internetes-titkositas-nemzetbiztonsagi-ugynokseg",
+      "label": "Modellek & motion",
+      "image": "https://assets.telex.hu/images/20261206/1796549277-temp-daih9eq4kqqvfigllip_cimlap-normal.jpg",
+      "score": 5.4,
+      "topic": "ai"
+    },
+    {
+      "id": "ae81766597",
+      "title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
+      "source": "The Decoder",
+      "published": "2026-12-05T20:04:56+00:00",
+      "link": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
+      "label": "AI artistok",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_anthropic-2.png",
+      "score": 3.7,
+      "topic": "ai"
+    },
+    {
+      "id": "145723ac7c",
+      "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
+      "source": "The Decoder",
+      "published": "2026-12-05T16:07:52+00:00",
+      "link": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+      "label": "AI artistok",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/anti_china_destillation_firewall.png",
+      "score": 3.7,
+      "topic": "ai"
+    },
+    {
+      "id": "a7d20a214c",
+      "title": "Doordash confirms hackers used AI tools to breach customer data across four countries",
+      "source": "The Decoder",
+      "published": "2026-12-05T15:36:48+00:00",
+      "link": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/",
+      "label": "AI artistok",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/doordash.png",
+      "score": 3.7,
+      "topic": "ai"
+    },
+    {
+      "id": "84099a80f3",
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "source": "The Verge",
+      "published": "2026-12-05T15:00:00+00:00",
+      "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "label": "AI artistok",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "score": 4.5,
+      "topic": "ai"
+    },
+    {
       "id": "b16d7c2880",
       "title": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast",
       "source": "The Decoder",
@@ -558,61 +668,6 @@
       "link": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
       "label": "AI artistok",
       "image": "https://the-decoder.com/wp-content/uploads/2026/03/terence_tao_ai_math.png",
-      "score": 3.7,
-      "topic": "ai"
-    },
-    {
-      "id": "111d24e8cc",
-      "title": "Samsung's Camera App to Get New Siri-Style AI Features",
-      "source": "PC MAG",
-      "published": "2026-11-28T13:58:49+00:00",
-      "link": "https://www.pcmag.com/news/samsungs-camera-app-to-get-new-siri-style-ai-features",
-      "label": "AI artistok",
-      "image": null,
-      "score": 3.5,
-      "topic": "ai"
-    },
-    {
-      "id": "2709044ad7",
-      "title": "Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots",
-      "source": "The Decoder",
-      "published": "2026-11-28T10:48:18+00:00",
-      "link": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/",
-      "label": "AI artistok",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/11/embo_logo.png",
-      "score": 3.7,
-      "topic": "ai"
-    },
-    {
-      "id": "dfe2badd46",
-      "title": "OpenAI countersues Apple over trade secret theft and alleged coercion of shared suppliers",
-      "source": "The Decoder",
-      "published": "2026-11-27T19:38:37+00:00",
-      "link": "https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/",
-      "label": "Szabályozás",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/11/openai_apple.png",
-      "score": 5.2,
-      "topic": "ai"
-    },
-    {
-      "id": "07fea5b0e7",
-      "title": "OpenAI is building \"Athena\" data platform to cut down on AI agent guesswork",
-      "source": "The Decoder",
-      "published": "2026-11-27T16:05:23+00:00",
-      "link": "https://the-decoder.com/openai-is-building-athena-data-platform-to-cut-down-on-ai-agent-guesswork/",
-      "label": "AI artistok",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/10/openai_logo-1.png",
-      "score": 3.7,
-      "topic": "ai"
-    },
-    {
-      "id": "2aeb5c7ea9",
-      "title": "Rockstar's AI dilemma: Can GTA 6's staggered release model survive coding agents?",
-      "source": "The Decoder",
-      "published": "2026-11-27T15:37:47+00:00",
-      "link": "https://the-decoder.com/rockstars-ai-dilemma-can-gta-6s-staggered-release-model-survive-coding-agents/",
-      "label": "AI artistok",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/11/Rockstar-logo-reihe.png",
       "score": 3.7,
       "topic": "ai"
     }
