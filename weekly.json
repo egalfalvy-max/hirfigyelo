@@ -1,108 +1,108 @@
 {
-  "generated_at": "2026-11-30T16:32:01.352251+00:00",
-  "from": "2026-11-23T16:32:01.352251+00:00",
-  "to": "2026-11-30T16:32:01.352251+00:00",
+  "generated_at": "2026-12-07T16:37:52.114291+00:00",
+  "from": "2026-11-30T16:37:52.114291+00:00",
+  "to": "2026-12-07T16:37:52.114291+00:00",
   "topics": {
     "ai": [
       {
-        "id": "b7688b233a",
-        "title": "Creative jobs are changing faster than students can train for them, says D&AD",
-        "source": "Creative Boom",
-        "published": "2026-11-30T13:00:00+00:00",
-        "link": "https://www.creativeboom.com/news/creative-jobs-are-changing-faster-than-students-can-train-for-them-says-dad/",
-        "label": "Reklám & film",
-        "image": "https://media.creativeboom.com/aa4e7bec-ed8b-46b2-9713-ce4b2c6b8395/conversions/6f7e0f59ee3063e6ee29249aa74d99e8da8ee256-medium.webp",
-        "score": 20.85
-      },
-      {
-        "id": "7386512707",
-        "title": "Booms & Shakes: who’s moved where in November, from Neville Brody to Uber’s creative leader",
-        "source": "Creative Boom",
-        "published": "2026-11-24T07:00:00+00:00",
-        "link": "https://www.creativeboom.com/news/booms-shakes-novembers-biggest-creative-industry-moves-from-neville-brody-to-apples-agency/",
+        "id": "2fbb944293",
+        "title": "Taylor Swift Raises Alarm Over AI, Says Artists Need ‘Guardrails And Gatekeeping’",
+        "source": "Mashable",
+        "published": "2026-12-03T06:10:04+00:00",
+        "link": "https://in.mashable.com/tech/116842/taylor-swift-raises-alarm-over-ai-says-artists-need-guardrails-and-gatekeeping",
         "label": "AI artistok",
-        "image": "https://media.creativeboom.com/d9c721bf-2f26-4752-83b1-442830d647a7/conversions/b086feef9f5989bfeaedda920dcae05cf585d31a-medium.webp",
+        "image": "https://sm.mashable.com/mashable_in/photo/default/z3wq-2026-12-03t113339106_b8fv.jpg",
         "score": 16.1
       },
       {
-        "id": "4c309fc416",
-        "title": "Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation",
-        "source": "The Decoder",
-        "published": "2026-11-30T14:55:18+00:00",
-        "link": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/",
-        "label": "AI artistok",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/11/anthropic_claude_logo.png",
-        "score": 15.7
-      },
-      {
-        "id": "bce8acca81",
-        "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
-        "source": "The Verge",
-        "published": "2026-11-30T15:10:04+00:00",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
-        "label": "AI artistok",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STK202_DARIO_AMODEI_CVIRGINIA_C.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "score": 14.5
-      },
-      {
-        "id": "1abbeffa2a",
-        "title": "OpenAI wants companies to trust it with sensitive work by promising not to look at their data",
-        "source": "The Decoder",
-        "published": "2026-11-25T18:22:02+00:00",
-        "link": "https://the-decoder.com/openai-wants-companies-to-trust-it-with-sensitive-work-by-promising-not-to-look-at-their-data/",
-        "label": "Modellek & motion",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/10/openai_logo-1.png",
-        "score": 14.2
-      },
-      {
-        "id": "2c3fa11ed2",
-        "title": "Discover BOT VFX’s hybrid AI VFX pipeline for Young Washington",
-        "source": "CG Channel",
-        "published": "2026-11-24T15:45:42+00:00",
-        "link": "https://www.cgchannel.com/2026/11/discover-bot-vfxs-hybrid-ai-vfx-pipeline-for-young-washington/",
-        "label": "Reklám & film",
-        "image": null,
-        "score": 12.85
-      },
-      {
-        "id": "82110fbe1c",
-        "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
-        "source": "The Verge",
-        "published": "2026-11-30T15:15:41+00:00",
-        "link": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
-        "label": "Reklám & film",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/siri-ai.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "score": 11.25
-      },
-      {
-        "id": "9136aa5e82",
-        "title": "Anthropic CEO Dario Amodei says letting AI govern society would be \"a bad idea\"",
-        "source": "The Decoder",
-        "published": "2026-11-25T20:15:50+00:00",
-        "link": "https://the-decoder.com/anthropic-ceo-dario-amodei-says-letting-ai-govern-society-would-be-a-bad-idea/",
-        "label": "AI artistok",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/09/anthropic_amodei.png",
-        "score": 10.7
-      },
-      {
-        "id": "0a95f1b09b",
-        "title": "Now Google’s Familiar Faces AI feature works on Walmart’s $35 smart home camera too",
-        "source": "The Verge",
-        "published": "2026-11-26T00:04:34+00:00",
-        "link": "https://www.theverge.com/tech/1042938/google-home-familiar-faces-onn-cameras",
-        "label": "Modellek & motion",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23451196/acastro_220510_STK123_0002.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "score": 10.0
-      },
-      {
-        "id": "8726b4bf08",
-        "title": "What’s the answer to a sea of lookalike AI brands? A fossilised typewriter, a flight delay and hand-drawn cave art",
+        "id": "07f64db2a1",
+        "title": "How Art&Graft made clinical AI feel human",
         "source": "Creative Boom",
-        "published": "2026-11-24T06:15:00+00:00",
-        "link": "https://www.creativeboom.com/news/whats-the-answer-to-a-sea-of-lookalike-ai-brands-a-fossilised-typewriter-a-flight-delay-and-some-hand-drawn-cave-art-of-course/",
+        "published": "2026-12-02T07:15:00+00:00",
+        "link": "https://www.creativeboom.com/news/how-artgraft-made-clinical-ai-feel-human/",
         "label": "Reklám & film",
-        "image": "https://media.creativeboom.com/d355dcde-7dfa-4311-b282-7c9a257729ff/conversions/42bf54b935d184a393ec90d6c1322d5baf371b97-medium.webp",
-        "score": 9.85
+        "image": "https://media.creativeboom.com/e52eaceb-ef19-4e0e-8db3-b36e801e30d4/conversions/e64ddd04c11b4d6e66dceabd4dc81dd620b0d82c-medium.webp",
+        "score": 15.85
+      },
+      {
+        "id": "3025dfcdc8",
+        "title": "When we asked creative leaders for their 2027 predictions, they all came up with the same answer",
+        "source": "Creative Boom",
+        "published": "2026-12-07T07:15:00+00:00",
+        "link": "https://www.creativeboom.com/insight/when-we-asked-creative-leaders-for-their-2027-predictions-they-all-came-up-with-the-same-answer/",
+        "label": "Modellek & motion",
+        "image": "https://media.creativeboom.com/74c993b7-76cc-43b6-8391-b233b36724df/conversions/b7b64b483383c22ade21cf2f70eed46fceda6c01-medium.webp",
+        "score": 13.6
+      },
+      {
+        "id": "1386aadd75",
+        "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+        "source": "The Verge",
+        "published": "2026-12-02T19:01:43+00:00",
+        "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+        "label": "AI artistok",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK255_Google_Gemini_B.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "score": 12.5
+      },
+      {
+        "id": "163b306f08",
+        "title": "G42 CEO Peng Xiao warns global AI rules will arrive too late to stop a major cybersecurity or biotech incident",
+        "source": "The Decoder",
+        "published": "2026-12-07T12:04:44+00:00",
+        "link": "https://the-decoder.com/g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident/",
+        "label": "AI artistok",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/G42-Pen-Xiao-Gitex2026-Dez-scaled.jpg",
+        "score": 11.7
+      },
+      {
+        "id": "dd65416516",
+        "title": "Rumors of the encryption AI apocalypse keep coming",
+        "source": "The Verge",
+        "published": "2026-12-03T22:59:14+00:00",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+        "label": "Reklám & film",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK453_Privacy_D_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "score": 9.25
+      },
+      {
+        "id": "82e96dbef6",
+        "title": "OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators",
+        "source": "The Decoder",
+        "published": "2026-12-03T19:53:21+00:00",
+        "link": "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/",
+        "label": "Modellek & motion",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_lightcone.png",
+        "score": 9.2
+      },
+      {
+        "id": "6d9a506381",
+        "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
+        "source": "The Decoder",
+        "published": "2026-12-03T19:21:05+00:00",
+        "link": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
+        "label": "Modellek & motion",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/google-xray_logo.png",
+        "score": 9.2
+      },
+      {
+        "id": "d356c8e2aa",
+        "title": "Nvidia teams up with AI labs and cybersecurity firms to build its next generation of open AI models",
+        "source": "The Decoder",
+        "published": "2026-12-01T17:08:05+00:00",
+        "link": "https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/",
+        "label": "Modellek & motion",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/08/nvidia_logo.png",
+        "score": 9.2
+      },
+      {
+        "id": "747173fb54",
+        "title": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web",
+        "source": "The Decoder",
+        "published": "2026-12-06T09:47:05+00:00",
+        "link": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
+        "label": "Reklám & film",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/Ai2-Logo-Wall-GPT-Image-2.jpg",
+        "score": 8.45
       }
     ]
   }

@@ -1,6 +1,94 @@
 {
   "items": [
     {
+      "id": "5ecb3db7e2",
+      "title": "Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state safety rules",
+      "source": "The Decoder",
+      "published": "2026-12-07T16:09:36+00:00",
+      "link": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/",
+      "label": "AI artistok",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_lobby-1-scaled.png",
+      "score": 5.7,
+      "topic": "ai"
+    },
+    {
+      "id": "7afd873653",
+      "title": "Welcome to the age of AI paranoia",
+      "source": "The Verge",
+      "published": "2026-12-07T12:30:00+00:00",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+      "label": "Reklám & film",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Shrek.gif?quality=90&strip=all&crop=0,0,100,100",
+      "score": 6.25,
+      "topic": "ai"
+    },
+    {
+      "id": "8b0f9049d0",
+      "title": "Sam Altman Says AI Could Make Everyone Richer, But There’s A Twist: People May Work Less",
+      "source": "Mashable",
+      "published": "2026-12-07T12:11:57+00:00",
+      "link": "https://in.mashable.com/tech/116984/sam-altman-says-ai-could-make-everyone-richer-but-theres-a-twist-people-may-work-less",
+      "label": "AI artistok",
+      "image": "https://sm.mashable.com/mashable_in/photo/default/z3wq-2026-12-07t170818507_djxw.jpg",
+      "score": 4.1,
+      "topic": "ai"
+    },
+    {
+      "id": "163b306f08",
+      "title": "G42 CEO Peng Xiao warns global AI rules will arrive too late to stop a major cybersecurity or biotech incident",
+      "source": "The Decoder",
+      "published": "2026-12-07T12:04:44+00:00",
+      "link": "https://the-decoder.com/g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident/",
+      "label": "AI artistok",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/G42-Pen-Xiao-Gitex2026-Dez-scaled.jpg",
+      "score": 11.7,
+      "topic": "ai"
+    },
+    {
+      "id": "4118d8e526",
+      "title": "Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out",
+      "source": "The Decoder",
+      "published": "2026-12-07T11:30:28+00:00",
+      "link": "https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/",
+      "label": "AI artistok",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/GITEX-2026-DigitalBridge.jpg",
+      "score": 3.7,
+      "topic": "ai"
+    },
+    {
+      "id": "40049c5edf",
+      "title": "US intelligence wants new limits on AI research that could one day help crack the internet's encryption",
+      "source": "The Decoder",
+      "published": "2026-12-07T09:37:20+00:00",
+      "link": "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/",
+      "label": "AI artistok",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/krypto_synthwave.png",
+      "score": 3.7,
+      "topic": "ai"
+    },
+    {
+      "id": "3025dfcdc8",
+      "title": "When we asked creative leaders for their 2027 predictions, they all came up with the same answer",
+      "source": "Creative Boom",
+      "published": "2026-12-07T07:15:00+00:00",
+      "link": "https://www.creativeboom.com/insight/when-we-asked-creative-leaders-for-their-2027-predictions-they-all-came-up-with-the-same-answer/",
+      "label": "Modellek & motion",
+      "image": "https://media.creativeboom.com/74c993b7-76cc-43b6-8391-b233b36724df/conversions/b7b64b483383c22ade21cf2f70eed46fceda6c01-medium.webp",
+      "score": 13.6,
+      "topic": "ai"
+    },
+    {
+      "id": "0cae870ff0",
+      "title": "Cloudflare CEO Flags AI Threats To Passwords And Bank Accounts, Google And Others Issue Warning",
+      "source": "Mashable",
+      "published": "2026-12-07T06:30:02+00:00",
+      "link": "https://in.mashable.com/tech/116962/cloudflare-ceo-flags-ai-threats-to-passwords-and-bank-accounts-google-and-others-issue-warning",
+      "label": "AI artistok",
+      "image": "https://sm.mashable.com/mashable_in/photo/default/artificial-intellegence-mash_t3zv.jpg",
+      "score": 4.1,
+      "topic": "ai"
+    },
+    {
       "id": "f8907594b1",
       "title": "Pangram's own CEO says people trust the AI detector more than they should",
       "source": "The Decoder",
@@ -603,72 +691,6 @@
       "label": "Reklám & film",
       "image": "https://the-decoder.com/wp-content/uploads/2026/11/math-crypto.png",
       "score": 5.45,
-      "topic": "ai"
-    },
-    {
-      "id": "8b3104494f",
-      "title": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
-      "source": "The Decoder",
-      "published": "2026-11-29T14:00:22+00:00",
-      "link": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/",
-      "label": "Reklám & film",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/11/nagel_ai_consciousness.png",
-      "score": 8.45,
-      "topic": "ai"
-    },
-    {
-      "id": "321f625cc7",
-      "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
-      "source": "The Decoder",
-      "published": "2026-11-29T12:37:38+00:00",
-      "link": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
-      "label": "AI artistok",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/11/claude_novartis.png",
-      "score": 3.7,
-      "topic": "ai"
-    },
-    {
-      "id": "312b73ba78",
-      "title": "AI's 22-minute archive find has historians wondering whether their math moment has arrived",
-      "source": "The Decoder",
-      "published": "2026-11-29T10:14:12+00:00",
-      "link": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
-      "label": "AI artistok",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/11/ki-historische-dokumente.png",
-      "score": 3.7,
-      "topic": "ai"
-    },
-    {
-      "id": "ec72820f3f",
-      "title": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
-      "source": "The Decoder",
-      "published": "2026-11-29T09:35:23+00:00",
-      "link": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
-      "label": "AI artistok",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/10/openai_logo_earth.png",
-      "score": 3.7,
-      "topic": "ai"
-    },
-    {
-      "id": "3800204630",
-      "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
-      "source": "The Decoder",
-      "published": "2026-11-28T18:46:09+00:00",
-      "link": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
-      "label": "AI artistok",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/11/safety_issues.png",
-      "score": 3.7,
-      "topic": "ai"
-    },
-    {
-      "id": "37efe7ecca",
-      "title": "Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms' proofs \"toxic waste\"",
-      "source": "The Decoder",
-      "published": "2026-11-28T14:45:01+00:00",
-      "link": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
-      "label": "AI artistok",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/03/terence_tao_ai_math.png",
-      "score": 3.7,
       "topic": "ai"
     }
   ]
