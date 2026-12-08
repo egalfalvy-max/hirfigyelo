@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T16:37:52.114291+00:00",
+  "generated_at": "2026-12-08T16:11:12.790546+00:00",
   "window_hours": 36,
   "scoring": "kulcsszavas",
   "topics": {
@@ -15,94 +15,94 @@
         "score": 13.6
       },
       {
-        "id": "163b306f08",
-        "title": "G42 CEO Peng Xiao warns global AI rules will arrive too late to stop a major cybersecurity or biotech incident",
-        "source": "The Decoder",
-        "published": "2026-12-07T12:04:44+00:00",
-        "link": "https://the-decoder.com/g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident/",
+        "id": "078867e471",
+        "title": "AI Is Like A Digital Nuclear Weapon, CIA Chief Warns As China Closes Gap With US",
+        "source": "Mashable",
+        "published": "2026-12-08T07:33:36+00:00",
+        "link": "https://in.mashable.com/tech/117028/ai-is-like-a-digital-nuclear-weapon-cia-chief-warns-as-china-closes-gap-with-us",
+        "label": "Modellek & motion",
+        "image": "https://sm.mashable.com/mashable_in/photo/default/artificial-intellegence-mash_jxnh.jpg",
+        "score": 9.6
+      },
+      {
+        "id": "e8fd003e50",
+        "title": "I find Android Auto’s new Gemini feature for Gmail shockingly useful – here’s why",
+        "source": "zdnet",
+        "published": "2026-12-08T11:00:00+00:00",
+        "link": "https://www.zdnet.com/innovation/android-auto-gemini-gmail-calendar-updates/",
+        "label": "Modellek & motion",
+        "image": "https://www.zdnet.com/wp-content/uploads/sites/3/PXL_20261207_175655289.jpg",
+        "score": 9.2
+      },
+      {
+        "id": "f5057674b7",
+        "title": "New York Times sues SpaceX over Grok copyright infringement",
+        "source": "The Verge",
+        "published": "2026-12-08T11:35:34+00:00",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+        "label": "Szabályozás",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2297254919.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "score": 9.0
+      },
+      {
+        "id": "d3e0784ae0",
+        "title": "What YouTube's New AI Music Rules Mean For Artists And Listeners",
+        "source": "Mashable",
+        "published": "2026-12-07T20:44:48+00:00",
+        "link": "https://in.mashable.com/digital-culture/117004/what-youtubes-new-ai-music-rules-mean-for-artists-and-listeners",
         "label": "AI artistok",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/G42-Pen-Xiao-Gitex2026-Dez-scaled.jpg",
-        "score": 11.7
+        "image": "https://sm.mashable.com/mashable_in/article/w/what-youtu/what-youtubes-new-ai-music-rules-mean-for-artists-and-listen_xyg8.jpg",
+        "score": 7.1
+      },
+      {
+        "id": "2d927109a3",
+        "title": "Roblox’s AI game-making tool is rolling out in the US",
+        "source": "The Verge",
+        "published": "2026-12-08T14:00:00+00:00",
+        "link": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us",
+        "label": "Modellek & motion",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/04/STK146_Roblox_New.jpg.webp?quality=90&strip=all&crop=0,0,100,100",
+        "score": 7.0
       },
       {
         "id": "bc43c86f30",
-        "title": "Ars Live: How to make sure AI benefits society",
+        "title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
         "source": "Ars Technica",
-        "published": "2026-12-07T16:00:39+00:00",
+        "published": "2026-12-08T14:30:39+00:00",
         "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
         "label": "Modellek & motion",
         "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
         "score": 6.9
       },
       {
-        "id": "7afd873653",
-        "title": "Welcome to the age of AI paranoia",
-        "source": "The Verge",
-        "published": "2026-12-07T12:30:00+00:00",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
-        "label": "Reklám & film",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Shrek.gif?quality=90&strip=all&crop=0,0,100,100",
-        "score": 6.25
-      },
-      {
-        "id": "5ecb3db7e2",
-        "title": "Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state safety rules",
+        "id": "f818f922f5",
+        "title": "Suno wants to label AI music by human effort but won't explain how it measures creativity",
         "source": "The Decoder",
-        "published": "2026-12-07T16:09:36+00:00",
-        "link": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/",
+        "published": "2026-12-08T08:52:05+00:00",
+        "link": "https://the-decoder.com/suno-wants-to-label-ai-music-by-human-effort-but-wont-explain-how-it-measures-creativity/",
         "label": "AI artistok",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_lobby-1-scaled.png",
-        "score": 5.7
+        "image": "https://the-decoder.com/wp-content/uploads/2026/08/suno_ai_logo.png",
+        "score": 6.7
       },
       {
-        "id": "8b0f9049d0",
-        "title": "Sam Altman Says AI Could Make Everyone Richer, But There’s A Twist: People May Work Less",
+        "id": "98bda3ef34",
+        "title": "Global AI Token Generation To Reach 317 Billion Per Second By 2030: Sandisk Report Claims",
         "source": "Mashable",
-        "published": "2026-12-07T12:11:57+00:00",
-        "link": "https://in.mashable.com/tech/116984/sam-altman-says-ai-could-make-everyone-richer-but-theres-a-twist-people-may-work-less",
-        "label": "AI artistok",
-        "image": "https://sm.mashable.com/mashable_in/photo/default/z3wq-2026-12-07t170818507_djxw.jpg",
-        "score": 4.1
+        "published": "2026-12-08T08:56:20+00:00",
+        "link": "https://in.mashable.com/tech/117034/global-ai-token-generation-to-reach-317-billion-per-second-by-2030-sandisk-report-claims",
+        "label": "Modellek & motion",
+        "image": "https://sm.mashable.com/mashable_in/photo/default/super-computer-mash_46ag.jpg",
+        "score": 6.6
       },
       {
-        "id": "0cae870ff0",
-        "title": "Cloudflare CEO Flags AI Threats To Passwords And Bank Accounts, Google And Others Issue Warning",
-        "source": "Mashable",
-        "published": "2026-12-07T06:30:02+00:00",
-        "link": "https://in.mashable.com/tech/116962/cloudflare-ceo-flags-ai-threats-to-passwords-and-bank-accounts-google-and-others-issue-warning",
-        "label": "AI artistok",
-        "image": "https://sm.mashable.com/mashable_in/photo/default/artificial-intellegence-mash_t3zv.jpg",
-        "score": 4.1
-      },
-      {
-        "id": "b530791d75",
-        "title": "AI Could Wipe Out Humanity In A Few Years, Anthropic Investor Warns",
-        "source": "Mashable",
-        "published": "2026-12-06T11:09:51+00:00",
-        "link": "https://in.mashable.com/tech/116946/ai-could-wipe-out-humanity-in-a-few-years-anthropic-investor-warns",
-        "label": "AI artistok",
-        "image": "https://sm.mashable.com/mashable_in/photo/default/artificail-intellgence_w9v5.jpg",
-        "score": 4.1
-      },
-      {
-        "id": "4118d8e526",
-        "title": "Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out",
-        "source": "The Decoder",
-        "published": "2026-12-07T11:30:28+00:00",
-        "link": "https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/",
-        "label": "AI artistok",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/GITEX-2026-DigitalBridge.jpg",
-        "score": 3.7
-      },
-      {
-        "id": "40049c5edf",
-        "title": "US intelligence wants new limits on AI research that could one day help crack the internet's encryption",
-        "source": "The Decoder",
-        "published": "2026-12-07T09:37:20+00:00",
-        "link": "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/",
-        "label": "AI artistok",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/krypto_synthwave.png",
-        "score": 3.7
+        "id": "d33bb535f7",
+        "title": "58% of Gen Z frontline workers plan to quit over AI frustrations, survey says",
+        "source": "zdnet",
+        "published": "2026-12-07T17:23:45+00:00",
+        "link": "https://www.zdnet.com/innovation/ai-implementation-ukg-workplace-intelligence-survey-gen-z/",
+        "label": "Modellek & motion",
+        "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2251578559.jpg",
+        "score": 6.2
       }
     ]
   },
@@ -113,7 +113,7 @@
       "topic": "ai",
       "ok": true,
       "fetched": 10,
-      "kept": 1
+      "kept": 2
     },
     {
       "name": "CG Channel",
@@ -134,7 +134,7 @@
       "topic": "ai",
       "ok": true,
       "fetched": 10,
-      "kept": 4
+      "kept": 1
     },
     {
       "name": "Mashable",
@@ -155,7 +155,7 @@
       "topic": "ai",
       "ok": true,
       "fetched": 25,
-      "kept": 0
+      "kept": 2
     },
     {
       "name": "PC MAG",
