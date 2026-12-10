@@ -1,112 +1,118 @@
 {
-  "generated_at": "2026-12-09T18:40:21.781859+00:00",
+  "generated_at": "2026-12-10T20:32:35.639034+00:00",
   "window_hours": 36,
   "scoring": "kulcsszavas",
   "topics": {
     "ai": [
       {
-        "id": "623145ed06",
-        "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
-        "source": "Ars Technica",
-        "published": "2026-12-08T17:14:00+00:00",
-        "link": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
-        "label": "AI artistok",
-        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Nano-Banana-3-1152x648.png",
-        "score": 12.4
-      },
-      {
-        "id": "078867e471",
-        "title": "AI Is Like A Digital Nuclear Weapon, CIA Chief Warns As China Closes Gap With US",
-        "source": "Mashable",
-        "published": "2026-12-08T07:33:36+00:00",
-        "link": "https://in.mashable.com/tech/117028/ai-is-like-a-digital-nuclear-weapon-cia-chief-warns-as-china-closes-gap-with-us",
-        "label": "Modellek & motion",
-        "image": "https://sm.mashable.com/mashable_in/photo/default/artificial-intellegence-mash_jxnh.jpg",
-        "score": 9.6
-      },
-      {
-        "id": "bc43c86f30",
-        "title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
-        "source": "Ars Technica",
-        "published": "2026-12-08T14:30:39+00:00",
-        "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-        "label": "Modellek & motion",
-        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
-        "score": 6.9
-      },
-      {
-        "id": "f818f922f5",
-        "title": "Suno wants to label AI music by human effort but won't explain how it measures creativity",
+        "id": "dac325a2e4",
+        "title": "Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique",
         "source": "The Decoder",
-        "published": "2026-12-08T08:52:05+00:00",
-        "link": "https://the-decoder.com/suno-wants-to-label-ai-music-by-human-effort-but-wont-explain-how-it-measures-creativity/",
+        "published": "2026-12-10T19:35:48+00:00",
+        "link": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/",
+        "label": "Modellek & motion",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/09/bfl_black_orest_labs_logo-2.png",
+        "score": 9.2
+      },
+      {
+        "id": "d759a4490d",
+        "title": "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation",
+        "source": "The Decoder",
+        "published": "2026-12-10T19:01:31+00:00",
+        "link": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
+        "label": "Szabályozás",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/model_weights_storage.png",
+        "score": 8.2
+      },
+      {
+        "id": "9ad13b658d",
+        "title": "How a Swiss startup turned 50,000 neural networks into training data for a single AI model",
+        "source": "The Decoder",
+        "published": "2026-12-10T12:46:43+00:00",
+        "link": "https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model/",
         "label": "AI artistok",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/08/suno_ai_logo.png",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/theta-00-featured-full.jpg",
         "score": 6.7
       },
       {
-        "id": "98bda3ef34",
-        "title": "Global AI Token Generation To Reach 317 Billion Per Second By 2030: Sandisk Report Claims",
-        "source": "Mashable",
-        "published": "2026-12-08T08:56:20+00:00",
-        "link": "https://in.mashable.com/tech/117034/global-ai-token-generation-to-reach-317-billion-per-second-by-2030-sandisk-report-claims",
-        "label": "Modellek & motion",
-        "image": "https://sm.mashable.com/mashable_in/photo/default/super-computer-mash_46ag.jpg",
-        "score": 6.6
+        "id": "887b80a33c",
+        "title": "Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started",
+        "source": "The Decoder",
+        "published": "2026-12-10T09:27:12+00:00",
+        "link": "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/",
+        "label": "AI artistok",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/08/anthropic_claude.png",
+        "score": 6.7
       },
       {
-        "id": "ece56abd20",
-        "title": "No Signal: The Tech That Died in 2026",
+        "id": "fe718f021e",
+        "title": "Meta brings the foundation model approach behind modern AI to brain research",
+        "source": "The Decoder",
+        "published": "2026-12-10T08:32:45+00:00",
+        "link": "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/",
+        "label": "AI artistok",
+        "image": "https://the-decoder.com/wp-content/uploads/2025/02/meta-brain-decoding.jpg",
+        "score": 6.7
+      },
+      {
+        "id": "875c3a8dc0",
+        "title": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
+        "source": "The Decoder",
+        "published": "2026-12-10T20:20:21+00:00",
+        "link": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
+        "label": "Modellek & motion",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_duet_logos.png",
+        "score": 6.2
+      },
+      {
+        "id": "e5cd6710ff",
+        "title": "sculptural chef hats and checkered aprons turn restaurant into runway at dutch design week",
+        "source": "Design Boom",
+        "published": "2026-12-09T19:10:20+00:00",
+        "link": "https://www.designboom.com/art/sculptural-chef-hats-checkered-aprons-restaurant-runway-dutch-design-week-afternoon-tea-reality-reality-psd/",
+        "label": "Modellek & motion",
+        "image": "https://www.designboom.com/wp-content/uploads/2026/12/afternoon-tea-reality-reality-psd-fashion-gastronomy-performance-restaurant-designboom-700-500x400-22b08q85r768.jpg",
+        "score": 6.2
+      },
+      {
+        "id": "f80ffeef30",
+        "title": "'It Sort of Doesn't Matter What You Think': Ubuntu Is Going All-In on AI",
         "source": "PC MAG",
-        "published": "2026-12-08T19:36:41+00:00",
-        "link": "https://www.pcmag.com/news/no-signal-tech-that-died-in-2026-sora-cybertruck-oneplus-bioware-vevo",
+        "published": "2026-12-10T13:00:00+00:00",
+        "link": "https://www.pcmag.com/opinions/it-sort-of-doesnt-matter-what-you-think-ubuntu-is-going-all-in-on-ai",
         "label": "Modellek & motion",
         "image": null,
         "score": 6.0
       },
       {
-        "id": "7fe7b21405",
-        "title": "Rivian is bringing Claude, OpenAI Voice, and route-timed Starbucks orders to its EVs",
+        "id": "fac54f2452",
+        "title": "Less Than 2 Weeks Left to Claim Your Part of Apple's $250 Million Siri AI Settlement",
+        "source": "PC MAG",
+        "published": "2026-12-09T22:36:24+00:00",
+        "link": "https://www.pcmag.com/news/hurry-to-claim-part-of-apple-250-million-siri-ai-settlement-dec-21-deadline",
+        "label": "Szabályozás",
+        "image": null,
+        "score": 5.0
+      },
+      {
+        "id": "d02666a730",
+        "title": "Google’s new Gemini transcription models are built right into the app",
         "source": "The Verge",
-        "published": "2026-12-09T18:15:00+00:00",
-        "link": "https://www.theverge.com/transportation/1052679/rivian-openai-anthropic-ai-rap1-chip-production",
+        "published": "2026-12-10T19:29:32+00:00",
+        "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
         "label": "AI artistok",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/268434_Rivian_Factory_ATahlier_0015.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/STK255_Google_Gemini_D.jpg?quality=90&strip=all&crop=0,0,100,100",
         "score": 4.5
-      },
-      {
-        "id": "6bc4b238dc",
-        "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
-        "source": "Ars Technica",
-        "published": "2026-12-08T19:22:29+00:00",
-        "link": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
-        "label": "AI artistok",
-        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg",
-        "score": 4.4
-      },
-      {
-        "id": "d3b960e9bc",
-        "title": "Anthropic Chief Says America Cannot Pause AI Race While China Continues Its Push",
-        "source": "Mashable",
-        "published": "2026-12-08T07:36:47+00:00",
-        "link": "https://in.mashable.com/tech/117032/anthropic-chief-says-america-cannot-pause-ai-race-while-china-continues-its-push",
-        "label": "AI artistok",
-        "image": "https://sm.mashable.com/mashable_in/photo/default/anthropic-ceo_8fha.jpg",
-        "score": 4.1
-      },
-      {
-        "id": "2e80f8f501",
-        "title": "Reddit thought I was a teen and restricted my account – but I fixed it in seconds",
-        "source": "zdnet",
-        "published": "2026-12-09T18:06:28+00:00",
-        "link": "https://www.zdnet.com/business/reddit-age-verification-how-to-fix-remove-teen-restrictions/",
-        "label": "AI artistok",
-        "image": "https://www.zdnet.com/wp-content/uploads/sites/3/1_c62095.jpg",
-        "score": 3.7
       }
     ]
   },
-  "errors": [],
+  "errors": [
+    {
+      "source": "Telex",
+      "message": "403 Client Error: Forbidden for url: https://telex.hu/rss",
+      "streak": 1
+    }
+  ],
   "sources": [
     {
       "name": "The Verge",
@@ -127,42 +133,43 @@
       "topic": "ai",
       "ok": true,
       "fetched": 20,
-      "kept": 3
+      "kept": 0
     },
     {
       "name": "The Decoder",
       "topic": "ai",
       "ok": true,
       "fetched": 10,
-      "kept": 1
+      "kept": 6
     },
     {
       "name": "Mashable",
       "topic": "ai",
       "ok": true,
       "fetched": 40,
-      "kept": 3
+      "kept": 0
     },
     {
       "name": "Telex",
       "topic": "ai",
-      "ok": true,
-      "fetched": 50,
-      "kept": 0
+      "ok": false,
+      "fetched": 0,
+      "kept": 0,
+      "fail_streak": 1
     },
     {
       "name": "zdnet",
       "topic": "ai",
       "ok": true,
       "fetched": 25,
-      "kept": 1
+      "kept": 0
     },
     {
       "name": "PC MAG",
       "topic": "ai",
       "ok": true,
       "fetched": 100,
-      "kept": 1
+      "kept": 2
     },
     {
       "name": "It's nice that",
@@ -183,7 +190,7 @@
       "topic": "ai",
       "ok": true,
       "fetched": 10,
-      "kept": 0
+      "kept": 1
     },
     {
       "name": "Design Milk",
