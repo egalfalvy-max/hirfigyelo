@@ -1,18 +1,38 @@
 {
-  "generated_at": "2026-12-13T19:41:41.842447+00:00",
+  "generated_at": "2026-12-14T21:56:41.798795+00:00",
   "window_hours": 36,
   "scoring": "kulcsszavas",
   "topics": {
     "ai": [
       {
-        "id": "e00583a93a",
-        "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
-        "source": "The Decoder",
-        "published": "2026-12-12T12:41:15+00:00",
-        "link": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
-        "label": "Modellek & motion",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/molmo-3-01-hero.jpg",
-        "score": 9.2
+        "id": "dd37e908e1",
+        "title": "medieval folklore and ecologies of AI inspire BGGB studio’s furniture and textile collection",
+        "source": "Design Boom",
+        "published": "2026-12-14T19:10:42+00:00",
+        "link": "https://www.designboom.com/design/medieval-folklore-ecologies-ai-bggb-studio-furniture-textile-arqua-manuscript-collection/",
+        "label": "Reklám & film",
+        "image": "https://www.designboom.com/wp-content/uploads/2026/12/arqua-manuscript-collection-bggb-studio-artificial-intelligence-furniture-textiles-designboom-700-500x400-22b08q85r176.jpg",
+        "score": 8.45
+      },
+      {
+        "id": "a88f38f77d",
+        "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+        "source": "The Verge",
+        "published": "2026-12-14T19:00:00+00:00",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+        "label": "AI artistok",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Titlecard.png?quality=90&strip=all&crop=0,0,100,100",
+        "score": 7.5
+      },
+      {
+        "id": "ae77276cff",
+        "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+        "source": "The Verge",
+        "published": "2026-12-14T17:37:01+00:00",
+        "link": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+        "label": "AI artistok",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2301906289.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "score": 7.5
       },
       {
         "id": "8e2e2cdefa",
@@ -25,54 +45,64 @@
         "score": 6.6
       },
       {
-        "id": "93c57acb80",
-        "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
-        "source": "The Decoder",
-        "published": "2026-12-12T18:41:18+00:00",
-        "link": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
-        "label": "Modellek & motion",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_code.png",
-        "score": 6.2
-      },
-      {
-        "id": "59d26c23f9",
-        "title": "OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds",
-        "source": "The Decoder",
-        "published": "2026-12-12T12:20:45+00:00",
-        "link": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/",
+        "id": "d0e60e7af0",
+        "title": "Anthropic vs. OpenAI: Which actually takes AI safety more seriously?",
+        "source": "zdnet",
+        "published": "2026-12-14T17:05:40+00:00",
+        "link": "https://www.zdnet.com/innovation/anthropic-openai-most-safety-conscious-ai-lab/",
         "label": "Reklám & film",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_data_delivery.jpg",
+        "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2278034881.jpg",
         "score": 5.45
       },
       {
-        "id": "be3cd8a122",
-        "title": "OpenAI’s new water and power numbers are missing the big picture",
-        "source": "The Verge",
-        "published": "2026-12-12T17:24:57+00:00",
-        "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-        "label": "AI artistok",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_D.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "score": 4.5
+        "id": "68c2cd6361",
+        "title": "Rekordszámú, 995 alkotást neveztek a jövő évi Magyar Filmszemlére",
+        "source": "Telex",
+        "published": "2026-12-14T10:24:40+00:00",
+        "link": "https://telex.hu/after/2026/12/14/magyar-filmszemle-rekord-nevezes-2027-februar-1-7",
+        "label": "Reklám & film",
+        "image": "https://assets.telex.hu/images/20261214/1797243485-temp-nqik8oioosjvemmlpmj_cimlap-normal.jpg",
+        "score": 4.65
       },
       {
-        "id": "d608eb4dd0",
-        "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
+        "id": "b7ec5f09b0",
+        "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
         "source": "The Decoder",
-        "published": "2026-12-13T11:22:52+00:00",
-        "link": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+        "published": "2026-12-14T20:08:32+00:00",
+        "link": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
         "label": "AI artistok",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/09/openai_math_solutions.png",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_skydive.png",
         "score": 3.7
       },
       {
-        "id": "d8ab0c0414",
-        "title": "Nano Banana 3 Is Eerily Good at Editing Photos: 10 Tricks to Try in Gemini",
-        "source": "PC MAG",
-        "published": "2026-12-12T13:00:00+00:00",
-        "link": "https://www.pcmag.com/news/nano-banana-3-is-eerily-good-at-editing-photos-10-tricks-to-try-in-gemini",
+        "id": "0bd4691100",
+        "title": "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
+        "source": "The Decoder",
+        "published": "2026-12-14T18:52:49+00:00",
+        "link": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
         "label": "AI artistok",
-        "image": null,
-        "score": 3.5
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_gemini_agent.png",
+        "score": 3.7
+      },
+      {
+        "id": "232b066ae0",
+        "title": "DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control",
+        "source": "The Decoder",
+        "published": "2026-12-14T16:07:19+00:00",
+        "link": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/",
+        "label": "AI artistok",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/06/deepseek_red_whale.png",
+        "score": 3.7
+      },
+      {
+        "id": "d030aeaf0f",
+        "title": "Blocking AI from cryptography research could backfire on cybersecurity, expert argues",
+        "source": "The Decoder",
+        "published": "2026-12-14T15:19:57+00:00",
+        "link": "https://the-decoder.com/blocking-ai-from-cryptography-research-could-backfire-on-cybersecurity-expert-argues/",
+        "label": "AI artistok",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/cryptography_research_risk.jpg",
+        "score": 3.7
       }
     ]
   },
@@ -83,7 +113,7 @@
       "topic": "ai",
       "ok": true,
       "fetched": 10,
-      "kept": 1
+      "kept": 2
     },
     {
       "name": "CG Channel",
@@ -118,21 +148,21 @@
       "topic": "ai",
       "ok": true,
       "fetched": 50,
-      "kept": 0
+      "kept": 1
     },
     {
       "name": "zdnet",
       "topic": "ai",
       "ok": true,
       "fetched": 25,
-      "kept": 0
+      "kept": 1
     },
     {
       "name": "PC MAG",
       "topic": "ai",
       "ok": true,
       "fetched": 100,
-      "kept": 1
+      "kept": 0
     },
     {
       "name": "It's nice that",
@@ -153,7 +183,7 @@
       "topic": "ai",
       "ok": true,
       "fetched": 10,
-      "kept": 0
+      "kept": 1
     },
     {
       "name": "Design Milk",

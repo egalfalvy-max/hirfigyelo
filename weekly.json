@@ -1,108 +1,108 @@
 {
-  "generated_at": "2026-12-07T16:37:52.114291+00:00",
-  "from": "2026-11-30T16:37:52.114291+00:00",
-  "to": "2026-12-07T16:37:52.114291+00:00",
+  "generated_at": "2026-12-14T21:56:41.798795+00:00",
+  "from": "2026-12-07T21:56:41.798795+00:00",
+  "to": "2026-12-14T21:56:41.798795+00:00",
   "topics": {
     "ai": [
       {
-        "id": "2fbb944293",
-        "title": "Taylor Swift Raises Alarm Over AI, Says Artists Need ‘Guardrails And Gatekeeping’",
+        "id": "fb096f883c",
+        "title": "Midjourney is back with a major V9 update to its AI image generator",
+        "source": "The Decoder",
+        "published": "2026-12-11T19:43:33+00:00",
+        "link": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
+        "label": "Modellek & motion",
+        "image": "https://the-decoder.com/wp-content/uploads/2024/09/midjourney_logo_of_a_sailing_boat_wireframes_with_blue_lines-Midjourney.png",
+        "score": 17.2
+      },
+      {
+        "id": "c4d283eb67",
+        "title": "AI fan films have none of their low-budget predecessors’ human charm",
+        "source": "The Verge",
+        "published": "2026-12-12T12:00:00+00:00",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+        "label": "Reklám & film",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&strip=all&crop=0,0,92.466247558594,94.906056078174",
+        "score": 13.25
+      },
+      {
+        "id": "e0571b73d8",
+        "title": "Film-quality simulation in real time: ZibraGDS 1.0 makes its debut",
+        "source": "CG Channel",
+        "published": "2026-12-11T05:10:25+00:00",
+        "link": "https://www.cgchannel.com/2026/12/film-quality-simulation-in-real-time-zibragds-1-0-debuts-at-siggraph-asia/",
+        "label": "Reklám & film",
+        "image": null,
+        "score": 12.85
+      },
+      {
+        "id": "623145ed06",
+        "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+        "source": "Ars Technica",
+        "published": "2026-12-08T17:14:00+00:00",
+        "link": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+        "label": "AI artistok",
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Nano-Banana-3-1152x648.png",
+        "score": 12.4
+      },
+      {
+        "id": "b981da76d3",
+        "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+        "source": "The Verge",
+        "published": "2026-12-11T19:00:00+00:00",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+        "label": "AI artistok",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-1.36.25-PM.png?quality=90&strip=all&crop=0,0,100,100",
+        "score": 11.5
+      },
+      {
+        "id": "078867e471",
+        "title": "AI Is Like A Digital Nuclear Weapon, CIA Chief Warns As China Closes Gap With US",
         "source": "Mashable",
-        "published": "2026-12-03T06:10:04+00:00",
-        "link": "https://in.mashable.com/tech/116842/taylor-swift-raises-alarm-over-ai-says-artists-need-guardrails-and-gatekeeping",
-        "label": "AI artistok",
-        "image": "https://sm.mashable.com/mashable_in/photo/default/z3wq-2026-12-03t113339106_b8fv.jpg",
-        "score": 16.1
-      },
-      {
-        "id": "07f64db2a1",
-        "title": "How Art&Graft made clinical AI feel human",
-        "source": "Creative Boom",
-        "published": "2026-12-02T07:15:00+00:00",
-        "link": "https://www.creativeboom.com/news/how-artgraft-made-clinical-ai-feel-human/",
-        "label": "Reklám & film",
-        "image": "https://media.creativeboom.com/e52eaceb-ef19-4e0e-8db3-b36e801e30d4/conversions/e64ddd04c11b4d6e66dceabd4dc81dd620b0d82c-medium.webp",
-        "score": 15.85
-      },
-      {
-        "id": "3025dfcdc8",
-        "title": "When we asked creative leaders for their 2027 predictions, they all came up with the same answer",
-        "source": "Creative Boom",
-        "published": "2026-12-07T07:15:00+00:00",
-        "link": "https://www.creativeboom.com/insight/when-we-asked-creative-leaders-for-their-2027-predictions-they-all-came-up-with-the-same-answer/",
+        "published": "2026-12-08T07:33:36+00:00",
+        "link": "https://in.mashable.com/tech/117028/ai-is-like-a-digital-nuclear-weapon-cia-chief-warns-as-china-closes-gap-with-us",
         "label": "Modellek & motion",
-        "image": "https://media.creativeboom.com/74c993b7-76cc-43b6-8391-b233b36724df/conversions/b7b64b483383c22ade21cf2f70eed46fceda6c01-medium.webp",
-        "score": 13.6
+        "image": "https://sm.mashable.com/mashable_in/photo/default/artificial-intellegence-mash_jxnh.jpg",
+        "score": 9.6
       },
       {
-        "id": "1386aadd75",
-        "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-        "source": "The Verge",
-        "published": "2026-12-02T19:01:43+00:00",
-        "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-        "label": "AI artistok",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK255_Google_Gemini_B.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "score": 12.5
-      },
-      {
-        "id": "163b306f08",
-        "title": "G42 CEO Peng Xiao warns global AI rules will arrive too late to stop a major cybersecurity or biotech incident",
+        "id": "e00583a93a",
+        "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
         "source": "The Decoder",
-        "published": "2026-12-07T12:04:44+00:00",
-        "link": "https://the-decoder.com/g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident/",
-        "label": "AI artistok",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/G42-Pen-Xiao-Gitex2026-Dez-scaled.jpg",
-        "score": 11.7
-      },
-      {
-        "id": "dd65416516",
-        "title": "Rumors of the encryption AI apocalypse keep coming",
-        "source": "The Verge",
-        "published": "2026-12-03T22:59:14+00:00",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-        "label": "Reklám & film",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK453_Privacy_D_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "score": 9.25
-      },
-      {
-        "id": "82e96dbef6",
-        "title": "OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators",
-        "source": "The Decoder",
-        "published": "2026-12-03T19:53:21+00:00",
-        "link": "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/",
+        "published": "2026-12-12T12:41:15+00:00",
+        "link": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
         "label": "Modellek & motion",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_lightcone.png",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/molmo-3-01-hero.jpg",
         "score": 9.2
       },
       {
-        "id": "6d9a506381",
-        "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
+        "id": "8a4efa2b8f",
+        "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
         "source": "The Decoder",
-        "published": "2026-12-03T19:21:05+00:00",
-        "link": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
+        "published": "2026-12-11T17:47:29+00:00",
+        "link": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
         "label": "Modellek & motion",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/google-xray_logo.png",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-00-hero-butterfly.jpg",
         "score": 9.2
       },
       {
-        "id": "d356c8e2aa",
-        "title": "Nvidia teams up with AI labs and cybersecurity firms to build its next generation of open AI models",
+        "id": "dac325a2e4",
+        "title": "Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique",
         "source": "The Decoder",
-        "published": "2026-12-01T17:08:05+00:00",
-        "link": "https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/",
+        "published": "2026-12-10T19:35:48+00:00",
+        "link": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/",
         "label": "Modellek & motion",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/08/nvidia_logo.png",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/09/bfl_black_orest_labs_logo-2.png",
         "score": 9.2
       },
       {
-        "id": "747173fb54",
-        "title": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web",
-        "source": "The Decoder",
-        "published": "2026-12-06T09:47:05+00:00",
-        "link": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
-        "label": "Reklám & film",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/Ai2-Logo-Wall-GPT-Image-2.jpg",
-        "score": 8.45
+        "id": "e8fd003e50",
+        "title": "I find Android Auto’s new Gemini feature for Gmail shockingly useful – here’s why",
+        "source": "zdnet",
+        "published": "2026-12-08T11:00:00+00:00",
+        "link": "https://www.zdnet.com/innovation/android-auto-gemini-gmail-calendar-updates/",
+        "label": "Modellek & motion",
+        "image": "https://www.zdnet.com/wp-content/uploads/sites/3/PXL_20261207_175655289.jpg",
+        "score": 9.2
       }
     ]
   }

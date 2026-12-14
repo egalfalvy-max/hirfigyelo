@@ -1,6 +1,105 @@
 {
   "items": [
     {
+      "id": "b7ec5f09b0",
+      "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+      "source": "The Decoder",
+      "published": "2026-12-14T20:08:32+00:00",
+      "link": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+      "label": "AI artistok",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_skydive.png",
+      "score": 3.7,
+      "topic": "ai"
+    },
+    {
+      "id": "dd37e908e1",
+      "title": "medieval folklore and ecologies of AI inspire BGGB studio’s furniture and textile collection",
+      "source": "Design Boom",
+      "published": "2026-12-14T19:10:42+00:00",
+      "link": "https://www.designboom.com/design/medieval-folklore-ecologies-ai-bggb-studio-furniture-textile-arqua-manuscript-collection/",
+      "label": "Reklám & film",
+      "image": "https://www.designboom.com/wp-content/uploads/2026/12/arqua-manuscript-collection-bggb-studio-artificial-intelligence-furniture-textiles-designboom-700-500x400-22b08q85r176.jpg",
+      "score": 8.45,
+      "topic": "ai"
+    },
+    {
+      "id": "a88f38f77d",
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "source": "The Verge",
+      "published": "2026-12-14T19:00:00+00:00",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "label": "AI artistok",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Titlecard.png?quality=90&strip=all&crop=0,0,100,100",
+      "score": 7.5,
+      "topic": "ai"
+    },
+    {
+      "id": "0bd4691100",
+      "title": "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
+      "source": "The Decoder",
+      "published": "2026-12-14T18:52:49+00:00",
+      "link": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
+      "label": "AI artistok",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_gemini_agent.png",
+      "score": 3.7,
+      "topic": "ai"
+    },
+    {
+      "id": "ae77276cff",
+      "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+      "source": "The Verge",
+      "published": "2026-12-14T17:37:01+00:00",
+      "link": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+      "label": "AI artistok",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2301906289.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "score": 7.5,
+      "topic": "ai"
+    },
+    {
+      "id": "d0e60e7af0",
+      "title": "Anthropic vs. OpenAI: Which actually takes AI safety more seriously?",
+      "source": "zdnet",
+      "published": "2026-12-14T17:05:40+00:00",
+      "link": "https://www.zdnet.com/innovation/anthropic-openai-most-safety-conscious-ai-lab/",
+      "label": "Reklám & film",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2278034881.jpg",
+      "score": 5.45,
+      "topic": "ai"
+    },
+    {
+      "id": "232b066ae0",
+      "title": "DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control",
+      "source": "The Decoder",
+      "published": "2026-12-14T16:07:19+00:00",
+      "link": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/",
+      "label": "AI artistok",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/06/deepseek_red_whale.png",
+      "score": 3.7,
+      "topic": "ai"
+    },
+    {
+      "id": "d030aeaf0f",
+      "title": "Blocking AI from cryptography research could backfire on cybersecurity, expert argues",
+      "source": "The Decoder",
+      "published": "2026-12-14T15:19:57+00:00",
+      "link": "https://the-decoder.com/blocking-ai-from-cryptography-research-could-backfire-on-cybersecurity-expert-argues/",
+      "label": "AI artistok",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/cryptography_research_risk.jpg",
+      "score": 3.7,
+      "topic": "ai"
+    },
+    {
+      "id": "68c2cd6361",
+      "title": "Rekordszámú, 995 alkotást neveztek a jövő évi Magyar Filmszemlére",
+      "source": "Telex",
+      "published": "2026-12-14T10:24:40+00:00",
+      "link": "https://telex.hu/after/2026/12/14/magyar-filmszemle-rekord-nevezes-2027-februar-1-7",
+      "label": "Reklám & film",
+      "image": "https://assets.telex.hu/images/20261214/1797243485-temp-nqik8oioosjvemmlpmj_cimlap-normal.jpg",
+      "score": 4.65,
+      "topic": "ai"
+    },
+    {
       "id": "8e2e2cdefa",
       "title": "SaaS Hiring Declines 7 Percent In 2026, But AI Skills Feature In 25 Percent Of Job Listings: Report",
       "source": "Mashable",
@@ -526,83 +625,6 @@
       "label": "AI artistok",
       "image": "https://sm.mashable.com/mashable_in/photo/default/artificial-intellegence-mash_t3zv.jpg",
       "score": 4.1,
-      "topic": "ai"
-    },
-    {
-      "id": "f8907594b1",
-      "title": "Pangram's own CEO says people trust the AI detector more than they should",
-      "source": "The Decoder",
-      "published": "2026-12-06T11:44:43+00:00",
-      "link": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/",
-      "label": "AI artistok",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/07/pangram_logo.png",
-      "score": 3.7,
-      "topic": "ai"
-    },
-    {
-      "id": "1a3c072d28",
-      "title": "AI models may be building Plato's vision of one shared factual world",
-      "source": "The Decoder",
-      "published": "2026-12-06T11:10:17+00:00",
-      "link": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/",
-      "label": "AI artistok",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/platos_key.png",
-      "score": 3.7,
-      "topic": "ai"
-    },
-    {
-      "id": "b530791d75",
-      "title": "AI Could Wipe Out Humanity In A Few Years, Anthropic Investor Warns",
-      "source": "Mashable",
-      "published": "2026-12-06T11:09:51+00:00",
-      "link": "https://in.mashable.com/tech/116946/ai-could-wipe-out-humanity-in-a-few-years-anthropic-investor-warns",
-      "label": "AI artistok",
-      "image": "https://sm.mashable.com/mashable_in/photo/default/artificail-intellgence_w9v5.jpg",
-      "score": 4.1,
-      "topic": "ai"
-    },
-    {
-      "id": "3952a7933b",
-      "title": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
-      "source": "The Decoder",
-      "published": "2026-12-06T09:57:43+00:00",
-      "link": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
-      "label": "AI artistok",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/poincare_proof.png",
-      "score": 3.7,
-      "topic": "ai"
-    },
-    {
-      "id": "747173fb54",
-      "title": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web",
-      "source": "The Decoder",
-      "published": "2026-12-06T09:47:05+00:00",
-      "link": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
-      "label": "Reklám & film",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/Ai2-Logo-Wall-GPT-Image-2.jpg",
-      "score": 8.45,
-      "topic": "ai"
-    },
-    {
-      "id": "62a3b752f6",
-      "title": "Az OpenAI és az Anthropic is talált sebezhetőségeket az internetes titkosítási rendszerekben",
-      "source": "Telex",
-      "published": "2026-12-06T09:30:06+00:00",
-      "link": "https://telex.hu/techtud/2026/12/06/openai-anthropic-internetes-titkositas-nemzetbiztonsagi-ugynokseg",
-      "label": "Modellek & motion",
-      "image": "https://assets.telex.hu/images/20261206/1796549277-temp-daih9eq4kqqvfigllip_cimlap-normal.jpg",
-      "score": 5.4,
-      "topic": "ai"
-    },
-    {
-      "id": "ae81766597",
-      "title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
-      "source": "The Decoder",
-      "published": "2026-12-05T20:04:56+00:00",
-      "link": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
-      "label": "AI artistok",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_anthropic-2.png",
-      "score": 3.7,
       "topic": "ai"
     }
   ]
