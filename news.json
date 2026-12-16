@@ -1,9 +1,29 @@
 {
-  "generated_at": "2026-12-16T00:54:18.122567+00:00",
+  "generated_at": "2026-12-16T15:46:43.779671+00:00",
   "window_hours": 36,
   "scoring": "kulcsszavas",
   "topics": {
     "ai": [
+      {
+        "id": "abd11cb3bd",
+        "title": "Photoshop and Lightroom will let you disable generative AI",
+        "source": "The Verge",
+        "published": "2026-12-16T15:45:27+00:00",
+        "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+        "label": "Modellek & motion",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/GenAI_Setting_Hero.png?quality=90&strip=all&crop=0,0,100,100",
+        "score": 26.0
+      },
+      {
+        "id": "ecdbd82ae8",
+        "title": "Adobe gives creative pros an ‘off switch’ for generative AI",
+        "source": "Creative Boom",
+        "published": "2026-12-16T14:00:00+00:00",
+        "link": "https://www.creativeboom.com/news/adobe-gives-creative-pros-an-off-switch-for-generative-ai/",
+        "label": "Modellek & motion",
+        "image": "https://media.creativeboom.com/2ad67d13-5001-4d83-820f-ba9c10256961/conversions/d8e5a0808f7452abc8f17b97d7e098fac8d67247-medium.webp",
+        "score": 25.6
+      },
       {
         "id": "696f3dec66",
         "title": "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass",
@@ -55,64 +75,38 @@
         "score": 9.2
       },
       {
-        "id": "597567394a",
-        "title": "Claude's new widgets hint at a future where you prompt your own phone OS",
+        "id": "1be180f4e7",
+        "title": "Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs",
         "source": "The Decoder",
-        "published": "2026-12-15T12:11:59+00:00",
-        "link": "https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os/",
-        "label": "Modellek & motion",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/11/anthropic_claude_logo.png",
-        "score": 9.2
+        "published": "2026-12-16T09:08:30+00:00",
+        "link": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/",
+        "label": "AI artistok",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/lyria_4.jpg",
+        "score": 6.7
       },
       {
-        "id": "4c8e7aa07b",
-        "title": "The New York Times reaches AI licensing deal with Google",
+        "id": "c08d0e268c",
+        "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
         "source": "The Verge",
-        "published": "2026-12-15T21:09:49+00:00",
-        "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+        "published": "2026-12-16T13:13:06+00:00",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
         "label": "AI artistok",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2257008161.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK470_AI_LAW_CVIRGINIA_C.jpg?quality=90&strip=all&crop=0,0,100,100",
         "score": 6.5
       },
       {
-        "id": "e01c68cf7e",
-        "title": "I tested local AI on several laptops this year, and this lesser-known brand surprised me",
-        "source": "zdnet",
-        "published": "2026-12-15T11:00:00+00:00",
-        "link": "https://www.zdnet.com/tech/geekbook-x16-pro-review-laptop/",
-        "label": "Reklám & film",
-        "image": "https://www.zdnet.com/wp-content/uploads/sites/3/x16prohero.jpg",
-        "score": 5.45
-      },
-      {
-        "id": "d0e60e7af0",
-        "title": "Anthropic vs. OpenAI: Which actually takes AI safety more seriously?",
-        "source": "zdnet",
-        "published": "2026-12-14T17:05:40+00:00",
-        "link": "https://www.zdnet.com/innovation/anthropic-openai-most-safety-conscious-ai-lab/",
-        "label": "Reklám & film",
-        "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2278034881.jpg",
-        "score": 5.45
-      },
-      {
-        "id": "4afa42db7b",
-        "title": "AI is getting smarter — and better at hiding what it’s up to",
-        "source": "The Verge",
-        "published": "2026-12-15T19:00:00+00:00",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-        "label": "AI artistok",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK414_AI_CVIRGINIA_A.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "score": 4.5
+        "id": "ff251c709b",
+        "title": "Google Gemini Now Takes Over Repetitive Tasks On Your Mac for Free",
+        "source": "PC MAG",
+        "published": "2026-12-16T11:08:41+00:00",
+        "link": "https://www.pcmag.com/news/google-gemini-now-takes-over-repetitive-tasks-on-your-mac-for-free",
+        "label": "Modellek & motion",
+        "image": null,
+        "score": 6.0
       }
     ]
   },
-  "errors": [
-    {
-      "source": "Telex",
-      "message": "403 Client Error: Forbidden for url: https://telex.hu/rss",
-      "streak": 1
-    }
-  ],
+  "errors": [],
   "sources": [
     {
       "name": "The Verge",
@@ -152,24 +146,23 @@
     {
       "name": "Telex",
       "topic": "ai",
-      "ok": false,
-      "fetched": 0,
-      "kept": 0,
-      "fail_streak": 1
+      "ok": true,
+      "fetched": 50,
+      "kept": 0
     },
     {
       "name": "zdnet",
       "topic": "ai",
       "ok": true,
       "fetched": 25,
-      "kept": 2
+      "kept": 0
     },
     {
       "name": "PC MAG",
       "topic": "ai",
       "ok": true,
       "fetched": 100,
-      "kept": 1
+      "kept": 2
     },
     {
       "name": "It's nice that",
@@ -183,7 +176,7 @@
       "topic": "ai",
       "ok": true,
       "fetched": 20,
-      "kept": 0
+      "kept": 1
     },
     {
       "name": "Design Boom",

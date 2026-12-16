@@ -1,6 +1,61 @@
 {
   "items": [
     {
+      "id": "abd11cb3bd",
+      "title": "Photoshop and Lightroom will let you disable generative AI",
+      "source": "The Verge",
+      "published": "2026-12-16T15:45:27+00:00",
+      "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+      "label": "Modellek & motion",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/GenAI_Setting_Hero.png?quality=90&strip=all&crop=0,0,100,100",
+      "score": 26.0,
+      "topic": "ai"
+    },
+    {
+      "id": "ecdbd82ae8",
+      "title": "Adobe gives creative pros an ‘off switch’ for generative AI",
+      "source": "Creative Boom",
+      "published": "2026-12-16T14:00:00+00:00",
+      "link": "https://www.creativeboom.com/news/adobe-gives-creative-pros-an-off-switch-for-generative-ai/",
+      "label": "Modellek & motion",
+      "image": "https://media.creativeboom.com/2ad67d13-5001-4d83-820f-ba9c10256961/conversions/d8e5a0808f7452abc8f17b97d7e098fac8d67247-medium.webp",
+      "score": 25.6,
+      "topic": "ai"
+    },
+    {
+      "id": "c08d0e268c",
+      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+      "source": "The Verge",
+      "published": "2026-12-16T13:13:06+00:00",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "label": "AI artistok",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK470_AI_LAW_CVIRGINIA_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "score": 6.5,
+      "topic": "ai"
+    },
+    {
+      "id": "ff251c709b",
+      "title": "Google Gemini Now Takes Over Repetitive Tasks On Your Mac for Free",
+      "source": "PC MAG",
+      "published": "2026-12-16T11:08:41+00:00",
+      "link": "https://www.pcmag.com/news/google-gemini-now-takes-over-repetitive-tasks-on-your-mac-for-free",
+      "label": "Modellek & motion",
+      "image": null,
+      "score": 6.0,
+      "topic": "ai"
+    },
+    {
+      "id": "1be180f4e7",
+      "title": "Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs",
+      "source": "The Decoder",
+      "published": "2026-12-16T09:08:30+00:00",
+      "link": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/",
+      "label": "AI artistok",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/lyria_4.jpg",
+      "score": 6.7,
+      "topic": "ai"
+    },
+    {
       "id": "0e2f086839",
       "title": "MailerLite Review: Enterprise Email Marketing Without the Enterprise-Grade Paywall",
       "source": "PC MAG",
@@ -537,83 +592,6 @@
       "label": "AI artistok",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Nano-Banana-3-1152x648.png",
       "score": 12.4,
-      "topic": "ai"
-    },
-    {
-      "id": "2d927109a3",
-      "title": "Roblox’s AI game-making tool is rolling out in the US",
-      "source": "The Verge",
-      "published": "2026-12-08T14:00:00+00:00",
-      "link": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us",
-      "label": "Modellek & motion",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/04/STK146_Roblox_New.jpg.webp?quality=90&strip=all&crop=0,0,100,100",
-      "score": 7.0,
-      "topic": "ai"
-    },
-    {
-      "id": "f5057674b7",
-      "title": "New York Times sues SpaceX over Grok copyright infringement",
-      "source": "The Verge",
-      "published": "2026-12-08T11:35:34+00:00",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
-      "label": "Szabályozás",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2297254919.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "score": 9.0,
-      "topic": "ai"
-    },
-    {
-      "id": "e8fd003e50",
-      "title": "I find Android Auto’s new Gemini feature for Gmail shockingly useful – here’s why",
-      "source": "zdnet",
-      "published": "2026-12-08T11:00:00+00:00",
-      "link": "https://www.zdnet.com/innovation/android-auto-gemini-gmail-calendar-updates/",
-      "label": "Modellek & motion",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/PXL_20261207_175655289.jpg",
-      "score": 9.2,
-      "topic": "ai"
-    },
-    {
-      "id": "98bda3ef34",
-      "title": "Global AI Token Generation To Reach 317 Billion Per Second By 2030: Sandisk Report Claims",
-      "source": "Mashable",
-      "published": "2026-12-08T08:56:20+00:00",
-      "link": "https://in.mashable.com/tech/117034/global-ai-token-generation-to-reach-317-billion-per-second-by-2030-sandisk-report-claims",
-      "label": "Modellek & motion",
-      "image": "https://sm.mashable.com/mashable_in/photo/default/super-computer-mash_46ag.jpg",
-      "score": 6.6,
-      "topic": "ai"
-    },
-    {
-      "id": "f818f922f5",
-      "title": "Suno wants to label AI music by human effort but won't explain how it measures creativity",
-      "source": "The Decoder",
-      "published": "2026-12-08T08:52:05+00:00",
-      "link": "https://the-decoder.com/suno-wants-to-label-ai-music-by-human-effort-but-wont-explain-how-it-measures-creativity/",
-      "label": "AI artistok",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/08/suno_ai_logo.png",
-      "score": 6.7,
-      "topic": "ai"
-    },
-    {
-      "id": "d3b960e9bc",
-      "title": "Anthropic Chief Says America Cannot Pause AI Race While China Continues Its Push",
-      "source": "Mashable",
-      "published": "2026-12-08T07:36:47+00:00",
-      "link": "https://in.mashable.com/tech/117032/anthropic-chief-says-america-cannot-pause-ai-race-while-china-continues-its-push",
-      "label": "AI artistok",
-      "image": "https://sm.mashable.com/mashable_in/photo/default/anthropic-ceo_8fha.jpg",
-      "score": 4.1,
-      "topic": "ai"
-    },
-    {
-      "id": "078867e471",
-      "title": "AI Is Like A Digital Nuclear Weapon, CIA Chief Warns As China Closes Gap With US",
-      "source": "Mashable",
-      "published": "2026-12-08T07:33:36+00:00",
-      "link": "https://in.mashable.com/tech/117028/ai-is-like-a-digital-nuclear-weapon-cia-chief-warns-as-china-closes-gap-with-us",
-      "label": "Modellek & motion",
-      "image": "https://sm.mashable.com/mashable_in/photo/default/artificial-intellegence-mash_jxnh.jpg",
-      "score": 9.6,
       "topic": "ai"
     }
   ]
