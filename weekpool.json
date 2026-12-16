@@ -1,6 +1,105 @@
 {
   "items": [
     {
+      "id": "0e2f086839",
+      "title": "MailerLite Review: Enterprise Email Marketing Without the Enterprise-Grade Paywall",
+      "source": "PC MAG",
+      "published": "2026-12-15T21:40:10+00:00",
+      "link": "https://www.pcmag.com/reviews/mailerlite",
+      "label": "Modellek & motion",
+      "image": null,
+      "score": 10.0,
+      "topic": "ai"
+    },
+    {
+      "id": "4c8e7aa07b",
+      "title": "The New York Times reaches AI licensing deal with Google",
+      "source": "The Verge",
+      "published": "2026-12-15T21:09:49+00:00",
+      "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+      "label": "AI artistok",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2257008161.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "score": 6.5,
+      "topic": "ai"
+    },
+    {
+      "id": "4afa42db7b",
+      "title": "AI is getting smarter — and better at hiding what it’s up to",
+      "source": "The Verge",
+      "published": "2026-12-15T19:00:00+00:00",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+      "label": "AI artistok",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK414_AI_CVIRGINIA_A.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "score": 4.5,
+      "topic": "ai"
+    },
+    {
+      "id": "9b0139c980",
+      "title": "Deepseek's newest model beat rivals on hacking performance and price",
+      "source": "The Decoder",
+      "published": "2026-12-15T18:47:30+00:00",
+      "link": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
+      "label": "Modellek & motion",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/deepseek_whale_cyber.png",
+      "score": 9.2,
+      "topic": "ai"
+    },
+    {
+      "id": "a7813bcbc1",
+      "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+      "source": "Ars Technica",
+      "published": "2026-12-15T18:00:31+00:00",
+      "link": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+      "label": "Modellek & motion",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lyria-4-Flow-Music-copy-1152x648.jpg",
+      "score": 13.9,
+      "topic": "ai"
+    },
+    {
+      "id": "696f3dec66",
+      "title": "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass",
+      "source": "The Decoder",
+      "published": "2026-12-15T17:31:38+00:00",
+      "link": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
+      "label": "Modellek & motion",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/klingai.png",
+      "score": 17.2,
+      "topic": "ai"
+    },
+    {
+      "id": "3da4117954",
+      "title": "Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus",
+      "source": "The Decoder",
+      "published": "2026-12-15T13:13:57+00:00",
+      "link": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/",
+      "label": "Modellek & motion",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/10/anthropic_claude-2.png",
+      "score": 9.2,
+      "topic": "ai"
+    },
+    {
+      "id": "597567394a",
+      "title": "Claude's new widgets hint at a future where you prompt your own phone OS",
+      "source": "The Decoder",
+      "published": "2026-12-15T12:11:59+00:00",
+      "link": "https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os/",
+      "label": "Modellek & motion",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/11/anthropic_claude_logo.png",
+      "score": 9.2,
+      "topic": "ai"
+    },
+    {
+      "id": "e01c68cf7e",
+      "title": "I tested local AI on several laptops this year, and this lesser-known brand surprised me",
+      "source": "zdnet",
+      "published": "2026-12-15T11:00:00+00:00",
+      "link": "https://www.zdnet.com/tech/geekbook-x16-pro-review-laptop/",
+      "label": "Reklám & film",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/x16prohero.jpg",
+      "score": 5.45,
+      "topic": "ai"
+    },
+    {
       "id": "b7ec5f09b0",
       "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
       "source": "The Decoder",
@@ -515,116 +614,6 @@
       "label": "Modellek & motion",
       "image": "https://sm.mashable.com/mashable_in/photo/default/artificial-intellegence-mash_jxnh.jpg",
       "score": 9.6,
-      "topic": "ai"
-    },
-    {
-      "id": "d3e0784ae0",
-      "title": "What YouTube's New AI Music Rules Mean For Artists And Listeners",
-      "source": "Mashable",
-      "published": "2026-12-07T20:44:48+00:00",
-      "link": "https://in.mashable.com/digital-culture/117004/what-youtubes-new-ai-music-rules-mean-for-artists-and-listeners",
-      "label": "AI artistok",
-      "image": "https://sm.mashable.com/mashable_in/article/w/what-youtu/what-youtubes-new-ai-music-rules-mean-for-artists-and-listen_xyg8.jpg",
-      "score": 7.1,
-      "topic": "ai"
-    },
-    {
-      "id": "d33bb535f7",
-      "title": "58% of Gen Z frontline workers plan to quit over AI frustrations, survey says",
-      "source": "zdnet",
-      "published": "2026-12-07T17:23:45+00:00",
-      "link": "https://www.zdnet.com/innovation/ai-implementation-ukg-workplace-intelligence-survey-gen-z/",
-      "label": "Modellek & motion",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2251578559.jpg",
-      "score": 6.2,
-      "topic": "ai"
-    },
-    {
-      "id": "5ecb3db7e2",
-      "title": "Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state safety rules",
-      "source": "The Decoder",
-      "published": "2026-12-07T16:09:36+00:00",
-      "link": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/",
-      "label": "AI artistok",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_lobby-1-scaled.png",
-      "score": 5.7,
-      "topic": "ai"
-    },
-    {
-      "id": "7afd873653",
-      "title": "Welcome to the age of AI paranoia",
-      "source": "The Verge",
-      "published": "2026-12-07T12:30:00+00:00",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
-      "label": "Reklám & film",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Shrek.gif?quality=90&strip=all&crop=0,0,100,100",
-      "score": 6.25,
-      "topic": "ai"
-    },
-    {
-      "id": "8b0f9049d0",
-      "title": "Sam Altman Says AI Could Make Everyone Richer, But There’s A Twist: People May Work Less",
-      "source": "Mashable",
-      "published": "2026-12-07T12:11:57+00:00",
-      "link": "https://in.mashable.com/tech/116984/sam-altman-says-ai-could-make-everyone-richer-but-theres-a-twist-people-may-work-less",
-      "label": "AI artistok",
-      "image": "https://sm.mashable.com/mashable_in/photo/default/z3wq-2026-12-07t170818507_djxw.jpg",
-      "score": 4.1,
-      "topic": "ai"
-    },
-    {
-      "id": "163b306f08",
-      "title": "G42 CEO Peng Xiao warns global AI rules will arrive too late to stop a major cybersecurity or biotech incident",
-      "source": "The Decoder",
-      "published": "2026-12-07T12:04:44+00:00",
-      "link": "https://the-decoder.com/g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident/",
-      "label": "AI artistok",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/G42-Pen-Xiao-Gitex2026-Dez-scaled.jpg",
-      "score": 11.7,
-      "topic": "ai"
-    },
-    {
-      "id": "4118d8e526",
-      "title": "Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out",
-      "source": "The Decoder",
-      "published": "2026-12-07T11:30:28+00:00",
-      "link": "https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/",
-      "label": "AI artistok",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/GITEX-2026-DigitalBridge.jpg",
-      "score": 3.7,
-      "topic": "ai"
-    },
-    {
-      "id": "40049c5edf",
-      "title": "US intelligence wants new limits on AI research that could one day help crack the internet's encryption",
-      "source": "The Decoder",
-      "published": "2026-12-07T09:37:20+00:00",
-      "link": "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/",
-      "label": "AI artistok",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/krypto_synthwave.png",
-      "score": 3.7,
-      "topic": "ai"
-    },
-    {
-      "id": "3025dfcdc8",
-      "title": "When we asked creative leaders for their 2027 predictions, they all came up with the same answer",
-      "source": "Creative Boom",
-      "published": "2026-12-07T07:15:00+00:00",
-      "link": "https://www.creativeboom.com/insight/when-we-asked-creative-leaders-for-their-2027-predictions-they-all-came-up-with-the-same-answer/",
-      "label": "Modellek & motion",
-      "image": "https://media.creativeboom.com/74c993b7-76cc-43b6-8391-b233b36724df/conversions/b7b64b483383c22ade21cf2f70eed46fceda6c01-medium.webp",
-      "score": 13.6,
-      "topic": "ai"
-    },
-    {
-      "id": "0cae870ff0",
-      "title": "Cloudflare CEO Flags AI Threats To Passwords And Bank Accounts, Google And Others Issue Warning",
-      "source": "Mashable",
-      "published": "2026-12-07T06:30:02+00:00",
-      "link": "https://in.mashable.com/tech/116962/cloudflare-ceo-flags-ai-threats-to-passwords-and-bank-accounts-google-and-others-issue-warning",
-      "label": "AI artistok",
-      "image": "https://sm.mashable.com/mashable_in/photo/default/artificial-intellegence-mash_t3zv.jpg",
-      "score": 4.1,
       "topic": "ai"
     }
   ]

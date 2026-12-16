@@ -1,48 +1,88 @@
 {
-  "generated_at": "2026-12-14T21:56:41.798795+00:00",
+  "generated_at": "2026-12-16T00:54:18.122567+00:00",
   "window_hours": 36,
   "scoring": "kulcsszavas",
   "topics": {
     "ai": [
       {
-        "id": "dd37e908e1",
-        "title": "medieval folklore and ecologies of AI inspire BGGB studio’s furniture and textile collection",
-        "source": "Design Boom",
-        "published": "2026-12-14T19:10:42+00:00",
-        "link": "https://www.designboom.com/design/medieval-folklore-ecologies-ai-bggb-studio-furniture-textile-arqua-manuscript-collection/",
-        "label": "Reklám & film",
-        "image": "https://www.designboom.com/wp-content/uploads/2026/12/arqua-manuscript-collection-bggb-studio-artificial-intelligence-furniture-textiles-designboom-700-500x400-22b08q85r176.jpg",
-        "score": 8.45
-      },
-      {
-        "id": "a88f38f77d",
-        "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-        "source": "The Verge",
-        "published": "2026-12-14T19:00:00+00:00",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-        "label": "AI artistok",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Titlecard.png?quality=90&strip=all&crop=0,0,100,100",
-        "score": 7.5
-      },
-      {
-        "id": "ae77276cff",
-        "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
-        "source": "The Verge",
-        "published": "2026-12-14T17:37:01+00:00",
-        "link": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
-        "label": "AI artistok",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2301906289.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "score": 7.5
-      },
-      {
-        "id": "8e2e2cdefa",
-        "title": "SaaS Hiring Declines 7 Percent In 2026, But AI Skills Feature In 25 Percent Of Job Listings: Report",
-        "source": "Mashable",
-        "published": "2026-12-13T11:30:16+00:00",
-        "link": "https://in.mashable.com/tech/117243/saas-hiring-declines-7-percent-in-2026-but-ai-skills-feature-in-25-percent-of-job-listings-report",
+        "id": "696f3dec66",
+        "title": "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass",
+        "source": "The Decoder",
+        "published": "2026-12-15T17:31:38+00:00",
+        "link": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
         "label": "Modellek & motion",
-        "image": "https://sm.mashable.com/mashable_in/photo/default/artificial-intellegence-mash_z417.jpg",
-        "score": 6.6
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/klingai.png",
+        "score": 17.2
+      },
+      {
+        "id": "a7813bcbc1",
+        "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+        "source": "Ars Technica",
+        "published": "2026-12-15T18:00:31+00:00",
+        "link": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+        "label": "Modellek & motion",
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lyria-4-Flow-Music-copy-1152x648.jpg",
+        "score": 13.9
+      },
+      {
+        "id": "0e2f086839",
+        "title": "MailerLite Review: Enterprise Email Marketing Without the Enterprise-Grade Paywall",
+        "source": "PC MAG",
+        "published": "2026-12-15T21:40:10+00:00",
+        "link": "https://www.pcmag.com/reviews/mailerlite",
+        "label": "Modellek & motion",
+        "image": null,
+        "score": 10.0
+      },
+      {
+        "id": "9b0139c980",
+        "title": "Deepseek's newest model beat rivals on hacking performance and price",
+        "source": "The Decoder",
+        "published": "2026-12-15T18:47:30+00:00",
+        "link": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
+        "label": "Modellek & motion",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/deepseek_whale_cyber.png",
+        "score": 9.2
+      },
+      {
+        "id": "3da4117954",
+        "title": "Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus",
+        "source": "The Decoder",
+        "published": "2026-12-15T13:13:57+00:00",
+        "link": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/",
+        "label": "Modellek & motion",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/10/anthropic_claude-2.png",
+        "score": 9.2
+      },
+      {
+        "id": "597567394a",
+        "title": "Claude's new widgets hint at a future where you prompt your own phone OS",
+        "source": "The Decoder",
+        "published": "2026-12-15T12:11:59+00:00",
+        "link": "https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os/",
+        "label": "Modellek & motion",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/11/anthropic_claude_logo.png",
+        "score": 9.2
+      },
+      {
+        "id": "4c8e7aa07b",
+        "title": "The New York Times reaches AI licensing deal with Google",
+        "source": "The Verge",
+        "published": "2026-12-15T21:09:49+00:00",
+        "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+        "label": "AI artistok",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2257008161.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "score": 6.5
+      },
+      {
+        "id": "e01c68cf7e",
+        "title": "I tested local AI on several laptops this year, and this lesser-known brand surprised me",
+        "source": "zdnet",
+        "published": "2026-12-15T11:00:00+00:00",
+        "link": "https://www.zdnet.com/tech/geekbook-x16-pro-review-laptop/",
+        "label": "Reklám & film",
+        "image": "https://www.zdnet.com/wp-content/uploads/sites/3/x16prohero.jpg",
+        "score": 5.45
       },
       {
         "id": "d0e60e7af0",
@@ -55,58 +95,24 @@
         "score": 5.45
       },
       {
-        "id": "68c2cd6361",
-        "title": "Rekordszámú, 995 alkotást neveztek a jövő évi Magyar Filmszemlére",
-        "source": "Telex",
-        "published": "2026-12-14T10:24:40+00:00",
-        "link": "https://telex.hu/after/2026/12/14/magyar-filmszemle-rekord-nevezes-2027-februar-1-7",
-        "label": "Reklám & film",
-        "image": "https://assets.telex.hu/images/20261214/1797243485-temp-nqik8oioosjvemmlpmj_cimlap-normal.jpg",
-        "score": 4.65
-      },
-      {
-        "id": "b7ec5f09b0",
-        "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
-        "source": "The Decoder",
-        "published": "2026-12-14T20:08:32+00:00",
-        "link": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+        "id": "4afa42db7b",
+        "title": "AI is getting smarter — and better at hiding what it’s up to",
+        "source": "The Verge",
+        "published": "2026-12-15T19:00:00+00:00",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
         "label": "AI artistok",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_skydive.png",
-        "score": 3.7
-      },
-      {
-        "id": "0bd4691100",
-        "title": "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
-        "source": "The Decoder",
-        "published": "2026-12-14T18:52:49+00:00",
-        "link": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
-        "label": "AI artistok",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_gemini_agent.png",
-        "score": 3.7
-      },
-      {
-        "id": "232b066ae0",
-        "title": "DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control",
-        "source": "The Decoder",
-        "published": "2026-12-14T16:07:19+00:00",
-        "link": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/",
-        "label": "AI artistok",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/06/deepseek_red_whale.png",
-        "score": 3.7
-      },
-      {
-        "id": "d030aeaf0f",
-        "title": "Blocking AI from cryptography research could backfire on cybersecurity, expert argues",
-        "source": "The Decoder",
-        "published": "2026-12-14T15:19:57+00:00",
-        "link": "https://the-decoder.com/blocking-ai-from-cryptography-research-could-backfire-on-cybersecurity-expert-argues/",
-        "label": "AI artistok",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/cryptography_research_risk.jpg",
-        "score": 3.7
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK414_AI_CVIRGINIA_A.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "score": 4.5
       }
     ]
   },
-  "errors": [],
+  "errors": [
+    {
+      "source": "Telex",
+      "message": "403 Client Error: Forbidden for url: https://telex.hu/rss",
+      "streak": 1
+    }
+  ],
   "sources": [
     {
       "name": "The Verge",
@@ -127,7 +133,7 @@
       "topic": "ai",
       "ok": true,
       "fetched": 20,
-      "kept": 0
+      "kept": 1
     },
     {
       "name": "The Decoder",
@@ -141,28 +147,29 @@
       "topic": "ai",
       "ok": true,
       "fetched": 40,
-      "kept": 1
+      "kept": 0
     },
     {
       "name": "Telex",
       "topic": "ai",
-      "ok": true,
-      "fetched": 50,
-      "kept": 1
+      "ok": false,
+      "fetched": 0,
+      "kept": 0,
+      "fail_streak": 1
     },
     {
       "name": "zdnet",
       "topic": "ai",
       "ok": true,
       "fetched": 25,
-      "kept": 1
+      "kept": 2
     },
     {
       "name": "PC MAG",
       "topic": "ai",
       "ok": true,
       "fetched": 100,
-      "kept": 0
+      "kept": 1
     },
     {
       "name": "It's nice that",
@@ -183,7 +190,7 @@
       "topic": "ai",
       "ok": true,
       "fetched": 10,
-      "kept": 1
+      "kept": 0
     },
     {
       "name": "Design Milk",
