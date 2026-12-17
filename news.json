@@ -1,19 +1,9 @@
 {
-  "generated_at": "2026-12-16T15:46:43.779671+00:00",
+  "generated_at": "2026-12-17T11:25:44.937295+00:00",
   "window_hours": 36,
   "scoring": "kulcsszavas",
   "topics": {
     "ai": [
-      {
-        "id": "abd11cb3bd",
-        "title": "Photoshop and Lightroom will let you disable generative AI",
-        "source": "The Verge",
-        "published": "2026-12-16T15:45:27+00:00",
-        "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-        "label": "Modellek & motion",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/GenAI_Setting_Hero.png?quality=90&strip=all&crop=0,0,100,100",
-        "score": 26.0
-      },
       {
         "id": "ecdbd82ae8",
         "title": "Adobe gives creative pros an ‘off switch’ for generative AI",
@@ -25,74 +15,54 @@
         "score": 25.6
       },
       {
-        "id": "696f3dec66",
-        "title": "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass",
+        "id": "d94e71d204",
+        "title": "Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden",
         "source": "The Decoder",
-        "published": "2026-12-15T17:31:38+00:00",
-        "link": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
-        "label": "Modellek & motion",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/klingai.png",
-        "score": 17.2
-      },
-      {
-        "id": "a7813bcbc1",
-        "title": "Google announces Lyria 4 music AI with more \"creative control\"",
-        "source": "Ars Technica",
-        "published": "2026-12-15T18:00:31+00:00",
-        "link": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
-        "label": "Modellek & motion",
-        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lyria-4-Flow-Music-copy-1152x648.jpg",
-        "score": 13.9
-      },
-      {
-        "id": "0e2f086839",
-        "title": "MailerLite Review: Enterprise Email Marketing Without the Enterprise-Grade Paywall",
-        "source": "PC MAG",
-        "published": "2026-12-15T21:40:10+00:00",
-        "link": "https://www.pcmag.com/reviews/mailerlite",
-        "label": "Modellek & motion",
-        "image": null,
-        "score": 10.0
-      },
-      {
-        "id": "9b0139c980",
-        "title": "Deepseek's newest model beat rivals on hacking performance and price",
-        "source": "The Decoder",
-        "published": "2026-12-15T18:47:30+00:00",
-        "link": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
-        "label": "Modellek & motion",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/deepseek_whale_cyber.png",
-        "score": 9.2
-      },
-      {
-        "id": "3da4117954",
-        "title": "Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus",
-        "source": "The Decoder",
-        "published": "2026-12-15T13:13:57+00:00",
-        "link": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/",
-        "label": "Modellek & motion",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/10/anthropic_claude-2.png",
-        "score": 9.2
-      },
-      {
-        "id": "1be180f4e7",
-        "title": "Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs",
-        "source": "The Decoder",
-        "published": "2026-12-16T09:08:30+00:00",
-        "link": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/",
+        "published": "2026-12-16T19:02:15+00:00",
+        "link": "https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/",
         "label": "AI artistok",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/lyria_4.jpg",
-        "score": 6.7
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/gemini_cybersecurity_titanium_shield.png",
+        "score": 15.7
       },
       {
-        "id": "c08d0e268c",
-        "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+        "id": "96a066de0a",
+        "title": "Think That Earworm Of A Song Might Be AI? Here Are 4 Ways To Tell, According To A Music Professor",
+        "source": "Mashable",
+        "published": "2026-12-16T10:00:00+00:00",
+        "link": "https://in.mashable.com/tech/117409/think-that-earworm-of-a-song-might-be-ai-here-are-4-ways-to-tell-according-to-a-music-professor",
+        "label": "Reklám & film",
+        "image": "https://sm.mashable.com/mashable_in/article/t/think-that/think-that-earworm-of-a-song-might-be-ai-here-are-4-ways-to_rnuv.jpg",
+        "score": 8.85
+      },
+      {
+        "id": "0d974d8fbf",
+        "title": "OpenAI warns AI could erode human agency and calls for slower progress to preserve understanding",
+        "source": "The Decoder",
+        "published": "2026-12-16T16:19:42+00:00",
+        "link": "https://the-decoder.com/openai-warns-ai-could-erode-human-agency-and-calls-for-slower-progress-to-preserve-understanding/",
+        "label": "Reklám & film",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/preserving_human_understanding.jpg",
+        "score": 8.45
+      },
+      {
+        "id": "ea7daf6e72",
+        "title": "You can talk to Muse on Meta’s AI smart glasses now",
         "source": "The Verge",
-        "published": "2026-12-16T13:13:06+00:00",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+        "published": "2026-12-16T18:30:00+00:00",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+        "label": "Modellek & motion",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "score": 7.0
+      },
+      {
+        "id": "c4c6e284a1",
+        "title": "Google launches new Gemini Titanium cyber model – and a ‘stricter’ tier for access",
+        "source": "zdnet",
+        "published": "2026-12-16T16:04:42+00:00",
+        "link": "https://www.zdnet.com/innovation/google-gemini-titanium-model-cybersecurity/",
         "label": "AI artistok",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK470_AI_LAW_CVIRGINIA_C.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "score": 6.5
+        "image": "https://www.zdnet.com/wp-content/uploads/sites/3/image-13.png",
+        "score": 6.7
       },
       {
         "id": "ff251c709b",
@@ -103,6 +73,36 @@
         "label": "Modellek & motion",
         "image": null,
         "score": 6.0
+      },
+      {
+        "id": "3af6f10d72",
+        "title": "4 States Sue AI Giants to Pause Development of 'Uncontrollable' Models",
+        "source": "PC MAG",
+        "published": "2026-12-16T16:19:21+00:00",
+        "link": "https://www.pcmag.com/news/4-states-sue-ai-giants-to-pause-development-of-uncontrollable-models",
+        "label": "AI artistok",
+        "image": null,
+        "score": 5.5
+      },
+      {
+        "id": "d06a6f4fb2",
+        "title": "Reports detail a $1.2 billion Taiwan pipeline funneling banned Nvidia Blackwell Ultra chips to China",
+        "source": "The Decoder",
+        "published": "2026-12-17T10:27:01+00:00",
+        "link": "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/",
+        "label": "Szabályozás",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/11/jensen_huang_china.png",
+        "score": 5.2
+      },
+      {
+        "id": "7ae56d6664",
+        "title": "Meta launches Muse Video 2 and Muse Image 2 AI models",
+        "source": "The Decoder",
+        "published": "2026-12-17T09:33:28+00:00",
+        "link": "https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/",
+        "label": "AI artistok",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/Muse-Image-gallery-01-desert-delivery-v1.jpg",
+        "score": 3.7
       }
     ]
   },
@@ -113,7 +113,7 @@
       "topic": "ai",
       "ok": true,
       "fetched": 10,
-      "kept": 2
+      "kept": 1
     },
     {
       "name": "CG Channel",
@@ -127,7 +127,7 @@
       "topic": "ai",
       "ok": true,
       "fetched": 20,
-      "kept": 1
+      "kept": 0
     },
     {
       "name": "The Decoder",
@@ -141,7 +141,7 @@
       "topic": "ai",
       "ok": true,
       "fetched": 40,
-      "kept": 0
+      "kept": 1
     },
     {
       "name": "Telex",
@@ -155,7 +155,7 @@
       "topic": "ai",
       "ok": true,
       "fetched": 25,
-      "kept": 0
+      "kept": 1
     },
     {
       "name": "PC MAG",

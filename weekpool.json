@@ -1,6 +1,83 @@
 {
   "items": [
     {
+      "id": "d06a6f4fb2",
+      "title": "Reports detail a $1.2 billion Taiwan pipeline funneling banned Nvidia Blackwell Ultra chips to China",
+      "source": "The Decoder",
+      "published": "2026-12-17T10:27:01+00:00",
+      "link": "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/",
+      "label": "Szabályozás",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/11/jensen_huang_china.png",
+      "score": 5.2,
+      "topic": "ai"
+    },
+    {
+      "id": "7ae56d6664",
+      "title": "Meta launches Muse Video 2 and Muse Image 2 AI models",
+      "source": "The Decoder",
+      "published": "2026-12-17T09:33:28+00:00",
+      "link": "https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/",
+      "label": "AI artistok",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/Muse-Image-gallery-01-desert-delivery-v1.jpg",
+      "score": 3.7,
+      "topic": "ai"
+    },
+    {
+      "id": "d94e71d204",
+      "title": "Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden",
+      "source": "The Decoder",
+      "published": "2026-12-16T19:02:15+00:00",
+      "link": "https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/",
+      "label": "AI artistok",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/gemini_cybersecurity_titanium_shield.png",
+      "score": 15.7,
+      "topic": "ai"
+    },
+    {
+      "id": "ea7daf6e72",
+      "title": "You can talk to Muse on Meta’s AI smart glasses now",
+      "source": "The Verge",
+      "published": "2026-12-16T18:30:00+00:00",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "label": "Modellek & motion",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "score": 7.0,
+      "topic": "ai"
+    },
+    {
+      "id": "0d974d8fbf",
+      "title": "OpenAI warns AI could erode human agency and calls for slower progress to preserve understanding",
+      "source": "The Decoder",
+      "published": "2026-12-16T16:19:42+00:00",
+      "link": "https://the-decoder.com/openai-warns-ai-could-erode-human-agency-and-calls-for-slower-progress-to-preserve-understanding/",
+      "label": "Reklám & film",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/preserving_human_understanding.jpg",
+      "score": 8.45,
+      "topic": "ai"
+    },
+    {
+      "id": "3af6f10d72",
+      "title": "4 States Sue AI Giants to Pause Development of 'Uncontrollable' Models",
+      "source": "PC MAG",
+      "published": "2026-12-16T16:19:21+00:00",
+      "link": "https://www.pcmag.com/news/4-states-sue-ai-giants-to-pause-development-of-uncontrollable-models",
+      "label": "AI artistok",
+      "image": null,
+      "score": 5.5,
+      "topic": "ai"
+    },
+    {
+      "id": "c4c6e284a1",
+      "title": "Google launches new Gemini Titanium cyber model – and a ‘stricter’ tier for access",
+      "source": "zdnet",
+      "published": "2026-12-16T16:04:42+00:00",
+      "link": "https://www.zdnet.com/innovation/google-gemini-titanium-model-cybersecurity/",
+      "label": "AI artistok",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/image-13.png",
+      "score": 6.7,
+      "topic": "ai"
+    },
+    {
       "id": "abd11cb3bd",
       "title": "Photoshop and Lightroom will let you disable generative AI",
       "source": "The Verge",
@@ -42,6 +119,17 @@
       "label": "Modellek & motion",
       "image": null,
       "score": 6.0,
+      "topic": "ai"
+    },
+    {
+      "id": "96a066de0a",
+      "title": "Think That Earworm Of A Song Might Be AI? Here Are 4 Ways To Tell, According To A Music Professor",
+      "source": "Mashable",
+      "published": "2026-12-16T10:00:00+00:00",
+      "link": "https://in.mashable.com/tech/117409/think-that-earworm-of-a-song-might-be-ai-here-are-4-ways-to-tell-according-to-a-music-professor",
+      "label": "Reklám & film",
+      "image": "https://sm.mashable.com/mashable_in/article/t/think-that/think-that-earworm-of-a-song-might-be-ai-here-are-4-ways-to_rnuv.jpg",
+      "score": 8.85,
       "topic": "ai"
     },
     {
@@ -559,39 +647,6 @@
       "label": "AI artistok",
       "image": "https://www.zdnet.com/wp-content/uploads/sites/3/1_c62095.jpg",
       "score": 3.7,
-      "topic": "ai"
-    },
-    {
-      "id": "ece56abd20",
-      "title": "No Signal: The Tech That Died in 2026",
-      "source": "PC MAG",
-      "published": "2026-12-08T19:36:41+00:00",
-      "link": "https://www.pcmag.com/news/no-signal-tech-that-died-in-2026-sora-cybertruck-oneplus-bioware-vevo",
-      "label": "Modellek & motion",
-      "image": null,
-      "score": 6.0,
-      "topic": "ai"
-    },
-    {
-      "id": "6bc4b238dc",
-      "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
-      "source": "Ars Technica",
-      "published": "2026-12-08T19:22:29+00:00",
-      "link": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
-      "label": "AI artistok",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg",
-      "score": 4.4,
-      "topic": "ai"
-    },
-    {
-      "id": "623145ed06",
-      "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
-      "source": "Ars Technica",
-      "published": "2026-12-08T17:14:00+00:00",
-      "link": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
-      "label": "AI artistok",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Nano-Banana-3-1152x648.png",
-      "score": 12.4,
       "topic": "ai"
     }
   ]
