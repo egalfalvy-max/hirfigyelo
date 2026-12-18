@@ -1,107 +1,107 @@
 {
-  "generated_at": "2026-12-17T11:25:44.937295+00:00",
+  "generated_at": "2026-12-18T10:55:27.445851+00:00",
   "window_hours": 36,
   "scoring": "kulcsszavas",
   "topics": {
     "ai": [
       {
-        "id": "ecdbd82ae8",
-        "title": "Adobe gives creative pros an ‘off switch’ for generative AI",
-        "source": "Creative Boom",
-        "published": "2026-12-16T14:00:00+00:00",
-        "link": "https://www.creativeboom.com/news/adobe-gives-creative-pros-an-off-switch-for-generative-ai/",
+        "id": "d6746bc540",
+        "title": "Adobe Photoshop, Lightroom Get AI Toggle: Here’s How to Turn AI Off",
+        "source": "PC MAG",
+        "published": "2026-12-17T12:58:06+00:00",
+        "link": "https://www.pcmag.com/news/adobe-photoshop-lightroom-get-ai-toggle-heres-how-to-turn-ai-off",
         "label": "Modellek & motion",
-        "image": "https://media.creativeboom.com/2ad67d13-5001-4d83-820f-ba9c10256961/conversions/d8e5a0808f7452abc8f17b97d7e098fac8d67247-medium.webp",
-        "score": 25.6
+        "image": null,
+        "score": 15.0
       },
       {
-        "id": "d94e71d204",
-        "title": "Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden",
+        "id": "2a115ce16c",
+        "title": "Google will ban AI agents from accessing its ad platforms starting in January 2027",
         "source": "The Decoder",
-        "published": "2026-12-16T19:02:15+00:00",
-        "link": "https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/",
-        "label": "AI artistok",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/gemini_cybersecurity_titanium_shield.png",
-        "score": 15.7
-      },
-      {
-        "id": "96a066de0a",
-        "title": "Think That Earworm Of A Song Might Be AI? Here Are 4 Ways To Tell, According To A Music Professor",
-        "source": "Mashable",
-        "published": "2026-12-16T10:00:00+00:00",
-        "link": "https://in.mashable.com/tech/117409/think-that-earworm-of-a-song-might-be-ai-here-are-4-ways-to-tell-according-to-a-music-professor",
+        "published": "2026-12-18T08:55:23+00:00",
+        "link": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
         "label": "Reklám & film",
-        "image": "https://sm.mashable.com/mashable_in/article/t/think-that/think-that-earworm-of-a-song-might-be-ai-here-are-4-ways-to_rnuv.jpg",
-        "score": 8.85
+        "image": "https://the-decoder.com/wp-content/uploads/2026/05/google_logo_wall.png",
+        "score": 10.45
       },
       {
-        "id": "0d974d8fbf",
-        "title": "OpenAI warns AI could erode human agency and calls for slower progress to preserve understanding",
+        "id": "f6b630bb46",
+        "title": "Claude's new Quick Write feature lets you dictate into almost any desktop app",
         "source": "The Decoder",
-        "published": "2026-12-16T16:19:42+00:00",
-        "link": "https://the-decoder.com/openai-warns-ai-could-erode-human-agency-and-calls-for-slower-progress-to-preserve-understanding/",
-        "label": "Reklám & film",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/preserving_human_understanding.jpg",
-        "score": 8.45
-      },
-      {
-        "id": "ea7daf6e72",
-        "title": "You can talk to Muse on Meta’s AI smart glasses now",
-        "source": "The Verge",
-        "published": "2026-12-16T18:30:00+00:00",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+        "published": "2026-12-17T20:02:05+00:00",
+        "link": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/",
         "label": "Modellek & motion",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "score": 7.0
+        "image": "https://the-decoder.com/wp-content/uploads/2026/07/claude_logo.png",
+        "score": 9.2
       },
       {
-        "id": "c4c6e284a1",
-        "title": "Google launches new Gemini Titanium cyber model – and a ‘stricter’ tier for access",
+        "id": "20ebba5fda",
+        "title": "Claude’s new ‘quick write’ feature lets you dictate text in almost any app – how to try it",
         "source": "zdnet",
-        "published": "2026-12-16T16:04:42+00:00",
-        "link": "https://www.zdnet.com/innovation/google-gemini-titanium-model-cybersecurity/",
-        "label": "AI artistok",
-        "image": "https://www.zdnet.com/wp-content/uploads/sites/3/image-13.png",
-        "score": 6.7
+        "published": "2026-12-17T18:00:00+00:00",
+        "link": "https://www.zdnet.com/innovation/claude-quick-write-dictation-email-voice/",
+        "label": "Modellek & motion",
+        "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2207848015.jpg",
+        "score": 9.2
       },
       {
-        "id": "ff251c709b",
-        "title": "Google Gemini Now Takes Over Repetitive Tasks On Your Mac for Free",
+        "id": "51ece29d8d",
+        "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+        "source": "The Verge",
+        "published": "2026-12-18T02:01:55+00:00",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+        "label": "Szabályozás",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "score": 9.0
+      },
+      {
+        "id": "3c2e174328",
+        "title": "Lifetime Access to This Prompt Builder for ChatGPT, Claude, and More Is $199",
         "source": "PC MAG",
-        "published": "2026-12-16T11:08:41+00:00",
-        "link": "https://www.pcmag.com/news/google-gemini-now-takes-over-repetitive-tasks-on-your-mac-for-free",
+        "published": "2026-12-17T20:00:00+00:00",
+        "link": "https://www.pcmag.com/deals/lifetime-access-to-this-prompt-builder-for-chatgpt-claude-and-more-is-199",
         "label": "Modellek & motion",
         "image": null,
-        "score": 6.0
+        "score": 9.0
       },
       {
-        "id": "3af6f10d72",
-        "title": "4 States Sue AI Giants to Pause Development of 'Uncontrollable' Models",
+        "id": "59ddd3c2bb",
+        "title": "Visual Studio Professional 2026 Drops to Just $23 for a Lifetime License",
         "source": "PC MAG",
-        "published": "2026-12-16T16:19:21+00:00",
-        "link": "https://www.pcmag.com/news/4-states-sue-ai-giants-to-pause-development-of-uncontrollable-models",
-        "label": "AI artistok",
+        "published": "2026-12-17T14:00:00+00:00",
+        "link": "https://www.pcmag.com/deals/visual-studio-professional-2026-drops-to-just-23-for-a-lifetime-license",
+        "label": "Reklám & film",
         "image": null,
-        "score": 5.5
+        "score": 8.25
       },
       {
-        "id": "d06a6f4fb2",
-        "title": "Reports detail a $1.2 billion Taiwan pipeline funneling banned Nvidia Blackwell Ultra chips to China",
-        "source": "The Decoder",
-        "published": "2026-12-17T10:27:01+00:00",
-        "link": "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/",
-        "label": "Szabályozás",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/11/jensen_huang_china.png",
-        "score": 5.2
-      },
-      {
-        "id": "7ae56d6664",
-        "title": "Meta launches Muse Video 2 and Muse Image 2 AI models",
-        "source": "The Decoder",
-        "published": "2026-12-17T09:33:28+00:00",
-        "link": "https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/",
+        "id": "314173d4f3",
+        "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+        "source": "The Verge",
+        "published": "2026-12-17T18:53:08+00:00",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
         "label": "AI artistok",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/Muse-Image-gallery-01-desert-delivery-v1.jpg",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-17-at-1.45.23-PM.png?quality=90&strip=all&crop=0,0,100,100",
+        "score": 4.5
+      },
+      {
+        "id": "d2aa08076f",
+        "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+        "source": "Ars Technica",
+        "published": "2026-12-17T19:18:22+00:00",
+        "link": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+        "label": "AI artistok",
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/assets_MS2055650_000001_261216_45GX950C_Key-Visual-ID-ce462727d38b-1152x648-1797533680.jpg",
+        "score": 4.4
+      },
+      {
+        "id": "0b44f1a2cd",
+        "title": "Perplexity wades into the AI coding wars with model-agnostic agents",
+        "source": "The Decoder",
+        "published": "2026-12-18T10:39:24+00:00",
+        "link": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
+        "label": "AI artistok",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/06/Perplexity-Logo-Silhouette-Nano-Banana-Pro.jpg",
         "score": 3.7
       }
     ]
@@ -113,7 +113,7 @@
       "topic": "ai",
       "ok": true,
       "fetched": 10,
-      "kept": 1
+      "kept": 2
     },
     {
       "name": "CG Channel",
@@ -127,21 +127,21 @@
       "topic": "ai",
       "ok": true,
       "fetched": 20,
-      "kept": 0
+      "kept": 1
     },
     {
       "name": "The Decoder",
       "topic": "ai",
       "ok": true,
       "fetched": 10,
-      "kept": 4
+      "kept": 3
     },
     {
       "name": "Mashable",
       "topic": "ai",
       "ok": true,
       "fetched": 40,
-      "kept": 1
+      "kept": 0
     },
     {
       "name": "Telex",
@@ -162,7 +162,7 @@
       "topic": "ai",
       "ok": true,
       "fetched": 100,
-      "kept": 2
+      "kept": 3
     },
     {
       "name": "It's nice that",
@@ -176,7 +176,7 @@
       "topic": "ai",
       "ok": true,
       "fetched": 20,
-      "kept": 1
+      "kept": 0
     },
     {
       "name": "Design Boom",
