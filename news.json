@@ -1,108 +1,108 @@
 {
-  "generated_at": "2026-12-18T10:55:27.445851+00:00",
+  "generated_at": "2026-12-19T10:26:54.946083+00:00",
   "window_hours": 36,
   "scoring": "kulcsszavas",
   "topics": {
     "ai": [
       {
-        "id": "d6746bc540",
-        "title": "Adobe Photoshop, Lightroom Get AI Toggle: Here’s How to Turn AI Off",
-        "source": "PC MAG",
-        "published": "2026-12-17T12:58:06+00:00",
-        "link": "https://www.pcmag.com/news/adobe-photoshop-lightroom-get-ai-toggle-heres-how-to-turn-ai-off",
-        "label": "Modellek & motion",
-        "image": null,
-        "score": 15.0
-      },
-      {
-        "id": "2a115ce16c",
-        "title": "Google will ban AI agents from accessing its ad platforms starting in January 2027",
+        "id": "a377a07b8e",
+        "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
         "source": "The Decoder",
-        "published": "2026-12-18T08:55:23+00:00",
-        "link": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
-        "label": "Reklám & film",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/05/google_logo_wall.png",
-        "score": 10.45
-      },
-      {
-        "id": "f6b630bb46",
-        "title": "Claude's new Quick Write feature lets you dictate into almost any desktop app",
-        "source": "The Decoder",
-        "published": "2026-12-17T20:02:05+00:00",
-        "link": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/",
-        "label": "Modellek & motion",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/07/claude_logo.png",
-        "score": 9.2
-      },
-      {
-        "id": "20ebba5fda",
-        "title": "Claude’s new ‘quick write’ feature lets you dictate text in almost any app – how to try it",
-        "source": "zdnet",
-        "published": "2026-12-17T18:00:00+00:00",
-        "link": "https://www.zdnet.com/innovation/claude-quick-write-dictation-email-voice/",
-        "label": "Modellek & motion",
-        "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2207848015.jpg",
-        "score": 9.2
-      },
-      {
-        "id": "51ece29d8d",
-        "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-        "source": "The Verge",
-        "published": "2026-12-18T02:01:55+00:00",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-        "label": "Szabályozás",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "score": 9.0
-      },
-      {
-        "id": "3c2e174328",
-        "title": "Lifetime Access to This Prompt Builder for ChatGPT, Claude, and More Is $199",
-        "source": "PC MAG",
-        "published": "2026-12-17T20:00:00+00:00",
-        "link": "https://www.pcmag.com/deals/lifetime-access-to-this-prompt-builder-for-chatgpt-claude-and-more-is-199",
-        "label": "Modellek & motion",
-        "image": null,
-        "score": 9.0
-      },
-      {
-        "id": "59ddd3c2bb",
-        "title": "Visual Studio Professional 2026 Drops to Just $23 for a Lifetime License",
-        "source": "PC MAG",
-        "published": "2026-12-17T14:00:00+00:00",
-        "link": "https://www.pcmag.com/deals/visual-studio-professional-2026-drops-to-just-23-for-a-lifetime-license",
-        "label": "Reklám & film",
-        "image": null,
-        "score": 8.25
-      },
-      {
-        "id": "314173d4f3",
-        "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-        "source": "The Verge",
-        "published": "2026-12-17T18:53:08+00:00",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+        "published": "2026-12-18T18:34:29+00:00",
+        "link": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
         "label": "AI artistok",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-17-at-1.45.23-PM.png?quality=90&strip=all&crop=0,0,100,100",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_gemini_helium.png",
+        "score": 11.7
+      },
+      {
+        "id": "85b9354456",
+        "title": "Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests",
+        "source": "The Decoder",
+        "published": "2026-12-18T13:22:46+00:00",
+        "link": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/",
+        "label": "AI artistok",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/08/Agent-Skill-Pick.png",
+        "score": 10.7
+      },
+      {
+        "id": "2fe628f83e",
+        "title": "ChatGPT’s Skydive voice control is now on Windows",
+        "source": "The Verge",
+        "published": "2026-12-18T23:04:08+00:00",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+        "label": "Modellek & motion",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "score": 7.0
+      },
+      {
+        "id": "f77cb564e2",
+        "title": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
+        "source": "The Decoder",
+        "published": "2026-12-18T17:43:37+00:00",
+        "link": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
+        "label": "AI artistok",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_voice_gpt_live_12.png",
+        "score": 6.7
+      },
+      {
+        "id": "9a9d591df1",
+        "title": "Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China",
+        "source": "The Decoder",
+        "published": "2026-12-18T11:49:29+00:00",
+        "link": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
+        "label": "AI artistok",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/mistral-5-01-hero.jpg",
+        "score": 6.7
+      },
+      {
+        "id": "96be222ad6",
+        "title": "Meta's new voice model keeps talking while a text model does the heavy lifting",
+        "source": "The Decoder",
+        "published": "2026-12-18T11:05:32+00:00",
+        "link": "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/",
+        "label": "AI artistok",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/06/meta_logo.png",
+        "score": 6.7
+      },
+      {
+        "id": "50d29b672c",
+        "title": "Connection Lost: The Tech That Died in 2026",
+        "source": "PC MAG",
+        "published": "2026-12-18T12:00:00+00:00",
+        "link": "https://www.pcmag.com/news/tech-that-died-in-2026-sora-cybertruck-oneplus-bioware-vevo",
+        "label": "Modellek & motion",
+        "image": null,
+        "score": 6.0
+      },
+      {
+        "id": "5e32bcbfec",
+        "title": "You Have 4 Days Left to Claim Your Part of Apple's $250 Million Siri AI Settlement. Here's How",
+        "source": "PC MAG",
+        "published": "2026-12-18T15:30:51+00:00",
+        "link": "https://www.pcmag.com/news/you-have-4-days-left-to-claim-part-of-apples-250-million-siri-ai-settlement",
+        "label": "Szabályozás",
+        "image": null,
+        "score": 5.0
+      },
+      {
+        "id": "d2f963af8d",
+        "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+        "source": "The Verge",
+        "published": "2026-12-18T22:37:33+00:00",
+        "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+        "label": "AI artistok",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&strip=all&crop=0,0,100,100",
         "score": 4.5
       },
       {
-        "id": "d2aa08076f",
-        "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+        "id": "4d8bcf20ed",
+        "title": "Anthropic wants to solve biology. It needs scientists’ help.",
         "source": "Ars Technica",
-        "published": "2026-12-17T19:18:22+00:00",
-        "link": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+        "published": "2026-12-18T17:00:22+00:00",
+        "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
         "label": "AI artistok",
-        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/assets_MS2055650_000001_261216_45GX950C_Key-Visual-ID-ce462727d38b-1152x648-1797533680.jpg",
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-1152x648.jpg",
         "score": 4.4
-      },
-      {
-        "id": "0b44f1a2cd",
-        "title": "Perplexity wades into the AI coding wars with model-agnostic agents",
-        "source": "The Decoder",
-        "published": "2026-12-18T10:39:24+00:00",
-        "link": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
-        "label": "AI artistok",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/06/Perplexity-Logo-Silhouette-Nano-Banana-Pro.jpg",
-        "score": 3.7
       }
     ]
   },
@@ -134,7 +134,7 @@
       "topic": "ai",
       "ok": true,
       "fetched": 10,
-      "kept": 3
+      "kept": 5
     },
     {
       "name": "Mashable",
@@ -155,14 +155,14 @@
       "topic": "ai",
       "ok": true,
       "fetched": 25,
-      "kept": 1
+      "kept": 0
     },
     {
       "name": "PC MAG",
       "topic": "ai",
       "ok": true,
       "fetched": 100,
-      "kept": 3
+      "kept": 2
     },
     {
       "name": "It's nice that",

@@ -1,6 +1,116 @@
 {
   "items": [
     {
+      "id": "2fe628f83e",
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "source": "The Verge",
+      "published": "2026-12-18T23:04:08+00:00",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "label": "Modellek & motion",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "score": 7.0,
+      "topic": "ai"
+    },
+    {
+      "id": "d2f963af8d",
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "source": "The Verge",
+      "published": "2026-12-18T22:37:33+00:00",
+      "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "label": "AI artistok",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "score": 4.5,
+      "topic": "ai"
+    },
+    {
+      "id": "a377a07b8e",
+      "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
+      "source": "The Decoder",
+      "published": "2026-12-18T18:34:29+00:00",
+      "link": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
+      "label": "AI artistok",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_gemini_helium.png",
+      "score": 11.7,
+      "topic": "ai"
+    },
+    {
+      "id": "f77cb564e2",
+      "title": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
+      "source": "The Decoder",
+      "published": "2026-12-18T17:43:37+00:00",
+      "link": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
+      "label": "AI artistok",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_voice_gpt_live_12.png",
+      "score": 6.7,
+      "topic": "ai"
+    },
+    {
+      "id": "4d8bcf20ed",
+      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+      "source": "Ars Technica",
+      "published": "2026-12-18T17:00:22+00:00",
+      "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "label": "AI artistok",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-1152x648.jpg",
+      "score": 4.4,
+      "topic": "ai"
+    },
+    {
+      "id": "5e32bcbfec",
+      "title": "You Have 4 Days Left to Claim Your Part of Apple's $250 Million Siri AI Settlement. Here's How",
+      "source": "PC MAG",
+      "published": "2026-12-18T15:30:51+00:00",
+      "link": "https://www.pcmag.com/news/you-have-4-days-left-to-claim-part-of-apples-250-million-siri-ai-settlement",
+      "label": "Szabályozás",
+      "image": null,
+      "score": 5.0,
+      "topic": "ai"
+    },
+    {
+      "id": "85b9354456",
+      "title": "Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests",
+      "source": "The Decoder",
+      "published": "2026-12-18T13:22:46+00:00",
+      "link": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/",
+      "label": "AI artistok",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/08/Agent-Skill-Pick.png",
+      "score": 10.7,
+      "topic": "ai"
+    },
+    {
+      "id": "50d29b672c",
+      "title": "Connection Lost: The Tech That Died in 2026",
+      "source": "PC MAG",
+      "published": "2026-12-18T12:00:00+00:00",
+      "link": "https://www.pcmag.com/news/tech-that-died-in-2026-sora-cybertruck-oneplus-bioware-vevo",
+      "label": "Modellek & motion",
+      "image": null,
+      "score": 6.0,
+      "topic": "ai"
+    },
+    {
+      "id": "9a9d591df1",
+      "title": "Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China",
+      "source": "The Decoder",
+      "published": "2026-12-18T11:49:29+00:00",
+      "link": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
+      "label": "AI artistok",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/mistral-5-01-hero.jpg",
+      "score": 6.7,
+      "topic": "ai"
+    },
+    {
+      "id": "96be222ad6",
+      "title": "Meta's new voice model keeps talking while a text model does the heavy lifting",
+      "source": "The Decoder",
+      "published": "2026-12-18T11:05:32+00:00",
+      "link": "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/",
+      "label": "AI artistok",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/06/meta_logo.png",
+      "score": 6.7,
+      "topic": "ai"
+    },
+    {
       "id": "0b44f1a2cd",
       "title": "Perplexity wades into the AI coding wars with model-agnostic agents",
       "source": "The Decoder",
@@ -603,94 +713,6 @@
       "label": "Reklám & film",
       "image": null,
       "score": 5.25,
-      "topic": "ai"
-    },
-    {
-      "id": "e0571b73d8",
-      "title": "Film-quality simulation in real time: ZibraGDS 1.0 makes its debut",
-      "source": "CG Channel",
-      "published": "2026-12-11T05:10:25+00:00",
-      "link": "https://www.cgchannel.com/2026/12/film-quality-simulation-in-real-time-zibragds-1-0-debuts-at-siggraph-asia/",
-      "label": "Reklám & film",
-      "image": null,
-      "score": 12.85,
-      "topic": "ai"
-    },
-    {
-      "id": "875c3a8dc0",
-      "title": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
-      "source": "The Decoder",
-      "published": "2026-12-10T20:20:21+00:00",
-      "link": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
-      "label": "Modellek & motion",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_duet_logos.png",
-      "score": 6.2,
-      "topic": "ai"
-    },
-    {
-      "id": "dac325a2e4",
-      "title": "Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique",
-      "source": "The Decoder",
-      "published": "2026-12-10T19:35:48+00:00",
-      "link": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/",
-      "label": "Modellek & motion",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/09/bfl_black_orest_labs_logo-2.png",
-      "score": 9.2,
-      "topic": "ai"
-    },
-    {
-      "id": "d02666a730",
-      "title": "Google’s new Gemini transcription models are built right into the app",
-      "source": "The Verge",
-      "published": "2026-12-10T19:29:32+00:00",
-      "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-      "label": "AI artistok",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/STK255_Google_Gemini_D.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "score": 4.5,
-      "topic": "ai"
-    },
-    {
-      "id": "d759a4490d",
-      "title": "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation",
-      "source": "The Decoder",
-      "published": "2026-12-10T19:01:31+00:00",
-      "link": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
-      "label": "Szabályozás",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/model_weights_storage.png",
-      "score": 8.2,
-      "topic": "ai"
-    },
-    {
-      "id": "f308d52362",
-      "title": "Time Names Anthropic CEO Dario Amodei Its 2026 Person Of The Year, Why?",
-      "source": "Mashable",
-      "published": "2026-12-10T17:27:51+00:00",
-      "link": "https://in.mashable.com/tech/117169/time-names-anthropic-ceo-dario-amodei-its-2026-person-of-the-year-why",
-      "label": "Reklám & film",
-      "image": "https://sm.mashable.com/mashable_in/article/t/time-names/time-names-anthropic-ceo-dario-amodei-its-2026-person-of-the_9gar.jpg",
-      "score": 8.85,
-      "topic": "ai"
-    },
-    {
-      "id": "f80ffeef30",
-      "title": "'It Sort of Doesn't Matter What You Think': Ubuntu Is Going All-In on AI",
-      "source": "PC MAG",
-      "published": "2026-12-10T13:00:00+00:00",
-      "link": "https://www.pcmag.com/opinions/it-sort-of-doesnt-matter-what-you-think-ubuntu-is-going-all-in-on-ai",
-      "label": "Modellek & motion",
-      "image": null,
-      "score": 6.0,
-      "topic": "ai"
-    },
-    {
-      "id": "9ad13b658d",
-      "title": "How a Swiss startup turned 50,000 neural networks into training data for a single AI model",
-      "source": "The Decoder",
-      "published": "2026-12-10T12:46:43+00:00",
-      "link": "https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model/",
-      "label": "AI artistok",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/theta-00-featured-full.jpg",
-      "score": 6.7,
       "topic": "ai"
     }
   ]
