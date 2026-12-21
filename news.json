@@ -1,78 +1,98 @@
 {
-  "generated_at": "2026-12-20T10:33:48.501351+00:00",
+  "generated_at": "2026-12-21T12:33:22.677545+00:00",
   "window_hours": 36,
   "scoring": "kulcsszavas",
   "topics": {
     "ai": [
       {
-        "id": "5d131f4af2",
-        "title": "Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race",
+        "id": "e82d20139a",
+        "title": "Meta turns your Muse AI chats into personalized Instagram and Facebook ads",
         "source": "The Decoder",
-        "published": "2026-12-19T12:31:48+00:00",
-        "link": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
-        "label": "Modellek & motion",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_safety_allegations.jpg",
-        "score": 9.2
-      },
-      {
-        "id": "6b252eff97",
-        "title": "Anthropic to block Claude users from AI pretraining research while exempting its own labs",
-        "source": "The Decoder",
-        "published": "2026-12-19T12:04:45+00:00",
-        "link": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
-        "label": "Modellek & motion",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_claude_ladder.png",
-        "score": 9.2
-      },
-      {
-        "id": "2fe628f83e",
-        "title": "ChatGPT’s Skydive voice control is now on Windows",
-        "source": "The Verge",
-        "published": "2026-12-18T23:04:08+00:00",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-        "label": "Modellek & motion",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "score": 7.0
-      },
-      {
-        "id": "628588c4c4",
-        "title": "Our favorite Installer things of 2026",
-        "source": "The Verge",
-        "published": "2026-12-19T13:00:00+00:00",
-        "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+        "published": "2026-12-20T13:38:00+00:00",
+        "link": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/",
         "label": "AI artistok",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Installer-156.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/meta_muse-2.png",
+        "score": 15.7
+      },
+      {
+        "id": "7b51595fa5",
+        "title": "Smarter Siri AI Agents Could Be Coming to Your iPhone",
+        "source": "PC MAG",
+        "published": "2026-12-20T16:04:53+00:00",
+        "link": "https://www.pcmag.com/news/smarter-siri-ai-agents-could-be-coming-to-your-iphone",
+        "label": "Reklám & film",
+        "image": null,
+        "score": 8.25
+      },
+      {
+        "id": "69a43d6304",
+        "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
+        "source": "The Decoder",
+        "published": "2026-12-20T16:38:16+00:00",
+        "link": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
+        "label": "AI artistok",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/fire_defense_cyberscurity.png",
+        "score": 6.7
+      },
+      {
+        "id": "ae49519a1f",
+        "title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
+        "source": "The Decoder",
+        "published": "2026-12-20T13:58:05+00:00",
+        "link": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
+        "label": "Modellek & motion",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_wall-2.png",
+        "score": 6.2
+      },
+      {
+        "id": "98a33bfa89",
+        "title": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
+        "source": "The Decoder",
+        "published": "2026-12-20T16:03:37+00:00",
+        "link": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/",
+        "label": "Reklám & film",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/02/openai_logos_wall_money.png",
+        "score": 5.45
+      },
+      {
+        "id": "305e0e084d",
+        "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+        "source": "The Verge",
+        "published": "2026-12-21T02:03:04+00:00",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+        "label": "AI artistok",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&strip=all&crop=0,0,100,100",
         "score": 4.5
       },
       {
-        "id": "d2f963af8d",
-        "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-        "source": "The Verge",
-        "published": "2026-12-18T22:37:33+00:00",
-        "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+        "id": "9ad28de590",
+        "title": "Sarvam AI Announces Lifetime Free Access For Physically Challenged Users: How To Apply",
+        "source": "Mashable",
+        "published": "2026-12-21T03:24:55+00:00",
+        "link": "https://in.mashable.com/tech/117495/sarvam-ai-announces-lifetime-free-access-for-physically-challenged-users-how-to-apply",
         "label": "AI artistok",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "score": 4.5
+        "image": "https://sm.mashable.com/mashable_in/photo/default/sarvam_qwc9.jpg",
+        "score": 4.1
       },
       {
-        "id": "7b19c479d4",
-        "title": "Whistleblower: The FAA's New AI System Is Putting Passengers at Risk",
-        "source": "PC MAG",
-        "published": "2026-12-19T14:06:24+00:00",
-        "link": "https://www.pcmag.com/news/whistleblower-the-faas-new-ai-system-is-putting-passengers-at-risk",
+        "id": "eb1f8c71d4",
+        "title": "I let Google’s new free Gemini agent make calls for me – and it actually worked",
+        "source": "zdnet",
+        "published": "2026-12-20T12:04:00+00:00",
+        "link": "https://www.zdnet.com/innovation/gemini-agent-free-google-ai-tool/",
         "label": "AI artistok",
-        "image": null,
-        "score": 3.5
+        "image": "https://www.zdnet.com/wp-content/uploads/sites/3/23_580e81.jpg",
+        "score": 3.7
       },
       {
-        "id": "1db29dfa5b",
-        "title": "2026's Tech Disasters: The Biggest Fails, Flops, and WTF Moments",
-        "source": "PC MAG",
-        "published": "2026-12-19T13:00:00+00:00",
-        "link": "https://www.pcmag.com/news/2026-tech-disasters-biggest-fails-flops-and-wtf-moments",
+        "id": "983c357237",
+        "title": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
+        "source": "The Decoder",
+        "published": "2026-12-20T11:15:08+00:00",
+        "link": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
         "label": "AI artistok",
-        "image": null,
-        "score": 3.5
+        "image": "https://the-decoder.com/wp-content/uploads/2026/08/chatgpt_math_classroom.png",
+        "score": 3.7
       }
     ]
   },
@@ -83,7 +103,7 @@
       "topic": "ai",
       "ok": true,
       "fetched": 10,
-      "kept": 3
+      "kept": 1
     },
     {
       "name": "CG Channel",
@@ -104,14 +124,14 @@
       "topic": "ai",
       "ok": true,
       "fetched": 10,
-      "kept": 2
+      "kept": 5
     },
     {
       "name": "Mashable",
       "topic": "ai",
       "ok": true,
       "fetched": 40,
-      "kept": 0
+      "kept": 1
     },
     {
       "name": "Telex",
@@ -125,14 +145,14 @@
       "topic": "ai",
       "ok": true,
       "fetched": 25,
-      "kept": 0
+      "kept": 1
     },
     {
       "name": "PC MAG",
       "topic": "ai",
       "ok": true,
       "fetched": 100,
-      "kept": 2
+      "kept": 1
     },
     {
       "name": "It's nice that",

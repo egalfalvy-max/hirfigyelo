@@ -1,6 +1,105 @@
 {
   "items": [
     {
+      "id": "9ad28de590",
+      "title": "Sarvam AI Announces Lifetime Free Access For Physically Challenged Users: How To Apply",
+      "source": "Mashable",
+      "published": "2026-12-21T03:24:55+00:00",
+      "link": "https://in.mashable.com/tech/117495/sarvam-ai-announces-lifetime-free-access-for-physically-challenged-users-how-to-apply",
+      "label": "AI artistok",
+      "image": "https://sm.mashable.com/mashable_in/photo/default/sarvam_qwc9.jpg",
+      "score": 4.1,
+      "topic": "ai"
+    },
+    {
+      "id": "305e0e084d",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "source": "The Verge",
+      "published": "2026-12-21T02:03:04+00:00",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "label": "AI artistok",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "score": 4.5,
+      "topic": "ai"
+    },
+    {
+      "id": "69a43d6304",
+      "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
+      "source": "The Decoder",
+      "published": "2026-12-20T16:38:16+00:00",
+      "link": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
+      "label": "AI artistok",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/fire_defense_cyberscurity.png",
+      "score": 6.7,
+      "topic": "ai"
+    },
+    {
+      "id": "7b51595fa5",
+      "title": "Smarter Siri AI Agents Could Be Coming to Your iPhone",
+      "source": "PC MAG",
+      "published": "2026-12-20T16:04:53+00:00",
+      "link": "https://www.pcmag.com/news/smarter-siri-ai-agents-could-be-coming-to-your-iphone",
+      "label": "Reklám & film",
+      "image": null,
+      "score": 8.25,
+      "topic": "ai"
+    },
+    {
+      "id": "98a33bfa89",
+      "title": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
+      "source": "The Decoder",
+      "published": "2026-12-20T16:03:37+00:00",
+      "link": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/",
+      "label": "Reklám & film",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/02/openai_logos_wall_money.png",
+      "score": 5.45,
+      "topic": "ai"
+    },
+    {
+      "id": "ae49519a1f",
+      "title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
+      "source": "The Decoder",
+      "published": "2026-12-20T13:58:05+00:00",
+      "link": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
+      "label": "Modellek & motion",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_wall-2.png",
+      "score": 6.2,
+      "topic": "ai"
+    },
+    {
+      "id": "e82d20139a",
+      "title": "Meta turns your Muse AI chats into personalized Instagram and Facebook ads",
+      "source": "The Decoder",
+      "published": "2026-12-20T13:38:00+00:00",
+      "link": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/",
+      "label": "AI artistok",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/meta_muse-2.png",
+      "score": 15.7,
+      "topic": "ai"
+    },
+    {
+      "id": "eb1f8c71d4",
+      "title": "I let Google’s new free Gemini agent make calls for me – and it actually worked",
+      "source": "zdnet",
+      "published": "2026-12-20T12:04:00+00:00",
+      "link": "https://www.zdnet.com/innovation/gemini-agent-free-google-ai-tool/",
+      "label": "AI artistok",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/23_580e81.jpg",
+      "score": 3.7,
+      "topic": "ai"
+    },
+    {
+      "id": "983c357237",
+      "title": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
+      "source": "The Decoder",
+      "published": "2026-12-20T11:15:08+00:00",
+      "link": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
+      "label": "AI artistok",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/08/chatgpt_math_classroom.png",
+      "score": 3.7,
+      "topic": "ai"
+    },
+    {
       "id": "7b19c479d4",
       "title": "Whistleblower: The FAA's New AI System Is Putting Passengers at Risk",
       "source": "PC MAG",
@@ -614,94 +713,6 @@
       "label": "Reklám & film",
       "image": "https://assets.telex.hu/images/20261214/1797243485-temp-nqik8oioosjvemmlpmj_cimlap-normal.jpg",
       "score": 4.65,
-      "topic": "ai"
-    },
-    {
-      "id": "8e2e2cdefa",
-      "title": "SaaS Hiring Declines 7 Percent In 2026, But AI Skills Feature In 25 Percent Of Job Listings: Report",
-      "source": "Mashable",
-      "published": "2026-12-13T11:30:16+00:00",
-      "link": "https://in.mashable.com/tech/117243/saas-hiring-declines-7-percent-in-2026-but-ai-skills-feature-in-25-percent-of-job-listings-report",
-      "label": "Modellek & motion",
-      "image": "https://sm.mashable.com/mashable_in/photo/default/artificial-intellegence-mash_z417.jpg",
-      "score": 6.6,
-      "topic": "ai"
-    },
-    {
-      "id": "d608eb4dd0",
-      "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
-      "source": "The Decoder",
-      "published": "2026-12-13T11:22:52+00:00",
-      "link": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
-      "label": "AI artistok",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/09/openai_math_solutions.png",
-      "score": 3.7,
-      "topic": "ai"
-    },
-    {
-      "id": "93c57acb80",
-      "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
-      "source": "The Decoder",
-      "published": "2026-12-12T18:41:18+00:00",
-      "link": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
-      "label": "Modellek & motion",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_code.png",
-      "score": 6.2,
-      "topic": "ai"
-    },
-    {
-      "id": "be3cd8a122",
-      "title": "OpenAI’s new water and power numbers are missing the big picture",
-      "source": "The Verge",
-      "published": "2026-12-12T17:24:57+00:00",
-      "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "label": "AI artistok",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_D.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "score": 4.5,
-      "topic": "ai"
-    },
-    {
-      "id": "d8ab0c0414",
-      "title": "Nano Banana 3 Is Eerily Good at Editing Photos: 10 Tricks to Try in Gemini",
-      "source": "PC MAG",
-      "published": "2026-12-12T13:00:00+00:00",
-      "link": "https://www.pcmag.com/news/nano-banana-3-is-eerily-good-at-editing-photos-10-tricks-to-try-in-gemini",
-      "label": "AI artistok",
-      "image": null,
-      "score": 3.5,
-      "topic": "ai"
-    },
-    {
-      "id": "e00583a93a",
-      "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
-      "source": "The Decoder",
-      "published": "2026-12-12T12:41:15+00:00",
-      "link": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
-      "label": "Modellek & motion",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/molmo-3-01-hero.jpg",
-      "score": 9.2,
-      "topic": "ai"
-    },
-    {
-      "id": "59d26c23f9",
-      "title": "OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds",
-      "source": "The Decoder",
-      "published": "2026-12-12T12:20:45+00:00",
-      "link": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/",
-      "label": "Reklám & film",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_data_delivery.jpg",
-      "score": 5.45,
-      "topic": "ai"
-    },
-    {
-      "id": "c4d283eb67",
-      "title": "AI fan films have none of their low-budget predecessors’ human charm",
-      "source": "The Verge",
-      "published": "2026-12-12T12:00:00+00:00",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-      "label": "Reklám & film",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&strip=all&crop=0,0,92.466247558594,94.906056078174",
-      "score": 13.25,
       "topic": "ai"
     }
   ]
