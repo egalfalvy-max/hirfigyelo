@@ -1,6 +1,116 @@
 {
   "items": [
     {
+      "id": "1d6c35620a",
+      "title": "How to prompt Claude Opus 5.6 according to Anthropic's new guide",
+      "source": "The Decoder",
+      "published": "2026-12-22T11:47:55+00:00",
+      "link": "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/",
+      "label": "Modellek & motion",
+      "image": "https://the-decoder.com/wp-content/uploads/2024/11/Claude-Prompt-Optimization-title-scaled.webp",
+      "score": 17.2,
+      "topic": "ai"
+    },
+    {
+      "id": "f1d56cf2cd",
+      "title": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans",
+      "source": "The Decoder",
+      "published": "2026-12-22T08:25:09+00:00",
+      "link": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
+      "label": "AI artistok",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/muse-network-02-agent-dialogue.jpg",
+      "score": 11.7,
+      "topic": "ai"
+    },
+    {
+      "id": "c1e0c8d8fc",
+      "title": "Az OpenAI hozzáférést ad csúcskategóriás modelljeihez néhány cégnek és kutatónak",
+      "source": "Telex",
+      "published": "2026-12-22T06:32:33+00:00",
+      "link": "https://telex.hu/techtud/2026/12/22/openai-mesterseges-intelligencia-modellek-kivalasztott-cegek-csipek-kiberbiztonsagi-resek",
+      "label": "Modellek & motion",
+      "image": "https://assets.telex.hu/images/20261222/1797921083-temp-e48ilj5gt1l85nndeof_cimlap-normal.jpg",
+      "score": 12.4,
+      "topic": "ai"
+    },
+    {
+      "id": "d6876114b6",
+      "title": "Here's How Google Gemini's New Chat History Transfer Feature Works For ChatGPT And Claude Users",
+      "source": "Mashable",
+      "published": "2026-12-22T04:32:31+00:00",
+      "link": "https://in.mashable.com/tech/117535/heres-how-google-geminis-new-chat-history-transfer-feature-works-for-chatgpt-and-claude-users",
+      "label": "Modellek & motion",
+      "image": "https://sm.mashable.com/mashable_in/photo/default/google-gemini-a_82m2.jpg",
+      "score": 9.6,
+      "topic": "ai"
+    },
+    {
+      "id": "fa29d0fec2",
+      "title": "PIN-kódokat tör fel, ledarált dokumentumokat rak össze és szájról is tud olvasni az új ChatGPT-modell",
+      "source": "Telex",
+      "published": "2026-12-21T21:26:42+00:00",
+      "link": "https://telex.hu/techtud/2026/12/21/openai-chatgpt-astra-mesterseges-intelligencia-pin-kodok-szajrol-olvasas-keziras-iratmegsemmisito",
+      "label": "Modellek & motion",
+      "image": "https://assets.telex.hu/images/20261221/1797868052-temp-kj5r9tc0g9v4eabapdl_cimlap-normal.jpg",
+      "score": 14.4,
+      "topic": "ai"
+    },
+    {
+      "id": "153f06de80",
+      "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
+      "source": "The Decoder",
+      "published": "2026-12-21T21:06:47+00:00",
+      "link": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+      "label": "AI artistok",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/opus_sonnet_56.png",
+      "score": 11.7,
+      "topic": "ai"
+    },
+    {
+      "id": "60c0e7ed2f",
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "source": "The Verge",
+      "published": "2026-12-21T19:00:00+00:00",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "label": "AI artistok",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS522_AGI_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "score": 12.5,
+      "topic": "ai"
+    },
+    {
+      "id": "2e248cceb9",
+      "title": "New York requires AI developers to disclose what data they train their models on",
+      "source": "The Decoder",
+      "published": "2026-12-21T17:44:41+00:00",
+      "link": "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/",
+      "label": "AI artistok",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/ny_ai_transparency_laws.jpg",
+      "score": 8.7,
+      "topic": "ai"
+    },
+    {
+      "id": "d66ec8cac2",
+      "title": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners",
+      "source": "The Decoder",
+      "published": "2026-12-21T17:38:31+00:00",
+      "link": "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/",
+      "label": "AI artistok",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_matrix_glitch.png",
+      "score": 11.7,
+      "topic": "ai"
+    },
+    {
+      "id": "81fe90a92c",
+      "title": "I Hate AI Slop, But These 6 AI Video Editing Tools Are Too Good to Ignore",
+      "source": "PC MAG",
+      "published": "2026-12-21T15:00:00+00:00",
+      "link": "https://www.pcmag.com/explainers/i-hate-ai-slop-but-these-6-ai-video-editing-tools-are-too-good-to-ignore",
+      "label": "Modellek & motion",
+      "image": null,
+      "score": 22.0,
+      "topic": "ai"
+    },
+    {
       "id": "9ad28de590",
       "title": "Sarvam AI Announces Lifetime Free Access For Physically Challenged Users: How To Apply",
       "source": "Mashable",
@@ -702,17 +812,6 @@
       "label": "AI artistok",
       "image": "https://the-decoder.com/wp-content/uploads/2026/12/cryptography_research_risk.jpg",
       "score": 3.7,
-      "topic": "ai"
-    },
-    {
-      "id": "68c2cd6361",
-      "title": "Rekordszámú, 995 alkotást neveztek a jövő évi Magyar Filmszemlére",
-      "source": "Telex",
-      "published": "2026-12-14T10:24:40+00:00",
-      "link": "https://telex.hu/after/2026/12/14/magyar-filmszemle-rekord-nevezes-2027-februar-1-7",
-      "label": "Reklám & film",
-      "image": "https://assets.telex.hu/images/20261214/1797243485-temp-nqik8oioosjvemmlpmj_cimlap-normal.jpg",
-      "score": 4.65,
       "topic": "ai"
     }
   ]
