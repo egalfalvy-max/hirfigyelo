@@ -1,6 +1,105 @@
 {
   "items": [
     {
+      "id": "3b815b0082",
+      "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
+      "source": "The Decoder",
+      "published": "2026-12-24T11:46:27+00:00",
+      "link": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
+      "label": "AI artistok",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_gemini_helium.png",
+      "score": 6.7,
+      "topic": "ai"
+    },
+    {
+      "id": "f64d86b78b",
+      "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
+      "source": "The Decoder",
+      "published": "2026-12-24T11:23:16+00:00",
+      "link": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
+      "label": "AI artistok",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/02/anthropic_logos-4.png",
+      "score": 3.7,
+      "topic": "ai"
+    },
+    {
+      "id": "59aa7564c3",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "source": "The Verge",
+      "published": "2026-12-24T10:50:37+00:00",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "label": "AI artistok",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "score": 4.5,
+      "topic": "ai"
+    },
+    {
+      "id": "7c6f047990",
+      "title": "OpenAI is pushing for a federal agency to oversee the world's most powerful AI",
+      "source": "The Decoder",
+      "published": "2026-12-24T09:55:58+00:00",
+      "link": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/",
+      "label": "Reklám & film",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_wall-2.png",
+      "score": 8.45,
+      "topic": "ai"
+    },
+    {
+      "id": "57130c0483",
+      "title": "ChatGPT and Codex now turn text prompts into layered stereo audio tracks",
+      "source": "The Decoder",
+      "published": "2026-12-24T08:50:06+00:00",
+      "link": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
+      "label": "Modellek & motion",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_chatgpt-3.png",
+      "score": 6.2,
+      "topic": "ai"
+    },
+    {
+      "id": "e1a588ce2c",
+      "title": "Elon Musk Warns AI Could Get Out of Control as Anthropic's Claude Capabilities Grow",
+      "source": "Mashable",
+      "published": "2026-12-24T07:44:20+00:00",
+      "link": "https://in.mashable.com/tech/117642/elon-musk-warns-ai-could-get-out-of-control-as-anthropics-claude-capabilities-grow",
+      "label": "Modellek & motion",
+      "image": "https://sm.mashable.com/mashable_in/photo/default/elon-musk-mash_d8mk.jpg",
+      "score": 9.6,
+      "topic": "ai"
+    },
+    {
+      "id": "57dfb3160a",
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "source": "The Verge",
+      "published": "2026-12-23T16:07:21+00:00",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "label": "Reklám & film",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "score": 9.25,
+      "topic": "ai"
+    },
+    {
+      "id": "ce5bea9ab4",
+      "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
+      "source": "The Decoder",
+      "published": "2026-12-23T15:45:06+00:00",
+      "link": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
+      "label": "Modellek & motion",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_music_tools.jpg",
+      "score": 13.2,
+      "topic": "ai"
+    },
+    {
+      "id": "54ee233432",
+      "title": "I used ChatGPT’s new live video mode to fix my ice machine – and it worked",
+      "source": "zdnet",
+      "published": "2026-12-23T14:31:37+00:00",
+      "link": "https://www.zdnet.com/innovation/chatgpt-live-1-2-video-feature-hands-on/",
+      "label": "AI artistok",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Figure-Top-5-ways-ChatGPTs-live-video-mode-can-help-you-by-watching-what-you-see-or-do.jpg",
+      "score": 3.7,
+      "topic": "ai"
+    },
+    {
       "id": "23a17f09ac",
       "title": "How a Stanford researcher used the word \"may\" to expose a flaw in AI-generated hypotheses",
       "source": "The Decoder",
@@ -680,127 +779,6 @@
       "label": "AI artistok",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK470_AI_LAW_CVIRGINIA_C.jpg?quality=90&strip=all&crop=0,0,100,100",
       "score": 6.5,
-      "topic": "ai"
-    },
-    {
-      "id": "ff251c709b",
-      "title": "Google Gemini Now Takes Over Repetitive Tasks On Your Mac for Free",
-      "source": "PC MAG",
-      "published": "2026-12-16T11:08:41+00:00",
-      "link": "https://www.pcmag.com/news/google-gemini-now-takes-over-repetitive-tasks-on-your-mac-for-free",
-      "label": "Modellek & motion",
-      "image": null,
-      "score": 6.0,
-      "topic": "ai"
-    },
-    {
-      "id": "96a066de0a",
-      "title": "Think That Earworm Of A Song Might Be AI? Here Are 4 Ways To Tell, According To A Music Professor",
-      "source": "Mashable",
-      "published": "2026-12-16T10:00:00+00:00",
-      "link": "https://in.mashable.com/tech/117409/think-that-earworm-of-a-song-might-be-ai-here-are-4-ways-to-tell-according-to-a-music-professor",
-      "label": "Reklám & film",
-      "image": "https://sm.mashable.com/mashable_in/article/t/think-that/think-that-earworm-of-a-song-might-be-ai-here-are-4-ways-to_rnuv.jpg",
-      "score": 8.85,
-      "topic": "ai"
-    },
-    {
-      "id": "1be180f4e7",
-      "title": "Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs",
-      "source": "The Decoder",
-      "published": "2026-12-16T09:08:30+00:00",
-      "link": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/",
-      "label": "AI artistok",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/lyria_4.jpg",
-      "score": 6.7,
-      "topic": "ai"
-    },
-    {
-      "id": "0e2f086839",
-      "title": "MailerLite Review: Enterprise Email Marketing Without the Enterprise-Grade Paywall",
-      "source": "PC MAG",
-      "published": "2026-12-15T21:40:10+00:00",
-      "link": "https://www.pcmag.com/reviews/mailerlite",
-      "label": "Modellek & motion",
-      "image": null,
-      "score": 10.0,
-      "topic": "ai"
-    },
-    {
-      "id": "4c8e7aa07b",
-      "title": "The New York Times reaches AI licensing deal with Google",
-      "source": "The Verge",
-      "published": "2026-12-15T21:09:49+00:00",
-      "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-      "label": "AI artistok",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2257008161.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "score": 6.5,
-      "topic": "ai"
-    },
-    {
-      "id": "4afa42db7b",
-      "title": "AI is getting smarter — and better at hiding what it’s up to",
-      "source": "The Verge",
-      "published": "2026-12-15T19:00:00+00:00",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-      "label": "AI artistok",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK414_AI_CVIRGINIA_A.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "score": 4.5,
-      "topic": "ai"
-    },
-    {
-      "id": "9b0139c980",
-      "title": "Deepseek's newest model beat rivals on hacking performance and price",
-      "source": "The Decoder",
-      "published": "2026-12-15T18:47:30+00:00",
-      "link": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
-      "label": "Modellek & motion",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/deepseek_whale_cyber.png",
-      "score": 9.2,
-      "topic": "ai"
-    },
-    {
-      "id": "a7813bcbc1",
-      "title": "Google announces Lyria 4 music AI with more \"creative control\"",
-      "source": "Ars Technica",
-      "published": "2026-12-15T18:00:31+00:00",
-      "link": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
-      "label": "Modellek & motion",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lyria-4-Flow-Music-copy-1152x648.jpg",
-      "score": 13.9,
-      "topic": "ai"
-    },
-    {
-      "id": "696f3dec66",
-      "title": "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass",
-      "source": "The Decoder",
-      "published": "2026-12-15T17:31:38+00:00",
-      "link": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
-      "label": "Modellek & motion",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/klingai.png",
-      "score": 17.2,
-      "topic": "ai"
-    },
-    {
-      "id": "3da4117954",
-      "title": "Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus",
-      "source": "The Decoder",
-      "published": "2026-12-15T13:13:57+00:00",
-      "link": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/",
-      "label": "Modellek & motion",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/10/anthropic_claude-2.png",
-      "score": 9.2,
-      "topic": "ai"
-    },
-    {
-      "id": "597567394a",
-      "title": "Claude's new widgets hint at a future where you prompt your own phone OS",
-      "source": "The Decoder",
-      "published": "2026-12-15T12:11:59+00:00",
-      "link": "https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os/",
-      "label": "Modellek & motion",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/11/anthropic_claude_logo.png",
-      "score": 9.2,
       "topic": "ai"
     }
   ]

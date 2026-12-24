@@ -1,78 +1,78 @@
 {
-  "generated_at": "2026-12-23T11:58:15.956980+00:00",
+  "generated_at": "2026-12-24T12:05:18.206512+00:00",
   "window_hours": 36,
   "scoring": "kulcsszavas",
   "topics": {
     "ai": [
       {
-        "id": "1d6c35620a",
-        "title": "How to prompt Claude Opus 5.6 according to Anthropic's new guide",
+        "id": "ce5bea9ab4",
+        "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
         "source": "The Decoder",
-        "published": "2026-12-22T11:47:55+00:00",
-        "link": "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/",
+        "published": "2026-12-23T15:45:06+00:00",
+        "link": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
         "label": "Modellek & motion",
-        "image": "https://the-decoder.com/wp-content/uploads/2024/11/Claude-Prompt-Optimization-title-scaled.webp",
-        "score": 17.2
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_music_tools.jpg",
+        "score": 13.2
       },
       {
-        "id": "43ee8a0071",
-        "title": "Mesterséges intelligenciával módosították a Michael Jackson-filmet, miután ki kellett vágni belőle a molesztálási vádakat",
-        "source": "Telex",
-        "published": "2026-12-22T21:29:15+00:00",
-        "link": "https://telex.hu/after/2026/12/22/michael-jackson-michael-eletrajzi-film-mesterseges-intelligencia-deadline",
-        "label": "Reklám & film",
-        "image": "https://assets.telex.hu/images/20261222/1797974758-temp-vsj9fkfush2t2pbdmdj_cimlap-normal.jpg",
-        "score": 11.65
-      },
-      {
-        "id": "d6876114b6",
-        "title": "Here's How Google Gemini's New Chat History Transfer Feature Works For ChatGPT And Claude Users",
+        "id": "e1a588ce2c",
+        "title": "Elon Musk Warns AI Could Get Out of Control as Anthropic's Claude Capabilities Grow",
         "source": "Mashable",
-        "published": "2026-12-22T04:32:31+00:00",
-        "link": "https://in.mashable.com/tech/117535/heres-how-google-geminis-new-chat-history-transfer-feature-works-for-chatgpt-and-claude-users",
+        "published": "2026-12-24T07:44:20+00:00",
+        "link": "https://in.mashable.com/tech/117642/elon-musk-warns-ai-could-get-out-of-control-as-anthropics-claude-capabilities-grow",
         "label": "Modellek & motion",
-        "image": "https://sm.mashable.com/mashable_in/photo/default/google-gemini-a_82m2.jpg",
+        "image": "https://sm.mashable.com/mashable_in/photo/default/elon-musk-mash_d8mk.jpg",
         "score": 9.6
       },
       {
-        "id": "21babb00ff",
-        "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+        "id": "57dfb3160a",
+        "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
         "source": "The Verge",
-        "published": "2026-12-22T22:54:35+00:00",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-        "label": "Modellek & motion",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "score": 9.0
-      },
-      {
-        "id": "d85bc73fab",
-        "title": "Lean Into New Year Productivity With 25 AI Learning Modules for Just $15",
-        "source": "PC MAG",
-        "published": "2026-12-22T21:00:00+00:00",
-        "link": "https://www.pcmag.com/deals/lean-into-new-year-productivity-with-25-ai-learning-modules-for-just-15",
+        "published": "2026-12-23T16:07:21+00:00",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
         "label": "Reklám & film",
-        "image": null,
-        "score": 8.25
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "score": 9.25
       },
       {
-        "id": "8e2d20d4f9",
-        "title": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
+        "id": "7c6f047990",
+        "title": "OpenAI is pushing for a federal agency to oversee the world's most powerful AI",
         "source": "The Decoder",
-        "published": "2026-12-22T19:11:10+00:00",
-        "link": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
+        "published": "2026-12-24T09:55:58+00:00",
+        "link": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/",
+        "label": "Reklám & film",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_wall-2.png",
+        "score": 8.45
+      },
+      {
+        "id": "3b815b0082",
+        "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
+        "source": "The Decoder",
+        "published": "2026-12-24T11:46:27+00:00",
+        "link": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
         "label": "AI artistok",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/07/openai_red_Logo.png",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_gemini_helium.png",
         "score": 6.7
       },
       {
-        "id": "c4ac2e967f",
-        "title": "Anthropic filters out select training data that could turn Claude against the company",
+        "id": "57130c0483",
+        "title": "ChatGPT and Codex now turn text prompts into layered stereo audio tracks",
         "source": "The Decoder",
-        "published": "2026-12-22T14:47:18+00:00",
-        "link": "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/",
+        "published": "2026-12-24T08:50:06+00:00",
+        "link": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
+        "label": "Modellek & motion",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_chatgpt-3.png",
+        "score": 6.2
+      },
+      {
+        "id": "59aa7564c3",
+        "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+        "source": "The Verge",
+        "published": "2026-12-24T10:50:37+00:00",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
         "label": "AI artistok",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_logo_wall_pink.png",
-        "score": 6.7
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "score": 4.5
       },
       {
         "id": "541ef77e2c",
@@ -85,23 +85,23 @@
         "score": 4.1
       },
       {
-        "id": "23a17f09ac",
-        "title": "How a Stanford researcher used the word \"may\" to expose a flaw in AI-generated hypotheses",
+        "id": "f64d86b78b",
+        "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
         "source": "The Decoder",
-        "published": "2026-12-23T08:35:56+00:00",
-        "link": "https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/",
+        "published": "2026-12-24T11:23:16+00:00",
+        "link": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
         "label": "AI artistok",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_conjecture_proof.jpg",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/02/anthropic_logos-4.png",
         "score": 3.7
       },
       {
-        "id": "5a3250fbb5",
-        "title": "I tried Google Home’s big December update – now Santa is a command away",
+        "id": "54ee233432",
+        "title": "I used ChatGPT’s new live video mode to fix my ice machine – and it worked",
         "source": "zdnet",
-        "published": "2026-12-22T21:38:31+00:00",
-        "link": "https://www.zdnet.com/home-and-office/google-home-gemini-december-update/",
+        "published": "2026-12-23T14:31:37+00:00",
+        "link": "https://www.zdnet.com/innovation/chatgpt-live-1-2-video-feature-hands-on/",
         "label": "AI artistok",
-        "image": "https://www.zdnet.com/wp-content/uploads/sites/3/1_bf3d63.jpg",
+        "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Figure-Top-5-ways-ChatGPTs-live-video-mode-can-help-you-by-watching-what-you-see-or-do.jpg",
         "score": 3.7
       }
     ]
@@ -113,7 +113,7 @@
       "topic": "ai",
       "ok": true,
       "fetched": 10,
-      "kept": 1
+      "kept": 2
     },
     {
       "name": "CG Channel",
@@ -134,7 +134,7 @@
       "topic": "ai",
       "ok": true,
       "fetched": 10,
-      "kept": 4
+      "kept": 5
     },
     {
       "name": "Mashable",
@@ -148,7 +148,7 @@
       "topic": "ai",
       "ok": true,
       "fetched": 50,
-      "kept": 1
+      "kept": 0
     },
     {
       "name": "zdnet",
@@ -162,7 +162,7 @@
       "topic": "ai",
       "ok": true,
       "fetched": 100,
-      "kept": 1
+      "kept": 0
     },
     {
       "name": "It's nice that",
