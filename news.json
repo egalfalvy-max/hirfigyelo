@@ -1,19 +1,9 @@
 {
-  "generated_at": "2026-12-24T12:05:18.206512+00:00",
+  "generated_at": "2026-12-25T11:55:02.680344+00:00",
   "window_hours": 36,
   "scoring": "kulcsszavas",
   "topics": {
     "ai": [
-      {
-        "id": "ce5bea9ab4",
-        "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
-        "source": "The Decoder",
-        "published": "2026-12-23T15:45:06+00:00",
-        "link": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
-        "label": "Modellek & motion",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_music_tools.jpg",
-        "score": 13.2
-      },
       {
         "id": "e1a588ce2c",
         "title": "Elon Musk Warns AI Could Get Out of Control as Anthropic's Claude Capabilities Grow",
@@ -25,14 +15,14 @@
         "score": 9.6
       },
       {
-        "id": "57dfb3160a",
-        "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-        "source": "The Verge",
-        "published": "2026-12-23T16:07:21+00:00",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-        "label": "Reklám & film",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_C.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "score": 9.25
+        "id": "5c8a2a6e04",
+        "title": "Land 5 Lifetime AI Tools for $50: Voice Cloning, Dictation, and More",
+        "source": "PC MAG",
+        "published": "2026-12-24T21:00:00+00:00",
+        "link": "https://www.pcmag.com/deals/land-5-lifetime-ai-tools-for-50-voice-cloning-dictation-and-more",
+        "label": "Modellek & motion",
+        "image": null,
+        "score": 9.0
       },
       {
         "id": "7c6f047990",
@@ -43,6 +33,16 @@
         "label": "Reklám & film",
         "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_wall-2.png",
         "score": 8.45
+      },
+      {
+        "id": "8ff300d6f9",
+        "title": "New text models aim to fool AI detectors into thinking a human wrote the text",
+        "source": "The Decoder",
+        "published": "2026-12-25T09:20:41+00:00",
+        "link": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
+        "label": "AI artistok",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/slashy_ecogpt_humanizers.jpg",
+        "score": 6.7
       },
       {
         "id": "3b815b0082",
@@ -65,6 +65,36 @@
         "score": 6.2
       },
       {
+        "id": "ef080b5efb",
+        "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+        "source": "The Verge",
+        "published": "2026-12-24T13:08:03+00:00",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+        "label": "Szabályozás",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "score": 6.0
+      },
+      {
+        "id": "43021a8773",
+        "title": "Viharok sora csapott le az Egyesült Államokra karácsony éjszaka, több százezren maradtak áram nélkül",
+        "source": "Telex",
+        "published": "2026-12-25T07:04:00+00:00",
+        "link": "https://telex.hu/kulfold/2026/12/25/aradasok-vihar-egyesult-allamok-jarattorlesek-kesesek-repulojaratok",
+        "label": "Modellek & motion",
+        "image": "https://assets.telex.hu/images/20261225/1798182211-temp-ugg16pht666r8mhmffo_cimlap-normal.jpg",
+        "score": 5.4
+      },
+      {
+        "id": "dd87d41dc2",
+        "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+        "source": "The Verge",
+        "published": "2026-12-24T18:00:00+00:00",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+        "label": "AI artistok",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&crop=0,0,100,100",
+        "score": 4.5
+      },
+      {
         "id": "59aa7564c3",
         "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
         "source": "The Verge",
@@ -73,36 +103,6 @@
         "label": "AI artistok",
         "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0,0,100,100",
         "score": 4.5
-      },
-      {
-        "id": "541ef77e2c",
-        "title": "Satya Nadella Warns AI Could Help A Single Hacker Launch Nation-Scale Cyberattacks",
-        "source": "Mashable",
-        "published": "2026-12-23T08:25:27+00:00",
-        "link": "https://in.mashable.com/tech/117584/satya-nadella-warns-ai-could-help-a-single-hacker-launch-nation-scale-cyberattacks",
-        "label": "AI artistok",
-        "image": "https://sm.mashable.com/mashable_in/photo/default/satya-nadella_eask.jpg",
-        "score": 4.1
-      },
-      {
-        "id": "f64d86b78b",
-        "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
-        "source": "The Decoder",
-        "published": "2026-12-24T11:23:16+00:00",
-        "link": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
-        "label": "AI artistok",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/02/anthropic_logos-4.png",
-        "score": 3.7
-      },
-      {
-        "id": "54ee233432",
-        "title": "I used ChatGPT’s new live video mode to fix my ice machine – and it worked",
-        "source": "zdnet",
-        "published": "2026-12-23T14:31:37+00:00",
-        "link": "https://www.zdnet.com/innovation/chatgpt-live-1-2-video-feature-hands-on/",
-        "label": "AI artistok",
-        "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Figure-Top-5-ways-ChatGPTs-live-video-mode-can-help-you-by-watching-what-you-see-or-do.jpg",
-        "score": 3.7
       }
     ]
   },
@@ -113,7 +113,7 @@
       "topic": "ai",
       "ok": true,
       "fetched": 10,
-      "kept": 2
+      "kept": 3
     },
     {
       "name": "CG Channel",
@@ -134,35 +134,35 @@
       "topic": "ai",
       "ok": true,
       "fetched": 10,
-      "kept": 5
+      "kept": 4
     },
     {
       "name": "Mashable",
       "topic": "ai",
       "ok": true,
       "fetched": 40,
-      "kept": 2
+      "kept": 1
     },
     {
       "name": "Telex",
       "topic": "ai",
       "ok": true,
       "fetched": 50,
-      "kept": 0
+      "kept": 1
     },
     {
       "name": "zdnet",
       "topic": "ai",
       "ok": true,
       "fetched": 25,
-      "kept": 1
+      "kept": 0
     },
     {
       "name": "PC MAG",
       "topic": "ai",
       "ok": true,
       "fetched": 100,
-      "kept": 0
+      "kept": 1
     },
     {
       "name": "It's nice that",
