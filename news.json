@@ -1,119 +1,24 @@
 {
-  "generated_at": "2026-12-25T11:55:02.680344+00:00",
+  "generated_at": "2026-12-26T11:25:28.104231+00:00",
   "window_hours": 36,
   "scoring": "kulcsszavas",
   "topics": {
-    "ai": [
-      {
-        "id": "e1a588ce2c",
-        "title": "Elon Musk Warns AI Could Get Out of Control as Anthropic's Claude Capabilities Grow",
-        "source": "Mashable",
-        "published": "2026-12-24T07:44:20+00:00",
-        "link": "https://in.mashable.com/tech/117642/elon-musk-warns-ai-could-get-out-of-control-as-anthropics-claude-capabilities-grow",
-        "label": "Modellek & motion",
-        "image": "https://sm.mashable.com/mashable_in/photo/default/elon-musk-mash_d8mk.jpg",
-        "score": 9.6
-      },
-      {
-        "id": "5c8a2a6e04",
-        "title": "Land 5 Lifetime AI Tools for $50: Voice Cloning, Dictation, and More",
-        "source": "PC MAG",
-        "published": "2026-12-24T21:00:00+00:00",
-        "link": "https://www.pcmag.com/deals/land-5-lifetime-ai-tools-for-50-voice-cloning-dictation-and-more",
-        "label": "Modellek & motion",
-        "image": null,
-        "score": 9.0
-      },
-      {
-        "id": "7c6f047990",
-        "title": "OpenAI is pushing for a federal agency to oversee the world's most powerful AI",
-        "source": "The Decoder",
-        "published": "2026-12-24T09:55:58+00:00",
-        "link": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/",
-        "label": "Reklám & film",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_wall-2.png",
-        "score": 8.45
-      },
-      {
-        "id": "8ff300d6f9",
-        "title": "New text models aim to fool AI detectors into thinking a human wrote the text",
-        "source": "The Decoder",
-        "published": "2026-12-25T09:20:41+00:00",
-        "link": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
-        "label": "AI artistok",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/slashy_ecogpt_humanizers.jpg",
-        "score": 6.7
-      },
-      {
-        "id": "3b815b0082",
-        "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
-        "source": "The Decoder",
-        "published": "2026-12-24T11:46:27+00:00",
-        "link": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
-        "label": "AI artistok",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_gemini_helium.png",
-        "score": 6.7
-      },
-      {
-        "id": "57130c0483",
-        "title": "ChatGPT and Codex now turn text prompts into layered stereo audio tracks",
-        "source": "The Decoder",
-        "published": "2026-12-24T08:50:06+00:00",
-        "link": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
-        "label": "Modellek & motion",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_chatgpt-3.png",
-        "score": 6.2
-      },
-      {
-        "id": "ef080b5efb",
-        "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-        "source": "The Verge",
-        "published": "2026-12-24T13:08:03+00:00",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-        "label": "Szabályozás",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "score": 6.0
-      },
-      {
-        "id": "43021a8773",
-        "title": "Viharok sora csapott le az Egyesült Államokra karácsony éjszaka, több százezren maradtak áram nélkül",
-        "source": "Telex",
-        "published": "2026-12-25T07:04:00+00:00",
-        "link": "https://telex.hu/kulfold/2026/12/25/aradasok-vihar-egyesult-allamok-jarattorlesek-kesesek-repulojaratok",
-        "label": "Modellek & motion",
-        "image": "https://assets.telex.hu/images/20261225/1798182211-temp-ugg16pht666r8mhmffo_cimlap-normal.jpg",
-        "score": 5.4
-      },
-      {
-        "id": "dd87d41dc2",
-        "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-        "source": "The Verge",
-        "published": "2026-12-24T18:00:00+00:00",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-        "label": "AI artistok",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&crop=0,0,100,100",
-        "score": 4.5
-      },
-      {
-        "id": "59aa7564c3",
-        "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-        "source": "The Verge",
-        "published": "2026-12-24T10:50:37+00:00",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-        "label": "AI artistok",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "score": 4.5
-      }
-    ]
+    "ai": []
   },
-  "errors": [],
+  "errors": [
+    {
+      "source": "The Decoder",
+      "message": "HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='the-decoder.com', port=443) at 0x7f8aa0e43140>, 'Conn",
+      "streak": 1
+    }
+  ],
   "sources": [
     {
       "name": "The Verge",
       "topic": "ai",
       "ok": true,
       "fetched": 10,
-      "kept": 3
+      "kept": 0
     },
     {
       "name": "CG Channel",
@@ -132,23 +37,24 @@
     {
       "name": "The Decoder",
       "topic": "ai",
-      "ok": true,
-      "fetched": 10,
-      "kept": 4
+      "ok": false,
+      "fetched": 0,
+      "kept": 0,
+      "fail_streak": 1
     },
     {
       "name": "Mashable",
       "topic": "ai",
       "ok": true,
       "fetched": 40,
-      "kept": 1
+      "kept": 0
     },
     {
       "name": "Telex",
       "topic": "ai",
       "ok": true,
       "fetched": 50,
-      "kept": 1
+      "kept": 0
     },
     {
       "name": "zdnet",
@@ -162,7 +68,7 @@
       "topic": "ai",
       "ok": true,
       "fetched": 100,
-      "kept": 1
+      "kept": 0
     },
     {
       "name": "It's nice that",
