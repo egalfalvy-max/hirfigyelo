@@ -1,6 +1,94 @@
 {
   "items": [
     {
+      "id": "4e0bc48047",
+      "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+      "source": "The Decoder",
+      "published": "2026-12-27T10:45:24+00:00",
+      "link": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+      "label": "AI artistok",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/09/openai_math_solutions.png",
+      "score": 6.7,
+      "topic": "ai"
+    },
+    {
+      "id": "2b8a3daa8f",
+      "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
+      "source": "The Decoder",
+      "published": "2026-12-27T09:50:42+00:00",
+      "link": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+      "label": "AI artistok",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/pangram_logo.png",
+      "score": 6.7,
+      "topic": "ai"
+    },
+    {
+      "id": "506c9be76b",
+      "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
+      "source": "The Decoder",
+      "published": "2026-12-26T19:10:36+00:00",
+      "link": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+      "label": "AI artistok",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/looped_transformer_no_cot.png",
+      "score": 3.7,
+      "topic": "ai"
+    },
+    {
+      "id": "7f08fed840",
+      "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
+      "source": "The Decoder",
+      "published": "2026-12-26T13:36:24+00:00",
+      "link": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
+      "label": "Modellek & motion",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/red_cross.png",
+      "score": 6.2,
+      "topic": "ai"
+    },
+    {
+      "id": "ca68fee5cf",
+      "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
+      "source": "The Decoder",
+      "published": "2026-12-26T11:32:50+00:00",
+      "link": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
+      "label": "AI artistok",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_fake_citations.jpg",
+      "score": 3.7,
+      "topic": "ai"
+    },
+    {
+      "id": "f3b0f44b8a",
+      "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
+      "source": "The Decoder",
+      "published": "2026-12-26T10:19:36+00:00",
+      "link": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
+      "label": "AI artistok",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/happyshrimp-20-01-voice-imitation.jpg",
+      "score": 6.7,
+      "topic": "ai"
+    },
+    {
+      "id": "53f9a842be",
+      "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
+      "source": "The Decoder",
+      "published": "2026-12-26T09:48:43+00:00",
+      "link": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+      "label": "AI artistok",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/11/tencent_Logo.png",
+      "score": 3.7,
+      "topic": "ai"
+    },
+    {
+      "id": "462e34af6a",
+      "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
+      "source": "The Decoder",
+      "published": "2026-12-26T09:34:32+00:00",
+      "link": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+      "label": "Modellek & motion",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/07/claude_logo.png",
+      "score": 9.2,
+      "topic": "ai"
+    },
+    {
       "id": "8ff300d6f9",
       "title": "New text models aim to fool AI detectors into thinking a human wrote the text",
       "source": "The Decoder",
@@ -504,105 +592,6 @@
       "label": "Modellek & motion",
       "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_claude_ladder.png",
       "score": 9.2,
-      "topic": "ai"
-    },
-    {
-      "id": "2fe628f83e",
-      "title": "ChatGPT’s Skydive voice control is now on Windows",
-      "source": "The Verge",
-      "published": "2026-12-18T23:04:08+00:00",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "label": "Modellek & motion",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "score": 7.0,
-      "topic": "ai"
-    },
-    {
-      "id": "d2f963af8d",
-      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-      "source": "The Verge",
-      "published": "2026-12-18T22:37:33+00:00",
-      "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-      "label": "AI artistok",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "score": 4.5,
-      "topic": "ai"
-    },
-    {
-      "id": "a377a07b8e",
-      "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
-      "source": "The Decoder",
-      "published": "2026-12-18T18:34:29+00:00",
-      "link": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
-      "label": "AI artistok",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_gemini_helium.png",
-      "score": 11.7,
-      "topic": "ai"
-    },
-    {
-      "id": "f77cb564e2",
-      "title": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
-      "source": "The Decoder",
-      "published": "2026-12-18T17:43:37+00:00",
-      "link": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
-      "label": "AI artistok",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_voice_gpt_live_12.png",
-      "score": 6.7,
-      "topic": "ai"
-    },
-    {
-      "id": "4d8bcf20ed",
-      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
-      "source": "Ars Technica",
-      "published": "2026-12-18T17:00:22+00:00",
-      "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-      "label": "AI artistok",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-1152x648.jpg",
-      "score": 4.4,
-      "topic": "ai"
-    },
-    {
-      "id": "5e32bcbfec",
-      "title": "You Have 4 Days Left to Claim Your Part of Apple's $250 Million Siri AI Settlement. Here's How",
-      "source": "PC MAG",
-      "published": "2026-12-18T15:30:51+00:00",
-      "link": "https://www.pcmag.com/news/you-have-4-days-left-to-claim-part-of-apples-250-million-siri-ai-settlement",
-      "label": "Szabályozás",
-      "image": null,
-      "score": 5.0,
-      "topic": "ai"
-    },
-    {
-      "id": "85b9354456",
-      "title": "Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests",
-      "source": "The Decoder",
-      "published": "2026-12-18T13:22:46+00:00",
-      "link": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/",
-      "label": "AI artistok",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/08/Agent-Skill-Pick.png",
-      "score": 10.7,
-      "topic": "ai"
-    },
-    {
-      "id": "50d29b672c",
-      "title": "Connection Lost: The Tech That Died in 2026",
-      "source": "PC MAG",
-      "published": "2026-12-18T12:00:00+00:00",
-      "link": "https://www.pcmag.com/news/tech-that-died-in-2026-sora-cybertruck-oneplus-bioware-vevo",
-      "label": "Modellek & motion",
-      "image": null,
-      "score": 6.0,
-      "topic": "ai"
-    },
-    {
-      "id": "9a9d591df1",
-      "title": "Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China",
-      "source": "The Decoder",
-      "published": "2026-12-18T11:49:29+00:00",
-      "link": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
-      "label": "AI artistok",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/mistral-5-01-hero.jpg",
-      "score": 6.7,
       "topic": "ai"
     }
   ]
