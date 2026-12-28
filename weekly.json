@@ -1,108 +1,108 @@
 {
-  "generated_at": "2026-12-21T12:33:22.677545+00:00",
-  "from": "2026-12-14T12:33:22.677545+00:00",
-  "to": "2026-12-21T12:33:22.677545+00:00",
+  "generated_at": "2026-12-28T13:52:15.133643+00:00",
+  "from": "2026-12-21T13:52:15.133643+00:00",
+  "to": "2026-12-28T13:52:15.133643+00:00",
   "topics": {
     "ai": [
       {
-        "id": "abd11cb3bd",
-        "title": "Photoshop and Lightroom will let you disable generative AI",
-        "source": "The Verge",
-        "published": "2026-12-16T15:45:27+00:00",
-        "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+        "id": "81fe90a92c",
+        "title": "I Hate AI Slop, But These 6 AI Video Editing Tools Are Too Good to Ignore",
+        "source": "PC MAG",
+        "published": "2026-12-21T15:00:00+00:00",
+        "link": "https://www.pcmag.com/explainers/i-hate-ai-slop-but-these-6-ai-video-editing-tools-are-too-good-to-ignore",
         "label": "Modellek & motion",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/GenAI_Setting_Hero.png?quality=90&strip=all&crop=0,0,100,100",
-        "score": 26.0
+        "image": null,
+        "score": 22.0
       },
       {
-        "id": "ecdbd82ae8",
-        "title": "Adobe gives creative pros an ‘off switch’ for generative AI",
-        "source": "Creative Boom",
-        "published": "2026-12-16T14:00:00+00:00",
-        "link": "https://www.creativeboom.com/news/adobe-gives-creative-pros-an-off-switch-for-generative-ai/",
-        "label": "Modellek & motion",
-        "image": "https://media.creativeboom.com/2ad67d13-5001-4d83-820f-ba9c10256961/conversions/d8e5a0808f7452abc8f17b97d7e098fac8d67247-medium.webp",
-        "score": 25.6
-      },
-      {
-        "id": "696f3dec66",
-        "title": "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass",
+        "id": "1d6c35620a",
+        "title": "How to prompt Claude Opus 5.6 according to Anthropic's new guide",
         "source": "The Decoder",
-        "published": "2026-12-15T17:31:38+00:00",
-        "link": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
+        "published": "2026-12-22T11:47:55+00:00",
+        "link": "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/",
         "label": "Modellek & motion",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/klingai.png",
+        "image": "https://the-decoder.com/wp-content/uploads/2024/11/Claude-Prompt-Optimization-title-scaled.webp",
         "score": 17.2
       },
       {
-        "id": "e82d20139a",
-        "title": "Meta turns your Muse AI chats into personalized Instagram and Facebook ads",
-        "source": "The Decoder",
-        "published": "2026-12-20T13:38:00+00:00",
-        "link": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/",
-        "label": "AI artistok",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/meta_muse-2.png",
-        "score": 15.7
-      },
-      {
-        "id": "d94e71d204",
-        "title": "Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden",
-        "source": "The Decoder",
-        "published": "2026-12-16T19:02:15+00:00",
-        "link": "https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/",
-        "label": "AI artistok",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/gemini_cybersecurity_titanium_shield.png",
-        "score": 15.7
-      },
-      {
-        "id": "d6746bc540",
-        "title": "Adobe Photoshop, Lightroom Get AI Toggle: Here’s How to Turn AI Off",
-        "source": "PC MAG",
-        "published": "2026-12-17T12:58:06+00:00",
-        "link": "https://www.pcmag.com/news/adobe-photoshop-lightroom-get-ai-toggle-heres-how-to-turn-ai-off",
+        "id": "fa29d0fec2",
+        "title": "PIN-kódokat tör fel, ledarált dokumentumokat rak össze és szájról is tud olvasni az új ChatGPT-modell",
+        "source": "Telex",
+        "published": "2026-12-21T21:26:42+00:00",
+        "link": "https://telex.hu/techtud/2026/12/21/openai-chatgpt-astra-mesterseges-intelligencia-pin-kodok-szajrol-olvasas-keziras-iratmegsemmisito",
         "label": "Modellek & motion",
-        "image": null,
-        "score": 15.0
+        "image": "https://assets.telex.hu/images/20261221/1797868052-temp-kj5r9tc0g9v4eabapdl_cimlap-normal.jpg",
+        "score": 14.4
       },
       {
-        "id": "a7813bcbc1",
-        "title": "Google announces Lyria 4 music AI with more \"creative control\"",
-        "source": "Ars Technica",
-        "published": "2026-12-15T18:00:31+00:00",
-        "link": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
-        "label": "Modellek & motion",
-        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lyria-4-Flow-Music-copy-1152x648.jpg",
-        "score": 13.9
-      },
-      {
-        "id": "a377a07b8e",
-        "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
+        "id": "ce5bea9ab4",
+        "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
         "source": "The Decoder",
-        "published": "2026-12-18T18:34:29+00:00",
-        "link": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
+        "published": "2026-12-23T15:45:06+00:00",
+        "link": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
+        "label": "Modellek & motion",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_music_tools.jpg",
+        "score": 13.2
+      },
+      {
+        "id": "60c0e7ed2f",
+        "title": "Anthropic debuts new models with controversial restrictions on AI research",
+        "source": "The Verge",
+        "published": "2026-12-21T19:00:00+00:00",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
         "label": "AI artistok",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_gemini_helium.png",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS522_AGI_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "score": 12.5
+      },
+      {
+        "id": "c1e0c8d8fc",
+        "title": "Az OpenAI hozzáférést ad csúcskategóriás modelljeihez néhány cégnek és kutatónak",
+        "source": "Telex",
+        "published": "2026-12-22T06:32:33+00:00",
+        "link": "https://telex.hu/techtud/2026/12/22/openai-mesterseges-intelligencia-modellek-kivalasztott-cegek-csipek-kiberbiztonsagi-resek",
+        "label": "Modellek & motion",
+        "image": "https://assets.telex.hu/images/20261222/1797921083-temp-e48ilj5gt1l85nndeof_cimlap-normal.jpg",
+        "score": 12.4
+      },
+      {
+        "id": "f1d56cf2cd",
+        "title": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans",
+        "source": "The Decoder",
+        "published": "2026-12-22T08:25:09+00:00",
+        "link": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
+        "label": "AI artistok",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/muse-network-02-agent-dialogue.jpg",
         "score": 11.7
       },
       {
-        "id": "85b9354456",
-        "title": "Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests",
+        "id": "153f06de80",
+        "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
         "source": "The Decoder",
-        "published": "2026-12-18T13:22:46+00:00",
-        "link": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/",
+        "published": "2026-12-21T21:06:47+00:00",
+        "link": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
         "label": "AI artistok",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/08/Agent-Skill-Pick.png",
-        "score": 10.7
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/opus_sonnet_56.png",
+        "score": 11.7
       },
       {
-        "id": "2a115ce16c",
-        "title": "Google will ban AI agents from accessing its ad platforms starting in January 2027",
+        "id": "d66ec8cac2",
+        "title": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners",
         "source": "The Decoder",
-        "published": "2026-12-18T08:55:23+00:00",
-        "link": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+        "published": "2026-12-21T17:38:31+00:00",
+        "link": "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/",
+        "label": "AI artistok",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_matrix_glitch.png",
+        "score": 11.7
+      },
+      {
+        "id": "43ee8a0071",
+        "title": "Mesterséges intelligenciával módosították a Michael Jackson-filmet, miután ki kellett vágni belőle a molesztálási vádakat",
+        "source": "Telex",
+        "published": "2026-12-22T21:29:15+00:00",
+        "link": "https://telex.hu/after/2026/12/22/michael-jackson-michael-eletrajzi-film-mesterseges-intelligencia-deadline",
         "label": "Reklám & film",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/05/google_logo_wall.png",
-        "score": 10.45
+        "image": "https://assets.telex.hu/images/20261222/1797974758-temp-vsj9fkfush2t2pbdmdj_cimlap-normal.jpg",
+        "score": 11.65
       }
     ]
   }

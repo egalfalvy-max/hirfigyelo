@@ -1,6 +1,83 @@
 {
   "items": [
     {
+      "id": "2a115ce16c",
+      "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
+      "source": "The Decoder",
+      "published": "2026-12-28T11:45:23+00:00",
+      "link": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+      "label": "Reklám & film",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/05/google_logo_wall.png",
+      "score": 10.45,
+      "topic": "ai"
+    },
+    {
+      "id": "31f965e963",
+      "title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
+      "source": "The Decoder",
+      "published": "2026-12-28T11:11:06+00:00",
+      "link": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
+      "label": "AI artistok",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/neural_net_mosaic_human_intelligence.png",
+      "score": 3.7,
+      "topic": "ai"
+    },
+    {
+      "id": "678739513c",
+      "title": "Elon Musk's X May Soon Fill Your Feed With AI-Generated Articles Thanks To This Platform Change",
+      "source": "Mashable",
+      "published": "2026-12-27T19:49:48+00:00",
+      "link": "https://in.mashable.com/tech/117709/elon-musks-x-may-soon-fill-your-feed-with-ai-generated-articles-thanks-to-this-platform-change",
+      "label": "Modellek & motion",
+      "image": "https://sm.mashable.com/mashable_in/article/e/elon-musks/elon-musks-x-may-soon-fill-your-feed-with-ai-generated-artic_rr21.jpg",
+      "score": 9.6,
+      "topic": "ai"
+    },
+    {
+      "id": "ee8c86c5cc",
+      "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+      "source": "The Decoder",
+      "published": "2026-12-27T18:35:03+00:00",
+      "link": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+      "label": "AI artistok",
+      "image": "https://the-decoder.com/wp-content/uploads/2025/05/google_gemini_logo_variations-2.png",
+      "score": 3.7,
+      "topic": "ai"
+    },
+    {
+      "id": "b5d6cc4248",
+      "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
+      "source": "The Decoder",
+      "published": "2026-12-27T15:09:44+00:00",
+      "link": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
+      "label": "AI artistok",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/neural_networks_humor.png",
+      "score": 3.7,
+      "topic": "ai"
+    },
+    {
+      "id": "f61a6a2a40",
+      "title": "This Country Became the First to Ban Meta's Smart Glasses",
+      "source": "PC MAG",
+      "published": "2026-12-27T14:32:35+00:00",
+      "link": "https://www.pcmag.com/news/this-country-became-the-first-to-ban-metas-smart-glasses",
+      "label": "Szabályozás",
+      "image": null,
+      "score": 5.0,
+      "topic": "ai"
+    },
+    {
+      "id": "52b431f486",
+      "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+      "source": "The Decoder",
+      "published": "2026-12-27T14:19:17+00:00",
+      "link": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+      "label": "Modellek & motion",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/poisonless_poisoning.jpg",
+      "score": 9.2,
+      "topic": "ai"
+    },
+    {
       "id": "4e0bc48047",
       "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
       "source": "The Decoder",
@@ -504,94 +581,6 @@
       "label": "Modellek & motion",
       "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_wall-2.png",
       "score": 6.2,
-      "topic": "ai"
-    },
-    {
-      "id": "e82d20139a",
-      "title": "Meta turns your Muse AI chats into personalized Instagram and Facebook ads",
-      "source": "The Decoder",
-      "published": "2026-12-20T13:38:00+00:00",
-      "link": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/",
-      "label": "AI artistok",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/meta_muse-2.png",
-      "score": 15.7,
-      "topic": "ai"
-    },
-    {
-      "id": "eb1f8c71d4",
-      "title": "I let Google’s new free Gemini agent make calls for me – and it actually worked",
-      "source": "zdnet",
-      "published": "2026-12-20T12:04:00+00:00",
-      "link": "https://www.zdnet.com/innovation/gemini-agent-free-google-ai-tool/",
-      "label": "AI artistok",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/23_580e81.jpg",
-      "score": 3.7,
-      "topic": "ai"
-    },
-    {
-      "id": "983c357237",
-      "title": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
-      "source": "The Decoder",
-      "published": "2026-12-20T11:15:08+00:00",
-      "link": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
-      "label": "AI artistok",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/08/chatgpt_math_classroom.png",
-      "score": 3.7,
-      "topic": "ai"
-    },
-    {
-      "id": "7b19c479d4",
-      "title": "Whistleblower: The FAA's New AI System Is Putting Passengers at Risk",
-      "source": "PC MAG",
-      "published": "2026-12-19T14:06:24+00:00",
-      "link": "https://www.pcmag.com/news/whistleblower-the-faas-new-ai-system-is-putting-passengers-at-risk",
-      "label": "AI artistok",
-      "image": null,
-      "score": 3.5,
-      "topic": "ai"
-    },
-    {
-      "id": "628588c4c4",
-      "title": "Our favorite Installer things of 2026",
-      "source": "The Verge",
-      "published": "2026-12-19T13:00:00+00:00",
-      "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-      "label": "AI artistok",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Installer-156.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "score": 4.5,
-      "topic": "ai"
-    },
-    {
-      "id": "1db29dfa5b",
-      "title": "2026's Tech Disasters: The Biggest Fails, Flops, and WTF Moments",
-      "source": "PC MAG",
-      "published": "2026-12-19T13:00:00+00:00",
-      "link": "https://www.pcmag.com/news/2026-tech-disasters-biggest-fails-flops-and-wtf-moments",
-      "label": "AI artistok",
-      "image": null,
-      "score": 3.5,
-      "topic": "ai"
-    },
-    {
-      "id": "5d131f4af2",
-      "title": "Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race",
-      "source": "The Decoder",
-      "published": "2026-12-19T12:31:48+00:00",
-      "link": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
-      "label": "Modellek & motion",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_safety_allegations.jpg",
-      "score": 9.2,
-      "topic": "ai"
-    },
-    {
-      "id": "6b252eff97",
-      "title": "Anthropic to block Claude users from AI pretraining research while exempting its own labs",
-      "source": "The Decoder",
-      "published": "2026-12-19T12:04:45+00:00",
-      "link": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
-      "label": "Modellek & motion",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_claude_ladder.png",
-      "score": 9.2,
       "topic": "ai"
     }
   ]

@@ -1,17 +1,37 @@
 {
-  "generated_at": "2026-12-27T11:34:25.650149+00:00",
+  "generated_at": "2026-12-28T13:52:15.133643+00:00",
   "window_hours": 36,
   "scoring": "kulcsszavas",
   "topics": {
     "ai": [
       {
-        "id": "462e34af6a",
-        "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
+        "id": "2a115ce16c",
+        "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
         "source": "The Decoder",
-        "published": "2026-12-26T09:34:32+00:00",
-        "link": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+        "published": "2026-12-28T11:45:23+00:00",
+        "link": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+        "label": "Reklám & film",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/05/google_logo_wall.png",
+        "score": 10.45
+      },
+      {
+        "id": "678739513c",
+        "title": "Elon Musk's X May Soon Fill Your Feed With AI-Generated Articles Thanks To This Platform Change",
+        "source": "Mashable",
+        "published": "2026-12-27T19:49:48+00:00",
+        "link": "https://in.mashable.com/tech/117709/elon-musks-x-may-soon-fill-your-feed-with-ai-generated-articles-thanks-to-this-platform-change",
         "label": "Modellek & motion",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/07/claude_logo.png",
+        "image": "https://sm.mashable.com/mashable_in/article/e/elon-musks/elon-musks-x-may-soon-fill-your-feed-with-ai-generated-artic_rr21.jpg",
+        "score": 9.6
+      },
+      {
+        "id": "52b431f486",
+        "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+        "source": "The Decoder",
+        "published": "2026-12-27T14:19:17+00:00",
+        "link": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+        "label": "Modellek & motion",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/poisonless_poisoning.jpg",
         "score": 9.2
       },
       {
@@ -35,64 +55,48 @@
         "score": 6.7
       },
       {
-        "id": "f3b0f44b8a",
-        "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
-        "source": "The Decoder",
-        "published": "2026-12-26T10:19:36+00:00",
-        "link": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
-        "label": "AI artistok",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/happyshrimp-20-01-voice-imitation.jpg",
-        "score": 6.7
+        "id": "f61a6a2a40",
+        "title": "This Country Became the First to Ban Meta's Smart Glasses",
+        "source": "PC MAG",
+        "published": "2026-12-27T14:32:35+00:00",
+        "link": "https://www.pcmag.com/news/this-country-became-the-first-to-ban-metas-smart-glasses",
+        "label": "Szabályozás",
+        "image": null,
+        "score": 5.0
       },
       {
-        "id": "7f08fed840",
-        "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
+        "id": "31f965e963",
+        "title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
         "source": "The Decoder",
-        "published": "2026-12-26T13:36:24+00:00",
-        "link": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
-        "label": "Modellek & motion",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/red_cross.png",
-        "score": 6.2
-      },
-      {
-        "id": "506c9be76b",
-        "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
-        "source": "The Decoder",
-        "published": "2026-12-26T19:10:36+00:00",
-        "link": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+        "published": "2026-12-28T11:11:06+00:00",
+        "link": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
         "label": "AI artistok",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/looped_transformer_no_cot.png",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/neural_net_mosaic_human_intelligence.png",
         "score": 3.7
       },
       {
-        "id": "ca68fee5cf",
-        "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
+        "id": "ee8c86c5cc",
+        "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
         "source": "The Decoder",
-        "published": "2026-12-26T11:32:50+00:00",
-        "link": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
+        "published": "2026-12-27T18:35:03+00:00",
+        "link": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
         "label": "AI artistok",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_fake_citations.jpg",
+        "image": "https://the-decoder.com/wp-content/uploads/2025/05/google_gemini_logo_variations-2.png",
         "score": 3.7
       },
       {
-        "id": "53f9a842be",
-        "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
+        "id": "b5d6cc4248",
+        "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
         "source": "The Decoder",
-        "published": "2026-12-26T09:48:43+00:00",
-        "link": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+        "published": "2026-12-27T15:09:44+00:00",
+        "link": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
         "label": "AI artistok",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/11/tencent_Logo.png",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/neural_networks_humor.png",
         "score": 3.7
       }
     ]
   },
-  "errors": [
-    {
-      "source": "Telex",
-      "message": "403 Client Error: Forbidden for url: https://telex.hu/rss",
-      "streak": 1
-    }
-  ],
+  "errors": [],
   "sources": [
     {
       "name": "The Verge",
@@ -120,22 +124,21 @@
       "topic": "ai",
       "ok": true,
       "fetched": 10,
-      "kept": 8
+      "kept": 7
     },
     {
       "name": "Mashable",
       "topic": "ai",
       "ok": true,
       "fetched": 40,
-      "kept": 0
+      "kept": 1
     },
     {
       "name": "Telex",
       "topic": "ai",
-      "ok": false,
-      "fetched": 0,
-      "kept": 0,
-      "fail_streak": 1
+      "ok": true,
+      "fetched": 50,
+      "kept": 0
     },
     {
       "name": "zdnet",
@@ -149,7 +152,7 @@
       "topic": "ai",
       "ok": true,
       "fetched": 100,
-      "kept": 0
+      "kept": 1
     },
     {
       "name": "It's nice that",
