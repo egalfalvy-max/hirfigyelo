@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T13:52:15.133643+00:00",
+  "generated_at": "2026-12-29T13:16:53.778085+00:00",
   "window_hours": 36,
   "scoring": "kulcsszavas",
   "topics": {
@@ -15,54 +15,54 @@
         "score": 10.45
       },
       {
-        "id": "678739513c",
-        "title": "Elon Musk's X May Soon Fill Your Feed With AI-Generated Articles Thanks To This Platform Change",
-        "source": "Mashable",
-        "published": "2026-12-27T19:49:48+00:00",
-        "link": "https://in.mashable.com/tech/117709/elon-musks-x-may-soon-fill-your-feed-with-ai-generated-articles-thanks-to-this-platform-change",
-        "label": "Modellek & motion",
-        "image": "https://sm.mashable.com/mashable_in/article/e/elon-musks/elon-musks-x-may-soon-fill-your-feed-with-ai-generated-artic_rr21.jpg",
-        "score": 9.6
-      },
-      {
-        "id": "52b431f486",
-        "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
-        "source": "The Decoder",
-        "published": "2026-12-27T14:19:17+00:00",
-        "link": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
-        "label": "Modellek & motion",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/poisonless_poisoning.jpg",
-        "score": 9.2
-      },
-      {
-        "id": "4e0bc48047",
-        "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
-        "source": "The Decoder",
-        "published": "2026-12-27T10:45:24+00:00",
-        "link": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
-        "label": "AI artistok",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/09/openai_math_solutions.png",
-        "score": 6.7
-      },
-      {
-        "id": "2b8a3daa8f",
-        "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
-        "source": "The Decoder",
-        "published": "2026-12-27T09:50:42+00:00",
-        "link": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
-        "label": "AI artistok",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/pangram_logo.png",
-        "score": 6.7
-      },
-      {
-        "id": "f61a6a2a40",
-        "title": "This Country Became the First to Ban Meta's Smart Glasses",
-        "source": "PC MAG",
-        "published": "2026-12-27T14:32:35+00:00",
-        "link": "https://www.pcmag.com/news/this-country-became-the-first-to-ban-metas-smart-glasses",
+        "id": "15b7a4e9af",
+        "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+        "source": "The Verge",
+        "published": "2026-12-28T15:13:10+00:00",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
         "label": "Szabályozás",
-        "image": null,
-        "score": 5.0
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "score": 9.0
+      },
+      {
+        "id": "711573dcb6",
+        "title": "Anthropic removes Claude feature that silently scanned your devices",
+        "source": "The Verge",
+        "published": "2026-12-29T11:11:29+00:00",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+        "label": "Modellek & motion",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "score": 7.0
+      },
+      {
+        "id": "dbeef7effb",
+        "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
+        "source": "The Decoder",
+        "published": "2026-12-29T09:35:14+00:00",
+        "link": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
+        "label": "Modellek & motion",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_ios_dev.png",
+        "score": 6.2
+      },
+      {
+        "id": "0c742d8bac",
+        "title": "A guide to Congress’ big plans for Big Tech",
+        "source": "The Verge",
+        "published": "2026-12-29T13:00:00+00:00",
+        "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+        "label": "Szabályozás",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268915_What_will_Democrats_actually_do_about_AI_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "score": 6.0
+      },
+      {
+        "id": "9607c7caf4",
+        "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+        "source": "The Decoder",
+        "published": "2026-12-28T18:41:12+00:00",
+        "link": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+        "label": "AI artistok",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/llm_coding.png",
+        "score": 3.7
       },
       {
         "id": "31f965e963",
@@ -75,24 +75,14 @@
         "score": 3.7
       },
       {
-        "id": "ee8c86c5cc",
-        "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
-        "source": "The Decoder",
-        "published": "2026-12-27T18:35:03+00:00",
-        "link": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+        "id": "30594c3511",
+        "title": "Google Adds Safeguards to Stop Gemini Models From Breaking Cryptography",
+        "source": "PC MAG",
+        "published": "2026-12-28T14:23:48+00:00",
+        "link": "https://www.pcmag.com/news/google-adds-safeguards-to-stop-gemini-models-from-breaking-cryptography",
         "label": "AI artistok",
-        "image": "https://the-decoder.com/wp-content/uploads/2025/05/google_gemini_logo_variations-2.png",
-        "score": 3.7
-      },
-      {
-        "id": "b5d6cc4248",
-        "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
-        "source": "The Decoder",
-        "published": "2026-12-27T15:09:44+00:00",
-        "link": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
-        "label": "AI artistok",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/neural_networks_humor.png",
-        "score": 3.7
+        "image": null,
+        "score": 3.5
       }
     ]
   },
@@ -103,7 +93,7 @@
       "topic": "ai",
       "ok": true,
       "fetched": 10,
-      "kept": 0
+      "kept": 3
     },
     {
       "name": "CG Channel",
@@ -124,14 +114,14 @@
       "topic": "ai",
       "ok": true,
       "fetched": 10,
-      "kept": 7
+      "kept": 4
     },
     {
       "name": "Mashable",
       "topic": "ai",
       "ok": true,
       "fetched": 40,
-      "kept": 1
+      "kept": 0
     },
     {
       "name": "Telex",

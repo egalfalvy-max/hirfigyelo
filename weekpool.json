@@ -1,6 +1,72 @@
 {
   "items": [
     {
+      "id": "0c742d8bac",
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "source": "The Verge",
+      "published": "2026-12-29T13:00:00+00:00",
+      "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "label": "Szabályozás",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268915_What_will_Democrats_actually_do_about_AI_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "score": 6.0,
+      "topic": "ai"
+    },
+    {
+      "id": "711573dcb6",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "source": "The Verge",
+      "published": "2026-12-29T11:11:29+00:00",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "label": "Modellek & motion",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "score": 7.0,
+      "topic": "ai"
+    },
+    {
+      "id": "dbeef7effb",
+      "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
+      "source": "The Decoder",
+      "published": "2026-12-29T09:35:14+00:00",
+      "link": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
+      "label": "Modellek & motion",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_ios_dev.png",
+      "score": 6.2,
+      "topic": "ai"
+    },
+    {
+      "id": "9607c7caf4",
+      "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+      "source": "The Decoder",
+      "published": "2026-12-28T18:41:12+00:00",
+      "link": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+      "label": "AI artistok",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/llm_coding.png",
+      "score": 3.7,
+      "topic": "ai"
+    },
+    {
+      "id": "15b7a4e9af",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "source": "The Verge",
+      "published": "2026-12-28T15:13:10+00:00",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "label": "Szabályozás",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "score": 9.0,
+      "topic": "ai"
+    },
+    {
+      "id": "30594c3511",
+      "title": "Google Adds Safeguards to Stop Gemini Models From Breaking Cryptography",
+      "source": "PC MAG",
+      "published": "2026-12-28T14:23:48+00:00",
+      "link": "https://www.pcmag.com/news/google-adds-safeguards-to-stop-gemini-models-from-breaking-cryptography",
+      "label": "AI artistok",
+      "image": null,
+      "score": 3.5,
+      "topic": "ai"
+    },
+    {
       "id": "2a115ce16c",
       "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
       "source": "The Decoder",
@@ -515,72 +581,6 @@
       "label": "Modellek & motion",
       "image": null,
       "score": 22.0,
-      "topic": "ai"
-    },
-    {
-      "id": "9ad28de590",
-      "title": "Sarvam AI Announces Lifetime Free Access For Physically Challenged Users: How To Apply",
-      "source": "Mashable",
-      "published": "2026-12-21T03:24:55+00:00",
-      "link": "https://in.mashable.com/tech/117495/sarvam-ai-announces-lifetime-free-access-for-physically-challenged-users-how-to-apply",
-      "label": "AI artistok",
-      "image": "https://sm.mashable.com/mashable_in/photo/default/sarvam_qwc9.jpg",
-      "score": 4.1,
-      "topic": "ai"
-    },
-    {
-      "id": "305e0e084d",
-      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-      "source": "The Verge",
-      "published": "2026-12-21T02:03:04+00:00",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-      "label": "AI artistok",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "score": 4.5,
-      "topic": "ai"
-    },
-    {
-      "id": "69a43d6304",
-      "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
-      "source": "The Decoder",
-      "published": "2026-12-20T16:38:16+00:00",
-      "link": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
-      "label": "AI artistok",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/fire_defense_cyberscurity.png",
-      "score": 6.7,
-      "topic": "ai"
-    },
-    {
-      "id": "7b51595fa5",
-      "title": "Smarter Siri AI Agents Could Be Coming to Your iPhone",
-      "source": "PC MAG",
-      "published": "2026-12-20T16:04:53+00:00",
-      "link": "https://www.pcmag.com/news/smarter-siri-ai-agents-could-be-coming-to-your-iphone",
-      "label": "Reklám & film",
-      "image": null,
-      "score": 8.25,
-      "topic": "ai"
-    },
-    {
-      "id": "98a33bfa89",
-      "title": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
-      "source": "The Decoder",
-      "published": "2026-12-20T16:03:37+00:00",
-      "link": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/",
-      "label": "Reklám & film",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/02/openai_logos_wall_money.png",
-      "score": 5.45,
-      "topic": "ai"
-    },
-    {
-      "id": "ae49519a1f",
-      "title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
-      "source": "The Decoder",
-      "published": "2026-12-20T13:58:05+00:00",
-      "link": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
-      "label": "Modellek & motion",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_wall-2.png",
-      "score": 6.2,
       "topic": "ai"
     }
   ]
