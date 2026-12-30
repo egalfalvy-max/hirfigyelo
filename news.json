@@ -1,92 +1,78 @@
 {
-  "generated_at": "2026-12-29T13:16:53.778085+00:00",
+  "generated_at": "2026-12-30T12:31:31.285161+00:00",
   "window_hours": 36,
   "scoring": "kulcsszavas",
   "topics": {
     "ai": [
       {
-        "id": "2a115ce16c",
-        "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
-        "source": "The Decoder",
-        "published": "2026-12-28T11:45:23+00:00",
-        "link": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
-        "label": "Reklám & film",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/05/google_logo_wall.png",
-        "score": 10.45
-      },
-      {
-        "id": "15b7a4e9af",
-        "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-        "source": "The Verge",
-        "published": "2026-12-28T15:13:10+00:00",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-        "label": "Szabályozás",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "score": 9.0
-      },
-      {
-        "id": "711573dcb6",
-        "title": "Anthropic removes Claude feature that silently scanned your devices",
-        "source": "The Verge",
-        "published": "2026-12-29T11:11:29+00:00",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+        "id": "c792f5899d",
+        "title": "Samsung Tipped to Overtake Rivals as World's Biggest HBM Supplier in 2027",
+        "source": "Mashable",
+        "published": "2026-12-30T03:43:20+00:00",
+        "link": "https://in.mashable.com/tech/117777/samsung-tipped-to-overtake-rivals-as-worlds-biggest-hbm-supplier-in-2027",
         "label": "Modellek & motion",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "image": "https://sm.mashable.com/mashable_in/photo/default/samsung-logo_nr7c.jpg",
+        "score": 9.6
+      },
+      {
+        "id": "b038338197",
+        "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+        "source": "The Verge",
+        "published": "2026-12-30T11:00:48+00:00",
+        "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+        "label": "Modellek & motion",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257917_Google_Pixel_10_review_AJohnson_0005.jpg?quality=90&strip=all&crop=0,0,100,100",
         "score": 7.0
       },
       {
-        "id": "dbeef7effb",
-        "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
-        "source": "The Decoder",
-        "published": "2026-12-29T09:35:14+00:00",
-        "link": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
+        "id": "2a50696670",
+        "title": "Anthropic Rolls Back Claude Feature That Secretly Collected Computer Data",
+        "source": "PC MAG",
+        "published": "2026-12-29T13:57:57+00:00",
+        "link": "https://www.pcmag.com/news/anthropic-rolls-back-claude-feature-that-secretly-collected-computer-data",
         "label": "Modellek & motion",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_ios_dev.png",
-        "score": 6.2
-      },
-      {
-        "id": "0c742d8bac",
-        "title": "A guide to Congress’ big plans for Big Tech",
-        "source": "The Verge",
-        "published": "2026-12-29T13:00:00+00:00",
-        "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-        "label": "Szabályozás",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268915_What_will_Democrats_actually_do_about_AI_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "image": null,
         "score": 6.0
       },
       {
-        "id": "9607c7caf4",
-        "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
-        "source": "The Decoder",
-        "published": "2026-12-28T18:41:12+00:00",
-        "link": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+        "id": "8914a7e818",
+        "title": "The year AI hacked it all",
+        "source": "The Verge",
+        "published": "2026-12-30T12:00:00+00:00",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
         "label": "AI artistok",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/llm_coding.png",
-        "score": 3.7
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "score": 4.5
       },
       {
-        "id": "31f965e963",
-        "title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
-        "source": "The Decoder",
-        "published": "2026-12-28T11:11:06+00:00",
-        "link": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
+        "id": "f8c877cc7f",
+        "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+        "source": "The Verge",
+        "published": "2026-12-29T22:44:41+00:00",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
         "label": "AI artistok",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/neural_net_mosaic_human_intelligence.png",
-        "score": 3.7
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "score": 4.5
       },
       {
-        "id": "30594c3511",
-        "title": "Google Adds Safeguards to Stop Gemini Models From Breaking Cryptography",
-        "source": "PC MAG",
-        "published": "2026-12-28T14:23:48+00:00",
-        "link": "https://www.pcmag.com/news/google-adds-safeguards-to-stop-gemini-models-from-breaking-cryptography",
+        "id": "e24da84966",
+        "title": "Microsoft CEO Satya Nadella Questions AI’s Growing Influence, Stresses Need for Human Control: Here's Why",
+        "source": "Mashable",
+        "published": "2026-12-30T03:21:31+00:00",
+        "link": "https://in.mashable.com/tech/117776/microsoft-ceo-satya-nadella-questions-ais-growing-influence-stresses-need-for-human-control-heres-wh",
         "label": "AI artistok",
-        "image": null,
-        "score": 3.5
+        "image": "https://sm.mashable.com/mashable_in/photo/default/satya-nadella_3jm4.jpg",
+        "score": 4.1
       }
     ]
   },
-  "errors": [],
+  "errors": [
+    {
+      "source": "The Decoder",
+      "message": "HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='the-decoder.com', port=443) at 0x7f1e60754350>, 'Conn",
+      "streak": 1
+    }
+  ],
   "sources": [
     {
       "name": "The Verge",
@@ -112,16 +98,17 @@
     {
       "name": "The Decoder",
       "topic": "ai",
-      "ok": true,
-      "fetched": 10,
-      "kept": 4
+      "ok": false,
+      "fetched": 0,
+      "kept": 0,
+      "fail_streak": 1
     },
     {
       "name": "Mashable",
       "topic": "ai",
       "ok": true,
       "fetched": 40,
-      "kept": 0
+      "kept": 2
     },
     {
       "name": "Telex",

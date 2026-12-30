@@ -1,6 +1,72 @@
 {
   "items": [
     {
+      "id": "8914a7e818",
+      "title": "The year AI hacked it all",
+      "source": "The Verge",
+      "published": "2026-12-30T12:00:00+00:00",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "label": "AI artistok",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "score": 4.5,
+      "topic": "ai"
+    },
+    {
+      "id": "b038338197",
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "source": "The Verge",
+      "published": "2026-12-30T11:00:48+00:00",
+      "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "label": "Modellek & motion",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257917_Google_Pixel_10_review_AJohnson_0005.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "score": 7.0,
+      "topic": "ai"
+    },
+    {
+      "id": "c792f5899d",
+      "title": "Samsung Tipped to Overtake Rivals as World's Biggest HBM Supplier in 2027",
+      "source": "Mashable",
+      "published": "2026-12-30T03:43:20+00:00",
+      "link": "https://in.mashable.com/tech/117777/samsung-tipped-to-overtake-rivals-as-worlds-biggest-hbm-supplier-in-2027",
+      "label": "Modellek & motion",
+      "image": "https://sm.mashable.com/mashable_in/photo/default/samsung-logo_nr7c.jpg",
+      "score": 9.6,
+      "topic": "ai"
+    },
+    {
+      "id": "e24da84966",
+      "title": "Microsoft CEO Satya Nadella Questions AI’s Growing Influence, Stresses Need for Human Control: Here's Why",
+      "source": "Mashable",
+      "published": "2026-12-30T03:21:31+00:00",
+      "link": "https://in.mashable.com/tech/117776/microsoft-ceo-satya-nadella-questions-ais-growing-influence-stresses-need-for-human-control-heres-wh",
+      "label": "AI artistok",
+      "image": "https://sm.mashable.com/mashable_in/photo/default/satya-nadella_3jm4.jpg",
+      "score": 4.1,
+      "topic": "ai"
+    },
+    {
+      "id": "f8c877cc7f",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "source": "The Verge",
+      "published": "2026-12-29T22:44:41+00:00",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "label": "AI artistok",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "score": 4.5,
+      "topic": "ai"
+    },
+    {
+      "id": "2a50696670",
+      "title": "Anthropic Rolls Back Claude Feature That Secretly Collected Computer Data",
+      "source": "PC MAG",
+      "published": "2026-12-29T13:57:57+00:00",
+      "link": "https://www.pcmag.com/news/anthropic-rolls-back-claude-feature-that-secretly-collected-computer-data",
+      "label": "Modellek & motion",
+      "image": null,
+      "score": 6.0,
+      "topic": "ai"
+    },
+    {
       "id": "0c742d8bac",
       "title": "A guide to Congress’ big plans for Big Tech",
       "source": "The Verge",
@@ -471,116 +537,6 @@
       "label": "AI artistok",
       "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_logo_wall_pink.png",
       "score": 6.7,
-      "topic": "ai"
-    },
-    {
-      "id": "1d6c35620a",
-      "title": "How to prompt Claude Opus 5.6 according to Anthropic's new guide",
-      "source": "The Decoder",
-      "published": "2026-12-22T11:47:55+00:00",
-      "link": "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/",
-      "label": "Modellek & motion",
-      "image": "https://the-decoder.com/wp-content/uploads/2024/11/Claude-Prompt-Optimization-title-scaled.webp",
-      "score": 17.2,
-      "topic": "ai"
-    },
-    {
-      "id": "f1d56cf2cd",
-      "title": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans",
-      "source": "The Decoder",
-      "published": "2026-12-22T08:25:09+00:00",
-      "link": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
-      "label": "AI artistok",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/muse-network-02-agent-dialogue.jpg",
-      "score": 11.7,
-      "topic": "ai"
-    },
-    {
-      "id": "c1e0c8d8fc",
-      "title": "Az OpenAI hozzáférést ad csúcskategóriás modelljeihez néhány cégnek és kutatónak",
-      "source": "Telex",
-      "published": "2026-12-22T06:32:33+00:00",
-      "link": "https://telex.hu/techtud/2026/12/22/openai-mesterseges-intelligencia-modellek-kivalasztott-cegek-csipek-kiberbiztonsagi-resek",
-      "label": "Modellek & motion",
-      "image": "https://assets.telex.hu/images/20261222/1797921083-temp-e48ilj5gt1l85nndeof_cimlap-normal.jpg",
-      "score": 12.4,
-      "topic": "ai"
-    },
-    {
-      "id": "d6876114b6",
-      "title": "Here's How Google Gemini's New Chat History Transfer Feature Works For ChatGPT And Claude Users",
-      "source": "Mashable",
-      "published": "2026-12-22T04:32:31+00:00",
-      "link": "https://in.mashable.com/tech/117535/heres-how-google-geminis-new-chat-history-transfer-feature-works-for-chatgpt-and-claude-users",
-      "label": "Modellek & motion",
-      "image": "https://sm.mashable.com/mashable_in/photo/default/google-gemini-a_82m2.jpg",
-      "score": 9.6,
-      "topic": "ai"
-    },
-    {
-      "id": "fa29d0fec2",
-      "title": "PIN-kódokat tör fel, ledarált dokumentumokat rak össze és szájról is tud olvasni az új ChatGPT-modell",
-      "source": "Telex",
-      "published": "2026-12-21T21:26:42+00:00",
-      "link": "https://telex.hu/techtud/2026/12/21/openai-chatgpt-astra-mesterseges-intelligencia-pin-kodok-szajrol-olvasas-keziras-iratmegsemmisito",
-      "label": "Modellek & motion",
-      "image": "https://assets.telex.hu/images/20261221/1797868052-temp-kj5r9tc0g9v4eabapdl_cimlap-normal.jpg",
-      "score": 14.4,
-      "topic": "ai"
-    },
-    {
-      "id": "153f06de80",
-      "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
-      "source": "The Decoder",
-      "published": "2026-12-21T21:06:47+00:00",
-      "link": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
-      "label": "AI artistok",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/opus_sonnet_56.png",
-      "score": 11.7,
-      "topic": "ai"
-    },
-    {
-      "id": "60c0e7ed2f",
-      "title": "Anthropic debuts new models with controversial restrictions on AI research",
-      "source": "The Verge",
-      "published": "2026-12-21T19:00:00+00:00",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-      "label": "AI artistok",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS522_AGI_C.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "score": 12.5,
-      "topic": "ai"
-    },
-    {
-      "id": "2e248cceb9",
-      "title": "New York requires AI developers to disclose what data they train their models on",
-      "source": "The Decoder",
-      "published": "2026-12-21T17:44:41+00:00",
-      "link": "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/",
-      "label": "AI artistok",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/ny_ai_transparency_laws.jpg",
-      "score": 8.7,
-      "topic": "ai"
-    },
-    {
-      "id": "d66ec8cac2",
-      "title": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners",
-      "source": "The Decoder",
-      "published": "2026-12-21T17:38:31+00:00",
-      "link": "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/",
-      "label": "AI artistok",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_matrix_glitch.png",
-      "score": 11.7,
-      "topic": "ai"
-    },
-    {
-      "id": "81fe90a92c",
-      "title": "I Hate AI Slop, But These 6 AI Video Editing Tools Are Too Good to Ignore",
-      "source": "PC MAG",
-      "published": "2026-12-21T15:00:00+00:00",
-      "link": "https://www.pcmag.com/explainers/i-hate-ai-slop-but-these-6-ai-video-editing-tools-are-too-good-to-ignore",
-      "label": "Modellek & motion",
-      "image": null,
-      "score": 22.0,
       "topic": "ai"
     }
   ]
