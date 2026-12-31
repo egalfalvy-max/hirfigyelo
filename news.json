@@ -1,9 +1,19 @@
 {
-  "generated_at": "2026-12-30T12:31:31.285161+00:00",
+  "generated_at": "2026-12-31T12:51:45.560337+00:00",
   "window_hours": 36,
   "scoring": "kulcsszavas",
   "topics": {
     "ai": [
+      {
+        "id": "cefe7bf109",
+        "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
+        "source": "The Verge",
+        "published": "2026-12-30T14:00:00+00:00",
+        "link": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
+        "label": "Modellek & motion",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268907_SwitchBot_AI_Art_Frame_2_SVasani_0004.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "score": 10.0
+      },
       {
         "id": "c792f5899d",
         "title": "Samsung Tipped to Overtake Rivals as World's Biggest HBM Supplier in 2027",
@@ -13,6 +23,26 @@
         "label": "Modellek & motion",
         "image": "https://sm.mashable.com/mashable_in/photo/default/samsung-logo_nr7c.jpg",
         "score": 9.6
+      },
+      {
+        "id": "07c1831935",
+        "title": "Elon Musk, Sam Altman, And Mark Zuckerberg Are Headed To Congress Over AI Regulation",
+        "source": "Mashable",
+        "published": "2026-12-30T20:09:10+00:00",
+        "link": "https://in.mashable.com/tech/117820/elon-musk-sam-altman-and-mark-zuckerberg-are-headed-to-congress-over-ai-regulation",
+        "label": "Szabályozás",
+        "image": "https://sm.mashable.com/mashable_in/article/e/elon-musk-/elon-musk-sam-altman-and-mark-zuckerberg-are-headed-to-congr_7jr4.jpg",
+        "score": 8.6
+      },
+      {
+        "id": "2eaf5a9a82",
+        "title": "Microsoft AI CEO's Predictions For 2027 Are Straight Out Of Science Fiction (And That Should Frighten You)",
+        "source": "Mashable",
+        "published": "2026-12-30T22:33:25+00:00",
+        "link": "https://in.mashable.com/tech/117812/microsoft-ai-ceos-predictions-for-2027-are-straight-out-of-science-fiction-and-that-should-frighten",
+        "label": "AI artistok",
+        "image": "https://sm.mashable.com/mashable_in/article/m/microsoft-/microsoft-ai-ceos-predictions-for-2027-are-straight-out-of-s_njbv.jpg",
+        "score": 7.1
       },
       {
         "id": "b038338197",
@@ -25,54 +55,58 @@
         "score": 7.0
       },
       {
-        "id": "2a50696670",
-        "title": "Anthropic Rolls Back Claude Feature That Secretly Collected Computer Data",
+        "id": "d51c6d4f28",
+        "title": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
+        "source": "The Decoder",
+        "published": "2026-12-30T13:26:54+00:00",
+        "link": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+        "label": "AI artistok",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/qwen_dogs_image_35.png",
+        "score": 6.7
+      },
+      {
+        "id": "cbb9f8e25f",
+        "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+        "source": "The Verge",
+        "published": "2026-12-30T14:28:47+00:00",
+        "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+        "label": "Reklám & film",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "score": 6.25
+      },
+      {
+        "id": "e1b61e887c",
+        "title": "Washington's latest encryption warning names the algorithms companies should replace first",
+        "source": "The Decoder",
+        "published": "2026-12-31T09:55:57+00:00",
+        "link": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/",
+        "label": "Modellek & motion",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/12/us_flag_wireframe.png",
+        "score": 6.2
+      },
+      {
+        "id": "73ef723175",
+        "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+        "source": "The Decoder",
+        "published": "2026-12-30T11:21:33+00:00",
+        "link": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+        "label": "Modellek & motion",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/09/claude_code_logo.png",
+        "score": 6.2
+      },
+      {
+        "id": "71d8250db9",
+        "title": "Connection Lost: The Tech That Died in 2026",
         "source": "PC MAG",
-        "published": "2026-12-29T13:57:57+00:00",
-        "link": "https://www.pcmag.com/news/anthropic-rolls-back-claude-feature-that-secretly-collected-computer-data",
+        "published": "2026-12-30T16:25:24+00:00",
+        "link": "https://www.pcmag.com/news/tech-that-died-in-2026",
         "label": "Modellek & motion",
         "image": null,
         "score": 6.0
-      },
-      {
-        "id": "8914a7e818",
-        "title": "The year AI hacked it all",
-        "source": "The Verge",
-        "published": "2026-12-30T12:00:00+00:00",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
-        "label": "AI artistok",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "score": 4.5
-      },
-      {
-        "id": "f8c877cc7f",
-        "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-        "source": "The Verge",
-        "published": "2026-12-29T22:44:41+00:00",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-        "label": "AI artistok",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "score": 4.5
-      },
-      {
-        "id": "e24da84966",
-        "title": "Microsoft CEO Satya Nadella Questions AI’s Growing Influence, Stresses Need for Human Control: Here's Why",
-        "source": "Mashable",
-        "published": "2026-12-30T03:21:31+00:00",
-        "link": "https://in.mashable.com/tech/117776/microsoft-ceo-satya-nadella-questions-ais-growing-influence-stresses-need-for-human-control-heres-wh",
-        "label": "AI artistok",
-        "image": "https://sm.mashable.com/mashable_in/photo/default/satya-nadella_3jm4.jpg",
-        "score": 4.1
       }
     ]
   },
-  "errors": [
-    {
-      "source": "The Decoder",
-      "message": "HTTPSConnectionPool(host='the-decoder.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='the-decoder.com', port=443) at 0x7f1e60754350>, 'Conn",
-      "streak": 1
-    }
-  ],
+  "errors": [],
   "sources": [
     {
       "name": "The Verge",
@@ -98,17 +132,16 @@
     {
       "name": "The Decoder",
       "topic": "ai",
-      "ok": false,
-      "fetched": 0,
-      "kept": 0,
-      "fail_streak": 1
+      "ok": true,
+      "fetched": 10,
+      "kept": 3
     },
     {
       "name": "Mashable",
       "topic": "ai",
       "ok": true,
       "fetched": 40,
-      "kept": 2
+      "kept": 3
     },
     {
       "name": "Telex",

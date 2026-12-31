@@ -1,6 +1,83 @@
 {
   "items": [
     {
+      "id": "e1b61e887c",
+      "title": "Washington's latest encryption warning names the algorithms companies should replace first",
+      "source": "The Decoder",
+      "published": "2026-12-31T09:55:57+00:00",
+      "link": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/",
+      "label": "Modellek & motion",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/us_flag_wireframe.png",
+      "score": 6.2,
+      "topic": "ai"
+    },
+    {
+      "id": "2eaf5a9a82",
+      "title": "Microsoft AI CEO's Predictions For 2027 Are Straight Out Of Science Fiction (And That Should Frighten You)",
+      "source": "Mashable",
+      "published": "2026-12-30T22:33:25+00:00",
+      "link": "https://in.mashable.com/tech/117812/microsoft-ai-ceos-predictions-for-2027-are-straight-out-of-science-fiction-and-that-should-frighten",
+      "label": "AI artistok",
+      "image": "https://sm.mashable.com/mashable_in/article/m/microsoft-/microsoft-ai-ceos-predictions-for-2027-are-straight-out-of-s_njbv.jpg",
+      "score": 7.1,
+      "topic": "ai"
+    },
+    {
+      "id": "07c1831935",
+      "title": "Elon Musk, Sam Altman, And Mark Zuckerberg Are Headed To Congress Over AI Regulation",
+      "source": "Mashable",
+      "published": "2026-12-30T20:09:10+00:00",
+      "link": "https://in.mashable.com/tech/117820/elon-musk-sam-altman-and-mark-zuckerberg-are-headed-to-congress-over-ai-regulation",
+      "label": "Szabályozás",
+      "image": "https://sm.mashable.com/mashable_in/article/e/elon-musk-/elon-musk-sam-altman-and-mark-zuckerberg-are-headed-to-congr_7jr4.jpg",
+      "score": 8.6,
+      "topic": "ai"
+    },
+    {
+      "id": "71d8250db9",
+      "title": "Connection Lost: The Tech That Died in 2026",
+      "source": "PC MAG",
+      "published": "2026-12-30T16:25:24+00:00",
+      "link": "https://www.pcmag.com/news/tech-that-died-in-2026",
+      "label": "Modellek & motion",
+      "image": null,
+      "score": 6.0,
+      "topic": "ai"
+    },
+    {
+      "id": "cbb9f8e25f",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "source": "The Verge",
+      "published": "2026-12-30T14:28:47+00:00",
+      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "label": "Reklám & film",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "score": 6.25,
+      "topic": "ai"
+    },
+    {
+      "id": "cefe7bf109",
+      "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
+      "source": "The Verge",
+      "published": "2026-12-30T14:00:00+00:00",
+      "link": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
+      "label": "Modellek & motion",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268907_SwitchBot_AI_Art_Frame_2_SVasani_0004.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "score": 10.0,
+      "topic": "ai"
+    },
+    {
+      "id": "d51c6d4f28",
+      "title": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
+      "source": "The Decoder",
+      "published": "2026-12-30T13:26:54+00:00",
+      "link": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+      "label": "AI artistok",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/qwen_dogs_image_35.png",
+      "score": 6.7,
+      "topic": "ai"
+    },
+    {
       "id": "8914a7e818",
       "title": "The year AI hacked it all",
       "source": "The Verge",
@@ -9,6 +86,17 @@
       "label": "AI artistok",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&strip=all&crop=0,0,100,100",
       "score": 4.5,
+      "topic": "ai"
+    },
+    {
+      "id": "73ef723175",
+      "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+      "source": "The Decoder",
+      "published": "2026-12-30T11:21:33+00:00",
+      "link": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+      "label": "Modellek & motion",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/09/claude_code_logo.png",
+      "score": 6.2,
       "topic": "ai"
     },
     {
@@ -449,94 +537,6 @@
       "label": "AI artistok",
       "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Figure-Top-5-ways-ChatGPTs-live-video-mode-can-help-you-by-watching-what-you-see-or-do.jpg",
       "score": 3.7,
-      "topic": "ai"
-    },
-    {
-      "id": "23a17f09ac",
-      "title": "How a Stanford researcher used the word \"may\" to expose a flaw in AI-generated hypotheses",
-      "source": "The Decoder",
-      "published": "2026-12-23T08:35:56+00:00",
-      "link": "https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/",
-      "label": "AI artistok",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_conjecture_proof.jpg",
-      "score": 3.7,
-      "topic": "ai"
-    },
-    {
-      "id": "541ef77e2c",
-      "title": "Satya Nadella Warns AI Could Help A Single Hacker Launch Nation-Scale Cyberattacks",
-      "source": "Mashable",
-      "published": "2026-12-23T08:25:27+00:00",
-      "link": "https://in.mashable.com/tech/117584/satya-nadella-warns-ai-could-help-a-single-hacker-launch-nation-scale-cyberattacks",
-      "label": "AI artistok",
-      "image": "https://sm.mashable.com/mashable_in/photo/default/satya-nadella_eask.jpg",
-      "score": 4.1,
-      "topic": "ai"
-    },
-    {
-      "id": "21babb00ff",
-      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-      "source": "The Verge",
-      "published": "2026-12-22T22:54:35+00:00",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-      "label": "Modellek & motion",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "score": 9.0,
-      "topic": "ai"
-    },
-    {
-      "id": "5a3250fbb5",
-      "title": "I tried Google Home’s big December update – now Santa is a command away",
-      "source": "zdnet",
-      "published": "2026-12-22T21:38:31+00:00",
-      "link": "https://www.zdnet.com/home-and-office/google-home-gemini-december-update/",
-      "label": "AI artistok",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/1_bf3d63.jpg",
-      "score": 3.7,
-      "topic": "ai"
-    },
-    {
-      "id": "43ee8a0071",
-      "title": "Mesterséges intelligenciával módosították a Michael Jackson-filmet, miután ki kellett vágni belőle a molesztálási vádakat",
-      "source": "Telex",
-      "published": "2026-12-22T21:29:15+00:00",
-      "link": "https://telex.hu/after/2026/12/22/michael-jackson-michael-eletrajzi-film-mesterseges-intelligencia-deadline",
-      "label": "Reklám & film",
-      "image": "https://assets.telex.hu/images/20261222/1797974758-temp-vsj9fkfush2t2pbdmdj_cimlap-normal.jpg",
-      "score": 11.65,
-      "topic": "ai"
-    },
-    {
-      "id": "d85bc73fab",
-      "title": "Lean Into New Year Productivity With 25 AI Learning Modules for Just $15",
-      "source": "PC MAG",
-      "published": "2026-12-22T21:00:00+00:00",
-      "link": "https://www.pcmag.com/deals/lean-into-new-year-productivity-with-25-ai-learning-modules-for-just-15",
-      "label": "Reklám & film",
-      "image": null,
-      "score": 8.25,
-      "topic": "ai"
-    },
-    {
-      "id": "8e2d20d4f9",
-      "title": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
-      "source": "The Decoder",
-      "published": "2026-12-22T19:11:10+00:00",
-      "link": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
-      "label": "AI artistok",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/07/openai_red_Logo.png",
-      "score": 6.7,
-      "topic": "ai"
-    },
-    {
-      "id": "c4ac2e967f",
-      "title": "Anthropic filters out select training data that could turn Claude against the company",
-      "source": "The Decoder",
-      "published": "2026-12-22T14:47:18+00:00",
-      "link": "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/",
-      "label": "AI artistok",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_logo_wall_pink.png",
-      "score": 6.7,
       "topic": "ai"
     }
   ]
