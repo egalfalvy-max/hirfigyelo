@@ -1,6 +1,105 @@
 {
   "items": [
     {
+      "id": "c6fd94d540",
+      "title": "Meet the new tech laws of 2027",
+      "source": "The Verge",
+      "published": "2027-01-01T13:00:00+00:00",
+      "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "label": "AI artistok",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "score": 7.5,
+      "topic": "ai"
+    },
+    {
+      "id": "c425ac571b",
+      "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+      "source": "The Decoder",
+      "published": "2027-01-01T09:01:47+00:00",
+      "link": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+      "label": "Modellek & motion",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_code.png",
+      "score": 6.2,
+      "topic": "ai"
+    },
+    {
+      "id": "892b990eaf",
+      "title": "New York’s AI safety law takes effect on Jan. 1 – with $3M fines for repeat violators",
+      "source": "zdnet",
+      "published": "2026-12-31T18:05:08+00:00",
+      "link": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/",
+      "label": "AI artistok",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2296404467.jpg",
+      "score": 5.7,
+      "topic": "ai"
+    },
+    {
+      "id": "b48775e714",
+      "title": "Frontier Radar #6: Thinking in the age of its technological reproducibility",
+      "source": "The Decoder",
+      "published": "2026-12-31T13:59:56+00:00",
+      "link": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/",
+      "label": "Modellek & motion",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/Frontier-Radar-6-Thinking.png",
+      "score": 6.2,
+      "topic": "ai"
+    },
+    {
+      "id": "0a0f45cb72",
+      "title": "Claude made a biology problem more complicated than it needed to be, critics say",
+      "source": "The Decoder",
+      "published": "2026-12-31T13:31:12+00:00",
+      "link": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
+      "label": "AI artistok",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_critics_conjectures.png",
+      "score": 3.7,
+      "topic": "ai"
+    },
+    {
+      "id": "df54759295",
+      "title": "2026: a year in art on The Verge",
+      "source": "The Verge",
+      "published": "2026-12-31T13:00:00+00:00",
+      "link": "https://www.theverge.com/tech/1063368/art-2026-best",
+      "label": "Modellek & motion",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ART.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "score": 10.0,
+      "topic": "ai"
+    },
+    {
+      "id": "9a29288387",
+      "title": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
+      "source": "The Decoder",
+      "published": "2026-12-31T12:33:29+00:00",
+      "link": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+      "label": "AI artistok",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/pangram_logo.png",
+      "score": 3.7,
+      "topic": "ai"
+    },
+    {
+      "id": "c6effd7a31",
+      "title": "2026’s biggest power play",
+      "source": "The Verge",
+      "published": "2026-12-31T12:00:00+00:00",
+      "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "label": "AI artistok",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "score": 4.5,
+      "topic": "ai"
+    },
+    {
+      "id": "c3abe531a5",
+      "title": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
+      "source": "The Decoder",
+      "published": "2026-12-31T11:07:55+00:00",
+      "link": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
+      "label": "AI artistok",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_logo_wall.png",
+      "score": 3.7,
+      "topic": "ai"
+    },
+    {
       "id": "e1b61e887c",
       "title": "Washington's latest encryption warning names the algorithms companies should replace first",
       "source": "The Decoder",
@@ -427,116 +526,6 @@
       "label": "AI artistok",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&crop=0,0,100,100",
       "score": 4.5,
-      "topic": "ai"
-    },
-    {
-      "id": "ef080b5efb",
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "source": "The Verge",
-      "published": "2026-12-24T13:08:03+00:00",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "label": "Szabályozás",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "score": 6.0,
-      "topic": "ai"
-    },
-    {
-      "id": "3b815b0082",
-      "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
-      "source": "The Decoder",
-      "published": "2026-12-24T11:46:27+00:00",
-      "link": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
-      "label": "AI artistok",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_gemini_helium.png",
-      "score": 6.7,
-      "topic": "ai"
-    },
-    {
-      "id": "f64d86b78b",
-      "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
-      "source": "The Decoder",
-      "published": "2026-12-24T11:23:16+00:00",
-      "link": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
-      "label": "AI artistok",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/02/anthropic_logos-4.png",
-      "score": 3.7,
-      "topic": "ai"
-    },
-    {
-      "id": "59aa7564c3",
-      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "source": "The Verge",
-      "published": "2026-12-24T10:50:37+00:00",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "label": "AI artistok",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "score": 4.5,
-      "topic": "ai"
-    },
-    {
-      "id": "7c6f047990",
-      "title": "OpenAI is pushing for a federal agency to oversee the world's most powerful AI",
-      "source": "The Decoder",
-      "published": "2026-12-24T09:55:58+00:00",
-      "link": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/",
-      "label": "Reklám & film",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_wall-2.png",
-      "score": 8.45,
-      "topic": "ai"
-    },
-    {
-      "id": "57130c0483",
-      "title": "ChatGPT and Codex now turn text prompts into layered stereo audio tracks",
-      "source": "The Decoder",
-      "published": "2026-12-24T08:50:06+00:00",
-      "link": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
-      "label": "Modellek & motion",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_chatgpt-3.png",
-      "score": 6.2,
-      "topic": "ai"
-    },
-    {
-      "id": "e1a588ce2c",
-      "title": "Elon Musk Warns AI Could Get Out of Control as Anthropic's Claude Capabilities Grow",
-      "source": "Mashable",
-      "published": "2026-12-24T07:44:20+00:00",
-      "link": "https://in.mashable.com/tech/117642/elon-musk-warns-ai-could-get-out-of-control-as-anthropics-claude-capabilities-grow",
-      "label": "Modellek & motion",
-      "image": "https://sm.mashable.com/mashable_in/photo/default/elon-musk-mash_d8mk.jpg",
-      "score": 9.6,
-      "topic": "ai"
-    },
-    {
-      "id": "57dfb3160a",
-      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "source": "The Verge",
-      "published": "2026-12-23T16:07:21+00:00",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "label": "Reklám & film",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_C.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "score": 9.25,
-      "topic": "ai"
-    },
-    {
-      "id": "ce5bea9ab4",
-      "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
-      "source": "The Decoder",
-      "published": "2026-12-23T15:45:06+00:00",
-      "link": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
-      "label": "Modellek & motion",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_music_tools.jpg",
-      "score": 13.2,
-      "topic": "ai"
-    },
-    {
-      "id": "54ee233432",
-      "title": "I used ChatGPT’s new live video mode to fix my ice machine – and it worked",
-      "source": "zdnet",
-      "published": "2026-12-23T14:31:37+00:00",
-      "link": "https://www.zdnet.com/innovation/chatgpt-live-1-2-video-feature-hands-on/",
-      "label": "AI artistok",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Figure-Top-5-ways-ChatGPTs-live-video-mode-can-help-you-by-watching-what-you-see-or-do.jpg",
-      "score": 3.7,
       "topic": "ai"
     }
   ]
