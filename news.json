@@ -1,19 +1,9 @@
 {
-  "generated_at": "2027-01-01T13:23:06.058174+00:00",
+  "generated_at": "2027-01-02T11:56:17.863630+00:00",
   "window_hours": 36,
   "scoring": "kulcsszavas",
   "topics": {
     "ai": [
-      {
-        "id": "df54759295",
-        "title": "2026: a year in art on The Verge",
-        "source": "The Verge",
-        "published": "2026-12-31T13:00:00+00:00",
-        "link": "https://www.theverge.com/tech/1063368/art-2026-best",
-        "label": "Modellek & motion",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ART.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "score": 10.0
-      },
       {
         "id": "c6fd94d540",
         "title": "Meet the new tech laws of 2027",
@@ -23,6 +13,26 @@
         "label": "AI artistok",
         "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&strip=all&crop=0,0,100,100",
         "score": 7.5
+      },
+      {
+        "id": "02e2464137",
+        "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+        "source": "The Decoder",
+        "published": "2027-01-01T16:01:51+00:00",
+        "link": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+        "label": "AI artistok",
+        "image": "https://the-decoder.com/wp-content/uploads/2026/05/grok_xai_logo.png",
+        "score": 6.7
+      },
+      {
+        "id": "2fb550db40",
+        "title": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training",
+        "source": "The Decoder",
+        "published": "2027-01-01T14:58:32+00:00",
+        "link": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+        "label": "AI artistok",
+        "image": "https://the-decoder.com/wp-content/uploads/2027/01/river_ai_logo.png",
+        "score": 6.7
       },
       {
         "id": "c425ac571b",
@@ -35,91 +45,35 @@
         "score": 6.2
       },
       {
-        "id": "b48775e714",
-        "title": "Frontier Radar #6: Thinking in the age of its technological reproducibility",
-        "source": "The Decoder",
-        "published": "2026-12-31T13:59:56+00:00",
-        "link": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/",
+        "id": "7be1b5ee49",
+        "title": "Európa felébredt, az űrbizniszbe feltörekvő magáncégek sora szállt be",
+        "source": "Telex",
+        "published": "2027-01-02T05:50:04+00:00",
+        "link": "https://telex.hu/g7/tech/2027/01/02/europa-urbizniszbe-feltorekvo-startup-magancegek-atalakulas",
         "label": "Modellek & motion",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/Frontier-Radar-6-Thinking.png",
-        "score": 6.2
+        "image": "https://assets.telex.hu/images/20261223/1798029136-temp-4q3dq8j7pqe80ceimim_cimlap-normal.jpg",
+        "score": 5.4
       },
       {
-        "id": "e1b61e887c",
-        "title": "Washington's latest encryption warning names the algorithms companies should replace first",
+        "id": "9e63bbfa29",
+        "title": "China's proposed AI law would protect open-source developers from liability",
         "source": "The Decoder",
-        "published": "2026-12-31T09:55:57+00:00",
-        "link": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/",
-        "label": "Modellek & motion",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/us_flag_wireframe.png",
-        "score": 6.2
-      },
-      {
-        "id": "892b990eaf",
-        "title": "New York’s AI safety law takes effect on Jan. 1 – with $3M fines for repeat violators",
-        "source": "zdnet",
-        "published": "2026-12-31T18:05:08+00:00",
-        "link": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/",
-        "label": "AI artistok",
-        "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2296404467.jpg",
-        "score": 5.7
-      },
-      {
-        "id": "c6effd7a31",
-        "title": "2026’s biggest power play",
-        "source": "The Verge",
-        "published": "2026-12-31T12:00:00+00:00",
-        "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-        "label": "AI artistok",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "score": 4.5
-      },
-      {
-        "id": "0a0f45cb72",
-        "title": "Claude made a biology problem more complicated than it needed to be, critics say",
-        "source": "The Decoder",
-        "published": "2026-12-31T13:31:12+00:00",
-        "link": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
-        "label": "AI artistok",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_critics_conjectures.png",
-        "score": 3.7
-      },
-      {
-        "id": "9a29288387",
-        "title": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
-        "source": "The Decoder",
-        "published": "2026-12-31T12:33:29+00:00",
-        "link": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
-        "label": "AI artistok",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/pangram_logo.png",
-        "score": 3.7
-      },
-      {
-        "id": "c3abe531a5",
-        "title": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
-        "source": "The Decoder",
-        "published": "2026-12-31T11:07:55+00:00",
-        "link": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
-        "label": "AI artistok",
-        "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_logo_wall.png",
-        "score": 3.7
+        "published": "2027-01-02T11:21:22+00:00",
+        "link": "https://the-decoder.com/chinas-proposed-ai-law-would-protect-open-source-developers-from-liability/",
+        "label": "Szabályozás",
+        "image": "https://the-decoder.com/wp-content/uploads/2027/01/ai_china_wireframe.jpg",
+        "score": 5.2
       }
     ]
   },
-  "errors": [
-    {
-      "source": "Telex",
-      "message": "403 Client Error: Forbidden for url: https://telex.hu/rss",
-      "streak": 1
-    }
-  ],
+  "errors": [],
   "sources": [
     {
       "name": "The Verge",
       "topic": "ai",
       "ok": true,
       "fetched": 10,
-      "kept": 3
+      "kept": 1
     },
     {
       "name": "CG Channel",
@@ -140,7 +94,7 @@
       "topic": "ai",
       "ok": true,
       "fetched": 10,
-      "kept": 6
+      "kept": 4
     },
     {
       "name": "Mashable",
@@ -152,17 +106,16 @@
     {
       "name": "Telex",
       "topic": "ai",
-      "ok": false,
-      "fetched": 0,
-      "kept": 0,
-      "fail_streak": 1
+      "ok": true,
+      "fetched": 50,
+      "kept": 1
     },
     {
       "name": "zdnet",
       "topic": "ai",
       "ok": true,
       "fetched": 25,
-      "kept": 1
+      "kept": 0
     },
     {
       "name": "PC MAG",
